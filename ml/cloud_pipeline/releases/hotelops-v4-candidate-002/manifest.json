@@ -1,0 +1,32 @@
+{
+    "model_version": "hotelops-v4-candidate-002",
+    "approval_status": "PendingManualApproval",
+    "quality_gate": "passed",
+    "quality_gate_details": {
+        "status": "passed",
+        "macro_f1_threshold": 0.9,
+        "minimum_category_recall_threshold": 0.8,
+        "minimum_category_support": 20,
+        "template_leakage_check": "passed"
+    },
+    "evaluation_metrics": {
+        "accuracy": 0.9166666666666666,
+        "macro_precision": 0.9193602693602694,
+        "macro_recall": 0.9166666666666666,
+        "macro_f1": 0.916499582289056
+    },
+    "artifacts": {
+        "hotelops_model.joblib": {
+            "sha256": "af7b9ada78208e0294f0e40fcb6112028f7de26977e8580ea2eb0038f8457a40"
+        },
+        "training_metadata.json": {
+            "sha256": "4350b401f0b2e99eae00ccf868cf6357f258aa45f00e8e8a638e88c7fa99f650"
+        },
+        "split_indices.json": {
+            "sha256": "779b211af4000a6ecb84e3f0492b42d0d36d8b82986e2e20f63b3e701178462c"
+        },
+        "evaluation_report.json": {
+            "sha256": "f789353401d83fdbc3f1d0a778644a265839b1fa106fb2156b9961f6b52a6bae"
+        }
+    }
+}

@@ -1,0 +1,111 @@
+{
+    "model_version": "hotelops-v4-candidate-001",
+    "experiment": "HotelOps_V4_nested_stratified_group_split",
+    "dataset": "data\\synthetic_tickets_v4.csv",
+    "test_samples": 120,
+    "template_leakage_check": "passed",
+    "metrics": {
+        "accuracy": 0.925,
+        "macro_precision": 0.929392389366814,
+        "macro_recall": 0.9249999999999999,
+        "macro_f1": 0.9247225280885011
+    },
+    "per_category_metrics": {
+        "Billing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 20
+        },
+        "Guest Services": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1_score": 0.9473684210526315,
+            "support": 20
+        },
+        "Housekeeping": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1_score": 0.9523809523809523,
+            "support": 20
+        },
+        "IT Support": {
+            "precision": 0.8260869565217391,
+            "recall": 0.95,
+            "f1_score": 0.8837209302325582,
+            "support": 20
+        },
+        "Maintenance": {
+            "precision": 0.9411764705882353,
+            "recall": 0.8,
+            "f1_score": 0.8648648648648649,
+            "support": 20
+        },
+        "Reservations": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1_score": 0.9,
+            "support": 20
+        }
+    },
+    "confusion_matrix": {
+        "labels": [
+            "Billing",
+            "Guest Services",
+            "Housekeeping",
+            "IT Support",
+            "Maintenance",
+            "Reservations"
+        ],
+        "values": [
+            [
+                20,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                18,
+                0,
+                0,
+                0,
+                2
+            ],
+            [
+                0,
+                0,
+                20,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                19,
+                1,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                4,
+                16,
+                0
+            ],
+            [
+                0,
+                0,
+                2,
+                0,
+                0,
+                18
+            ]
+        ]
+    }
+}

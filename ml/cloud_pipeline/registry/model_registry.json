@@ -1,0 +1,32 @@
+{
+    "models": [
+        {
+            "model_version": "hotelops-v4-candidate-001",
+            "approval_status": "Approved",
+            "registered_at": "2026-12-27T20:16:26.743132+00:00",
+            "reviewer": "admin-reviewer",
+            "reviewed_at": "2026-12-27T20:20:59.858338+00:00",
+            "release_manifest": "ml/cloud_pipeline/releases/hotelops-v4-candidate-001/manifest.json",
+            "evaluation_metrics": {
+                "accuracy": 0.925,
+                "macro_precision": 0.929392389366814,
+                "macro_recall": 0.9249999999999999,
+                "macro_f1": 0.9247225280885011
+            }
+        },
+        {
+            "model_version": "hotelops-v4-candidate-002",
+            "approval_status": "Approved",
+            "registered_at": "2026-12-27T20:46:24.622919+00:00",
+            "reviewer": "admin-reviewer",
+            "reviewed_at": "2026-12-27T20:48:46.440559+00:00",
+            "release_manifest": "ml/cloud_pipeline/releases/hotelops-v4-candidate-002/manifest.json",
+            "evaluation_metrics": {
+                "accuracy": 0.9166666666666666,
+                "macro_precision": 0.9193602693602694,
+                "macro_recall": 0.9166666666666666,
+                "macro_f1": 0.916499582289056
+            }
+        }
+    ]
+}

@@ -1,0 +1,601 @@
+ticket_description,category,template_id
+The used blankets need to be changed.,Housekeeping,Housekeeping_06
+Please assist with this request: The guest has been charged for an extra night incorrectly.,Billing,Billing_10
+Please assist with this request: A booking appears twice in the reservation system.,Reservations,Reservations_33
+Please assist with this request: The bathroom mirror has become detached.,Maintenance,Maintenance_39
+Please assist with this request: The bathroom soap dispenser needs refilling.,Housekeeping,Housekeeping_41
+The room television cannot connect to the hotel streaming service.,IT Support,IT_Support_43
+The television screen remains completely black.,Maintenance,Maintenance_06
+Please assist with this request: The hotel account has recorded an incorrect payment amount.,Billing,Billing_35
+The drainage system is producing a bad smell.,Maintenance,Maintenance_40
+Please assist with this request: The guest needs information about local sightseeing services.,Guest Services,Guest_Services_25
+Please assist with this request: The emergency exit door is not closing properly.,Maintenance,Maintenance_28
+The bathroom towels are stained.,Housekeeping,Housekeeping_10
+Please assist with this request: The guest would like an extra pillow.,Housekeeping,Housekeeping_05
+The guest wants to request a different room type.,Reservations,Reservations_45
+Please assist with this request: A visitor wants directions to the nearest hospital.,Guest Services,Guest_Services_35
+The staff member needs their password reset.,IT Support,IT_Support_18
+The corridor lighting has stopped working.,Maintenance,Maintenance_16
+The staff email application is not loading.,IT Support,IT_Support_07
+The corridor carpet needs vacuuming.,Housekeeping,Housekeeping_43
+The guest room carpet has been damaged by a water leak.,Maintenance,Maintenance_44
+Water is leaking from the bathroom ceiling.,Maintenance,Maintenance_02
+Please assist with this request: The hotel has not received the guest's online reservation.,Reservations,Reservations_44
+Please assist with this request: The guest says the booking dates are incorrect.,Reservations,Reservations_18
+The customer wants to check the availability of a family room.,Reservations,Reservations_49
+A visitor wants directions to the nearest hospital.,Guest Services,Guest_Services_35
+Please assist with this request: The guest wants to confirm their room availability.,Reservations,Reservations_20
+The kitchen oven is not heating correctly.,Maintenance,Maintenance_37
+Please assist with this request: The bathroom needs a complete cleaning.,Housekeeping,Housekeeping_18
+The guest wants to book an additional night.,Reservations,Reservations_29
+Please assist with this request: The guest disputes an additional cleaning fee.,Billing,Billing_19
+Please assist with this request: A guest wants to cancel one room from a multiple-room booking.,Reservations,Reservations_48
+Please assist with this request: The guest has requested fresh pillowcases.,Housekeeping,Housekeeping_32
+The conference room projector power supply is faulty.,Maintenance,Maintenance_42
+Please assist with this request: The CCTV monitoring workstation has stopped responding.,IT Support,IT_Support_29
+The guest has requested replacement towels.,Housekeeping,Housekeeping_47
+Please assist with this request: The guest disputes the cost of room service.,Billing,Billing_27
+The guest would like the minibar area cleaned.,Housekeeping,Housekeeping_17
+Please assist with this request: The customer wants to reserve an additional room.,Reservations,Reservations_08
+Please assist with this request: The customer says the total amount is higher than expected.,Billing,Billing_21
+Please assist with this request: The office scanner is not sending scanned documents.,IT Support,IT_Support_38
+A guest has requested help arranging a guided excursion.,Guest Services,Guest_Services_33
+Please assist with this request: The balcony door handle has come loose.,Maintenance,Maintenance_15
+A guest wants to cancel an existing booking.,Reservations,Reservations_04
+The reservation shows the wrong check-in date.,Reservations,Reservations_36
+The ceiling fan has stopped working.,Maintenance,Maintenance_13
+The guest has requested a fresh set of toiletries.,Housekeeping,Housekeeping_42
+Please assist with this request: The guest has been billed for a cancelled service.,Billing,Billing_37
+The bedsheets need to be replaced.,Housekeeping,Housekeeping_03
+Please assist with this request: The fire alarm panel displays a technical fault.,Maintenance,Maintenance_32
+The guest says they paid but the bill remains outstanding.,Billing,Billing_46
+Please assist with this request: The hotel application displays an unexpected error.,IT Support,IT_Support_23
+The wireless access point has stopped broadcasting.,IT Support,IT_Support_25
+Please assist with this request: The guest has requested two additional bath towels.,Housekeeping,Housekeeping_01
+Please assist with this request: The reservation system has not updated a booking change.,Reservations,Reservations_28
+Please assist with this request: The customer needs help completing a reservation.,Reservations,Reservations_46
+The visitor wants information about the hotel's recreational facilities.,Guest Services,Guest_Services_29
+Please assist with this request: A receptionist cannot log into their account.,IT Support,IT_Support_05
+Please assist with this request: The public restroom needs cleaning.,Housekeeping,Housekeeping_33
+Please assist with this request: The housekeeping trolley needs fresh linen.,Housekeeping,Housekeeping_19
+Please assist with this request: The room cleaning status has not been updated.,Housekeeping,Housekeeping_48
+The bathroom mirror has become detached.,Maintenance,Maintenance_39
+The guest has reported an unpleasant smell from the bedsheets.,Housekeeping,Housekeeping_39
+Please assist with this request: A guest has requested information about nearby attractions.,Guest Services,Guest_Services_15
+A group booking needs to be arranged for a conference.,Reservations,Reservations_19
+The customer wants to reserve adjoining rooms.,Reservations,Reservations_25
+The laundry washing machine is not starting.,Maintenance,Maintenance_36
+Please assist with this request: The customer wants to change the number of guests on a booking.,Reservations,Reservations_31
+Please assist with this request: The guest wants to request a different room type.,Reservations,Reservations_45
+Please assist with this request: The generator is showing a warning indicator.,Maintenance,Maintenance_41
+The guest needs help arranging a sightseeing tour.,Guest Services,Guest_Services_09
+The visitor wants directions to a nearby attraction.,Guest Services,Guest_Services_03
+The shower is producing only cold water.,Maintenance,Maintenance_04
+Please assist with this request: The guest disputes the amount charged for laundry services.,Billing,Billing_12
+The visitor needs help arranging a shuttle service.,Guest Services,Guest_Services_38
+Please assist with this request: The guest has requested a detailed breakdown of the bill.,Billing,Billing_15
+Please assist with this request: A group booking needs to be arranged for a conference.,Reservations,Reservations_19
+The guest has requested a wake-up call.,Guest Services,Guest_Services_07
+The hotel telephone management software is unavailable.,IT Support,IT_Support_20
+Please assist with this request: A reservation request has not received a confirmation.,Reservations,Reservations_30
+The customer wants to know the status of a refund.,Billing,Billing_17
+The access control software is not responding.,IT Support,IT_Support_44
+The customer says their card was charged after cancellation.,Billing,Billing_14
+The reservations team needs to investigate a booking discrepancy.,Reservations,Reservations_50
+Please assist with this request: A guest wants to speak with the hotel concierge.,Guest Services,Guest_Services_31
+Please assist with this request: The kitchen oven is not heating correctly.,Maintenance,Maintenance_37
+Please assist with this request: The room window cannot be opened.,Maintenance,Maintenance_20
+Please assist with this request: The guest has reported dust underneath the bed.,Housekeeping,Housekeeping_28
+The network connection is very slow on the second floor.,IT Support,IT_Support_10
+The guest has requested help locating their tour guide.,Guest Services,Guest_Services_36
+The payment terminal has lost its network connection.,IT Support,IT_Support_06
+Please assist with this request: The staff member needs their password reset.,IT Support,IT_Support_18
+The booking confirmation contains an incorrect guest name.,Reservations,Reservations_24
+The room safe is not opening with its code.,Maintenance,Maintenance_31
+The guest needs assistance carrying their luggage.,Guest Services,Guest_Services_01
+Please assist with this request: The employee cannot access the hotel intranet.,IT Support,IT_Support_30
+The staff member cannot access their work email.,IT Support,IT_Support_41
+The reception monitor is not displaying an image.,IT Support,IT_Support_15
+Please assist with this request: The television screen remains completely black.,Maintenance,Maintenance_06
+The guest says the deposit was not deducted from the final bill.,Billing,Billing_07
+Please assist with this request: The conference room projector power supply is faulty.,Maintenance,Maintenance_42
+The water supply valve is leaking.,Maintenance,Maintenance_46
+A receptionist cannot log into their account.,IT Support,IT_Support_05
+The guest wants to confirm their room availability.,Reservations,Reservations_20
+Please assist with this request: The guest has requested a porter to collect their luggage.,Guest Services,Guest_Services_18
+Please assist with this request: The drainage system is producing a bad smell.,Maintenance,Maintenance_40
+A payment was received but is missing from the hotel account.,Billing,Billing_18
+The floor has not been swept.,Housekeeping,Housekeeping_21
+Please assist with this request: The staff member cannot access their work email.,IT Support,IT_Support_41
+The front desk software is not saving changes.,IT Support,IT_Support_35
+The invoice contains an incorrect minibar charge.,Billing,Billing_08
+Please assist with this request: The housekeeping supervisor needs to inspect a room cleaning issue.,Housekeeping,Housekeeping_50
+A card payment is showing as pending.,Billing,Billing_33
+Please assist with this request: A guest wants to request a non-smoking room when booking.,Reservations,Reservations_38
+A customer wants to change the lead guest on a booking.,Reservations,Reservations_43
+Please assist with this request: The guest has requested help locating their tour guide.,Guest Services,Guest_Services_36
+Please assist with this request: The guest needs general assistance from the guest relations team.,Guest Services,Guest_Services_50
+The guest has requested assistance with a general enquiry.,Guest Services,Guest_Services_21
+The housekeeping team needs to collect used linen.,Housekeeping,Housekeeping_25
+A refund request has been submitted for an overpayment.,Billing,Billing_48
+Please assist with this request: The invoice has an incorrect tax amount.,Billing,Billing_20
+Please assist with this request: The room has not received its daily cleaning service.,Housekeeping,Housekeeping_23
+Please assist with this request: The electronic door lock is not accepting room cards.,Maintenance,Maintenance_05
+Please assist with this request: The visitor needs help arranging a shuttle service.,Guest Services,Guest_Services_38
+Please assist with this request: The guest needs a copy of their booking confirmation.,Reservations,Reservations_12
+The room curtains need cleaning.,Housekeeping,Housekeeping_45
+Please assist with this request: The room has dust on the furniture.,Housekeeping,Housekeeping_16
+The customer wants to make a booking for a family holiday.,Reservations,Reservations_37
+The hotel software requires technical troubleshooting.,IT Support,IT_Support_50
+The hotel has not received the guest's online reservation.,Reservations,Reservations_44
+The guest has been charged for services they did not use.,Billing,Billing_24
+The kitchen ventilation system has stopped.,Maintenance,Maintenance_43
+The booking system is showing an incorrect reservation status.,Reservations,Reservations_47
+Please assist with this request: The guest has reported an unpleasant smell from the bedsheets.,Housekeeping,Housekeeping_39
+Please assist with this request: The room needs to be prepared for an arriving guest.,Housekeeping,Housekeeping_27
+The guest disputes the cost of room service.,Billing,Billing_27
+The guest needs the bed linen changed during their stay.,Housekeeping,Housekeeping_49
+Please assist with this request: The room door closer is damaged.,Maintenance,Maintenance_38
+The elevator doors are not closing correctly.,Maintenance,Maintenance_47
+The printer driver is missing from the office computer.,IT Support,IT_Support_49
+The staircase handrail has become loose.,Maintenance,Maintenance_35
+Please assist with this request: The bathroom drainage is blocked.,Maintenance,Maintenance_08
+The property management system cannot be opened.,IT Support,IT_Support_03
+The guest needs additional hangers in the wardrobe.,Housekeeping,Housekeeping_30
+The main entrance automatic door is stuck.,Maintenance,Maintenance_45
+Please assist with this request: The guest has been charged the wrong accommodation rate.,Billing,Billing_49
+Please assist with this request: The guest needs additional shampoo and soap.,Housekeeping,Housekeeping_09
+The guest has requested help arranging a restaurant recommendation.,Guest Services,Guest_Services_42
+Please assist with this request: The final bill contains an unexpected restaurant charge.,Billing,Billing_03
+Please assist with this request: The elevator is not responding to floor buttons.,Maintenance,Maintenance_17
+The air conditioner is not cooling the guest room.,Maintenance,Maintenance_01
+Please assist with this request: The booking system is showing an incorrect reservation status.,Reservations,Reservations_47
+Please assist with this request: A booking modification request has been received.,Reservations,Reservations_16
+Please assist with this request: The guest has requested a car to visit the city.,Guest Services,Guest_Services_27
+A visitor needs assistance with wheelchair arrangements.,Guest Services,Guest_Services_17
+The guest says the booking dates are incorrect.,Reservations,Reservations_18
+The hotel application displays an unexpected error.,IT Support,IT_Support_23
+The toilet keeps overflowing after flushing.,Maintenance,Maintenance_12
+The customer says the total amount is higher than expected.,Billing,Billing_21
+The guest needs additional shampoo and soap.,Housekeeping,Housekeeping_09
+Please assist with this request: The main entrance automatic door is stuck.,Maintenance,Maintenance_45
+Please assist with this request: A guest has requested help arranging a guided excursion.,Guest Services,Guest_Services_33
+Please assist with this request: The payment terminal has lost its network connection.,IT Support,IT_Support_06
+An electrical socket is sparking.,Maintenance,Maintenance_10
+Please assist with this request: The guest has requested a copy of their invoice.,Billing,Billing_04
+The guest needs assistance recovering a lost personal item.,Guest Services,Guest_Services_11
+The room has not received its daily cleaning service.,Housekeeping,Housekeeping_23
+Please assist with this request: The IT team needs to configure a new staff workstation.,IT Support,IT_Support_45
+The office scanner is not sending scanned documents.,IT Support,IT_Support_38
+Please assist with this request: The customer wants to move their reservation to another date.,Reservations,Reservations_21
+A guest wants to speak with the hotel concierge.,Guest Services,Guest_Services_31
+The email server is rejecting outgoing messages.,IT Support,IT_Support_26
+Please assist with this request: The access control software is not responding.,IT Support,IT_Support_44
+The guest wants to check the status of a reservation.,Reservations,Reservations_15
+The guest says the room charge appears twice on the invoice.,Billing,Billing_01
+Please assist with this request: The conference room needs to be cleaned after an event.,Housekeeping,Housekeeping_34
+The emergency exit door is not closing properly.,Maintenance,Maintenance_28
+Please assist with this request: The customer wants to challenge an incorrect invoice entry.,Billing,Billing_47
+The swimming pool pump is not functioning.,Maintenance,Maintenance_24
+Please assist with this request: The elevator doors are not closing correctly.,Maintenance,Maintenance_47
+The hotel network switch is showing a fault.,IT Support,IT_Support_33
+The guest would like an extra pillow.,Housekeeping,Housekeeping_05
+The hotel Wi-Fi password is not being accepted.,IT Support,IT_Support_37
+Please assist with this request: The reservations team needs to investigate a booking discrepancy.,Reservations,Reservations_50
+Please assist with this request: The guest disputes a charge made during their stay.,Billing,Billing_40
+The guest disputes an additional cleaning fee.,Billing,Billing_19
+Please assist with this request: The guest has requested help arranging a restaurant recommendation.,Guest Services,Guest_Services_42
+The visitor wants information about nearby tourist attractions.,Guest Services,Guest_Services_41
+The customer has questioned a late checkout fee.,Billing,Billing_32
+The guest needs help arranging transport to the railway station.,Guest Services,Guest_Services_48
+Please assist with this request: The hotel network switch is showing a fault.,IT Support,IT_Support_33
+The payment receipt contains the wrong amount.,Billing,Billing_41
+Please assist with this request: The guest is asking whether a room is available next weekend.,Reservations,Reservations_09
+Please assist with this request: The staircase handrail has become loose.,Maintenance,Maintenance_35
+Please assist with this request: The network printer is showing an offline status.,IT Support,IT_Support_16
+Please assist with this request: A customer has disputed an incorrect payment.,Billing,Billing_02
+The hotel management application is displaying incorrect data.,IT Support,IT_Support_40
+The guest has been billed for a cancelled service.,Billing,Billing_37
+A visitor wants assistance finding a nearby shopping centre.,Guest Services,Guest_Services_26
+Please assist with this request: The reservation system shows the wrong departure date.,Reservations,Reservations_05
+Please assist with this request: The housekeeping team needs to collect used linen.,Housekeeping,Housekeeping_25
+The room carpet needs vacuuming.,Housekeeping,Housekeeping_13
+The guest has requested a detailed breakdown of the bill.,Billing,Billing_15
+Please assist with this request: A card payment is showing as pending.,Billing,Billing_33
+Please assist with this request: The corridor carpet needs vacuuming.,Housekeeping,Housekeeping_43
+Please assist with this request: The office computer cannot access shared files.,IT Support,IT_Support_14
+Please assist with this request: The hotel server has become unavailable.,IT Support,IT_Support_46
+Please assist with this request: The staff cannot access the shared drive.,IT Support,IT_Support_24
+The hotel server has become unavailable.,IT Support,IT_Support_46
+Please assist with this request: The wireless access point has stopped broadcasting.,IT Support,IT_Support_25
+Please assist with this request: A guest has requested a receipt for a completed payment.,Billing,Billing_22
+Please assist with this request: The guest needs assistance with an online booking.,Reservations,Reservations_26
+A customer wants to check whether their cancellation was recorded.,Reservations,Reservations_27
+The guest needs assistance with an online booking.,Reservations,Reservations_26
+The waste bin has not been emptied.,Housekeeping,Housekeeping_08
+Please assist with this request: The reception computer has frozen.,IT Support,IT_Support_02
+Please assist with this request: The floor has not been swept.,Housekeeping,Housekeeping_21
+The visitor needs help contacting a local transport provider.,Guest Services,Guest_Services_20
+Please assist with this request: The shower is producing only cold water.,Maintenance,Maintenance_04
+Please assist with this request: A customer wants to change their room category.,Reservations,Reservations_11
+Please assist with this request: An electrical socket is sparking.,Maintenance,Maintenance_10
+The room needs additional toilet paper.,Housekeeping,Housekeeping_37
+Please assist with this request: The payment transaction appears to have been processed twice.,Billing,Billing_26
+The air conditioning makes a loud vibrating noise.,Maintenance,Maintenance_29
+Please assist with this request: The guest needs assistance carrying their luggage.,Guest Services,Guest_Services_01
+A guest wants information about hotel check-out procedures.,Guest Services,Guest_Services_19
+The payment transaction appears to have been processed twice.,Billing,Billing_26
+A guest has requested help carrying shopping bags.,Guest Services,Guest_Services_12
+A visitor needs assistance contacting the concierge.,Guest Services,Guest_Services_06
+Please assist with this request: The kitchen dishwasher is leaking water.,Maintenance,Maintenance_25
+The visitor needs directions to the hotel restaurant.,Guest Services,Guest_Services_23
+Please assist with this request: The ceiling fan has stopped working.,Maintenance,Maintenance_13
+A guest has requested a receipt for a completed payment.,Billing,Billing_22
+The employee account has been locked.,IT Support,IT_Support_11
+Please assist with this request: The customer has reported an unexpected currency conversion charge.,Billing,Billing_42
+The customer wants to move their reservation to another date.,Reservations,Reservations_21
+The bedside power outlet is damaged.,Maintenance,Maintenance_22
+A customer wants an explanation of the service charge.,Billing,Billing_09
+Please assist with this request: The backup server is reporting a storage error.,IT Support,IT_Support_31
+A refund has not appeared on the customer's account.,Billing,Billing_05
+Please assist with this request: The database server is not responding to requests.,IT Support,IT_Support_39
+Please assist with this request: The guest has not received their booking reference.,Reservations,Reservations_35
+Please assist with this request: The visitor wants information about nearby tourist attractions.,Guest Services,Guest_Services_41
+Please assist with this request: The payment terminal rejected the guest's card.,Billing,Billing_06
+The guest has reported dust underneath the bed.,Housekeeping,Housekeeping_28
+The guest has requested an additional blanket.,Housekeeping,Housekeeping_14
+Please assist with this request: The guest wants information about the hotel's facilities.,Guest Services,Guest_Services_05
+Please assist with this request: The reservation details do not match the customer's confirmation.,Reservations,Reservations_10
+Please assist with this request: The hotel account shows an unpaid balance despite payment.,Billing,Billing_23
+The housekeeping staff need to remove used room-service dishes.,Housekeeping,Housekeeping_38
+Please assist with this request: The corridor lighting has stopped working.,Maintenance,Maintenance_16
+Please assist with this request: The housekeeping team missed the scheduled room cleaning.,Housekeeping,Housekeeping_07
+Please assist with this request: The toilet keeps overflowing after flushing.,Maintenance,Maintenance_12
+Please assist with this request: The room needs additional toilet paper.,Housekeeping,Housekeeping_37
+Please assist with this request: The guest wants to book an additional night.,Reservations,Reservations_29
+The guest room ceiling has a visible water stain.,Maintenance,Maintenance_34
+Please assist with this request: The air conditioning makes a loud vibrating noise.,Maintenance,Maintenance_29
+Please assist with this request: The guest needs assistance recovering a lost personal item.,Guest Services,Guest_Services_11
+The room key-card encoder is not connecting to the computer.,IT Support,IT_Support_12
+Please assist with this request: The refrigerator is making an unusual noise.,Maintenance,Maintenance_09
+Please assist with this request: The hotel software requires technical troubleshooting.,IT Support,IT_Support_50
+Please assist with this request: The barcode scanner is not recognised by the computer.,IT Support,IT_Support_28
+Please assist with this request: The visitor wants directions to a nearby attraction.,Guest Services,Guest_Services_03
+Please assist with this request: The customer wants to make a booking for a family holiday.,Reservations,Reservations_37
+The housekeeping team needs to prepare a vacant room.,Housekeeping,Housekeeping_46
+A visitor wants information about local transport.,Guest Services,Guest_Services_10
+Please assist with this request: The customer wants to shorten their planned stay.,Reservations,Reservations_14
+Please assist with this request: The staff computer keeps restarting unexpectedly.,IT Support,IT_Support_36
+The restaurant air conditioning is not working.,Maintenance,Maintenance_48
+The bathroom soap dispenser needs refilling.,Housekeeping,Housekeeping_41
+Please assist with this request: The guest wants help booking a local tour.,Guest Services,Guest_Services_16
+A guest has requested information about nearby attractions.,Guest Services,Guest_Services_15
+Please assist with this request: A visitor needs assistance contacting the concierge.,Guest Services,Guest_Services_06
+Please assist with this request: The bedroom light switch is broken.,Maintenance,Maintenance_03
+Please assist with this request: The wardrobe door has come off its hinges.,Maintenance,Maintenance_23
+The guest needs general assistance from the guest relations team.,Guest Services,Guest_Services_50
+The customer needs assistance modifying a group reservation.,Reservations,Reservations_39
+The hotel account has recorded an incorrect payment amount.,Billing,Billing_35
+The refrigerator is making an unusual noise.,Maintenance,Maintenance_09
+The kitchen dishwasher is leaking water.,Maintenance,Maintenance_25
+Please assist with this request: The guest wants to confirm whether their booking is active.,Reservations,Reservations_40
+Please assist with this request: The guest wants an explanation of the tax calculation.,Billing,Billing_44
+Please assist with this request: Water is leaking from the bathroom ceiling.,Maintenance,Maintenance_02
+The guest wants an explanation of the tax calculation.,Billing,Billing_44
+The invoice has an incorrect tax amount.,Billing,Billing_20
+The visitor needs information about local cultural activities.,Guest Services,Guest_Services_32
+Please assist with this request: The customer wants to know the status of a refund.,Billing,Billing_17
+A guest has requested a taxi to the airport.,Guest Services,Guest_Services_02
+Please assist with this request: The reservation database is showing an error.,IT Support,IT_Support_13
+The water pressure in the shower is extremely low.,Maintenance,Maintenance_14
+A duplicate transaction appears on the payment statement.,Billing,Billing_13
+Please assist with this request: The conference room computer cannot connect to the projector.,IT Support,IT_Support_32
+The restaurant refrigerator is not maintaining temperature.,Maintenance,Maintenance_26
+Please assist with this request: The reception monitor is not displaying an image.,IT Support,IT_Support_15
+Please assist with this request: The hot water supply has stopped throughout the floor.,Maintenance,Maintenance_19
+Please assist with this request: The bathroom mirror needs cleaning.,Housekeeping,Housekeeping_29
+Please assist with this request: The internet connection keeps disconnecting.,IT Support,IT_Support_19
+A guest wants to request a non-smoking room when booking.,Reservations,Reservations_38
+Please assist with this request: The housekeeping staff need to remove used room-service dishes.,Housekeeping,Housekeeping_38
+The customer wants to reserve an additional room.,Reservations,Reservations_08
+Please assist with this request: The visitor wants information about the hotel's recreational facilities.,Guest Services,Guest_Services_29
+The room cleaning status has not been updated.,Housekeeping,Housekeeping_48
+Please assist with this request: A booking confirmation email has not arrived.,Reservations,Reservations_02
+The guest wants to confirm whether their booking is active.,Reservations,Reservations_40
+Please assist with this request: The guest wants to extend their current reservation.,Reservations,Reservations_06
+Please assist with this request: The guest room ceiling has a visible water stain.,Maintenance,Maintenance_34
+Please assist with this request: A visitor wants information about local transport.,Guest Services,Guest_Services_10
+The restaurant tables need cleaning after service.,Housekeeping,Housekeeping_35
+Please assist with this request: The guest needs assistance with their travel arrangements.,Guest Services,Guest_Services_34
+The guest has requested fresh pillowcases.,Housekeeping,Housekeeping_32
+Please assist with this request: The guest has requested replacement towels.,Housekeeping,Housekeeping_47
+The room needs to be prepared for an arriving guest.,Housekeeping,Housekeeping_27
+Please assist with this request: The guest cannot find their confirmed reservation.,Reservations,Reservations_01
+A guest has requested help arranging a birthday surprise.,Guest Services,Guest_Services_24
+Please assist with this request: The room account contains a duplicate restaurant transaction.,Billing,Billing_43
+Please assist with this request: A visitor needs assistance with wheelchair arrangements.,Guest Services,Guest_Services_17
+Please assist with this request: The room has not been cleaned after checkout.,Housekeeping,Housekeeping_02
+A guest needs information about available hotel services.,Guest Services,Guest_Services_46
+The room door closer is damaged.,Maintenance,Maintenance_38
+The guest disputes the amount charged for laundry services.,Billing,Billing_12
+Please assist with this request: The customer needs assistance modifying a group reservation.,Reservations,Reservations_39
+Please assist with this request: The bathroom towels are stained.,Housekeeping,Housekeeping_10
+A guest has requested information about local events.,Guest Services,Guest_Services_49
+Please assist with this request: A refund has not appeared on the customer's account.,Billing,Billing_05
+Please assist with this request: The payment receipt contains the wrong amount.,Billing,Billing_41
+Please assist with this request: The front desk printer is not responding.,IT Support,IT_Support_04
+The guest has requested a porter to collect their luggage.,Guest Services,Guest_Services_18
+The guest has requested a car to visit the city.,Guest Services,Guest_Services_27
+Please assist with this request: The guest has requested assistance with a general enquiry.,Guest Services,Guest_Services_21
+The final bill contains an unexpected restaurant charge.,Billing,Billing_03
+The electronic door lock is not accepting room cards.,Maintenance,Maintenance_05
+Please assist with this request: The guest has requested a porter for their departure.,Guest Services,Guest_Services_39
+The hot water supply has stopped throughout the floor.,Maintenance,Maintenance_19
+Please assist with this request: The guest has reported dirty bedsheets.,Housekeeping,Housekeeping_20
+Please assist with this request: The reservation application is not synchronising.,IT Support,IT_Support_27
+Please assist with this request: A guest has requested a taxi to the airport.,Guest Services,Guest_Services_02
+A reservation was created for the wrong room type.,Reservations,Reservations_22
+Please assist with this request: The bathroom tap continues dripping when closed.,Maintenance,Maintenance_30
+Please assist with this request: The used blankets need to be changed.,Housekeeping,Housekeeping_06
+Please assist with this request: The visitor needs information about local cultural activities.,Guest Services,Guest_Services_32
+A guest needs help arranging transportation for a family member.,Guest Services,Guest_Services_28
+The conference room computer cannot connect to the projector.,IT Support,IT_Support_32
+Please assist with this request: A reservation is missing from the hotel booking system.,Reservations,Reservations_13
+Please assist with this request: The printer driver is missing from the office computer.,IT Support,IT_Support_49
+The guest has requested a baby cot to be prepared.,Housekeeping,Housekeeping_26
+The guest cannot access the internet using their laptop.,IT Support,IT_Support_34
+The reservation details do not match the customer's confirmation.,Reservations,Reservations_10
+A booking modification request has been received.,Reservations,Reservations_16
+The room window cannot be opened.,Maintenance,Maintenance_20
+Please assist with this request: The room rate on the invoice differs from the confirmed rate.,Billing,Billing_16
+Please assist with this request: A guest needs help arranging airport transportation.,Guest Services,Guest_Services_04
+The housekeeping supervisor needs to inspect a room cleaning issue.,Housekeeping,Housekeeping_50
+Please assist with this request: A guest needs help arranging transportation for a family member.,Guest Services,Guest_Services_28
+The guest requested fresh towels after using the swimming pool.,Housekeeping,Housekeeping_24
+The customer says the deposit has not been returned.,Billing,Billing_36
+The customer wants to add another person to the reservation.,Reservations,Reservations_17
+Please assist with this request: The guest requested fresh towels after using the swimming pool.,Housekeeping,Housekeeping_24
+The payment receipt has not been issued.,Billing,Billing_11
+The guest needs information about local sightseeing services.,Guest Services,Guest_Services_25
+Please assist with this request: The visitor wants directions to the nearest pharmacy.,Guest Services,Guest_Services_13
+Please assist with this request: A booking has been recorded under an incorrect name.,Reservations,Reservations_07
+Please assist with this request: The bed needs to be remade.,Housekeeping,Housekeeping_12
+A booking confirmation email has not arrived.,Reservations,Reservations_02
+The room thermostat does not change the temperature.,Maintenance,Maintenance_49
+Please assist with this request: The guest needs a replacement bath mat.,Housekeeping,Housekeeping_22
+Please assist with this request: The hotel telephone management software is unavailable.,IT Support,IT_Support_20
+Please assist with this request: A duplicate transaction appears on the payment statement.,Billing,Billing_13
+Please assist with this request: The room thermostat does not change the temperature.,Maintenance,Maintenance_49
+The visitor wants directions to the nearest pharmacy.,Guest Services,Guest_Services_13
+Please assist with this request: The hotel management application is displaying incorrect data.,IT Support,IT_Support_40
+Please assist with this request: The reception computer cannot connect to the network.,IT Support,IT_Support_47
+Please assist with this request: The customer is asking about a payment confirmation.,Billing,Billing_39
+The bed needs to be remade.,Housekeeping,Housekeeping_12
+Please assist with this request: The guest has requested a fresh set of toiletries.,Housekeeping,Housekeeping_42
+The reception computer has frozen.,IT Support,IT_Support_02
+Please assist with this request: A guest has requested help carrying shopping bags.,Guest Services,Guest_Services_12
+The staff cannot access the shared drive.,IT Support,IT_Support_24
+A booking has been recorded under an incorrect name.,Reservations,Reservations_07
+Please assist with this request: The customer cannot understand the charges on the invoice.,Billing,Billing_29
+The guest disputes a charge made during their stay.,Billing,Billing_40
+Please assist with this request: The finance team needs to review a disputed hotel bill.,Billing,Billing_50
+Please assist with this request: The guest wants to check the status of a reservation.,Reservations,Reservations_15
+The guest has requested help arranging a local excursion.,Guest Services,Guest_Services_45
+Please assist with this request: The room carpet needs vacuuming.,Housekeeping,Housekeeping_13
+Please assist with this request: The reservation was assigned to the wrong arrival date.,Reservations,Reservations_41
+Please assist with this request: The room key-card encoder is not connecting to the computer.,IT Support,IT_Support_12
+A guest wants to know where the hotel fitness centre is located.,Guest Services,Guest_Services_22
+Please assist with this request: The boiler is showing a maintenance warning.,Maintenance,Maintenance_27
+Please assist with this request: The network connection is very slow on the second floor.,IT Support,IT_Support_10
+Please assist with this request: The bathroom toiletries need replenishment.,Housekeeping,Housekeeping_15
+Please assist with this request: A reservation was created for the wrong room type.,Reservations,Reservations_22
+Please assist with this request: The visitor has asked for assistance with a travel enquiry.,Guest Services,Guest_Services_47
+Please assist with this request: The guest has been charged for services they did not use.,Billing,Billing_24
+Please assist with this request: The guest wants to request an early arrival as part of their booking.,Reservations,Reservations_23
+Please assist with this request: The guest needs help arranging transport to the railway station.,Guest Services,Guest_Services_48
+The customer wants to enquire about room availability.,Reservations,Reservations_34
+A customer has disputed an incorrect payment.,Billing,Billing_02
+The visitor wants to know how to contact the hotel concierge.,Guest Services,Guest_Services_44
+The reservation was assigned to the wrong arrival date.,Reservations,Reservations_41
+The employee is receiving an authentication error.,IT Support,IT_Support_48
+The guest cannot find their confirmed reservation.,Reservations,Reservations_01
+The customer has reported an unexpected currency conversion charge.,Billing,Billing_42
+Please assist with this request: The invoice contains an incorrect minibar charge.,Billing,Billing_08
+The housekeeping team missed the scheduled room cleaning.,Housekeeping,Housekeeping_07
+Please assist with this request: The guest wants the room cleaned before the afternoon.,Housekeeping,Housekeeping_40
+Please assist with this request: The payment receipt has not been issued.,Billing,Billing_11
+Please assist with this request: The guest wants a corrected invoice.,Billing,Billing_34
+Please assist with this request: The customer wants clarification about a deposit deduction.,Billing,Billing_25
+Please assist with this request: A guest wants information about public transport routes.,Guest Services,Guest_Services_37
+A guest wants recommendations for local restaurants.,Guest Services,Guest_Services_08
+Please assist with this request: The guest has requested a baby cot to be prepared.,Housekeeping,Housekeeping_26
+The guest wants to add a child to an existing reservation.,Reservations,Reservations_42
+Please assist with this request: The hotel website is not loading on the office computer.,IT Support,IT_Support_17
+A guest needs help arranging airport transportation.,Guest Services,Guest_Services_04
+Please assist with this request: The customer wants to reserve adjoining rooms.,Reservations,Reservations_25
+The public restroom needs cleaning.,Housekeeping,Housekeeping_33
+Please assist with this request: The guest needs help arranging a sightseeing tour.,Guest Services,Guest_Services_09
+The housekeeping trolley needs fresh linen.,Housekeeping,Housekeeping_19
+The payment terminal rejected the guest's card.,Billing,Billing_06
+Please assist with this request: The guest needs the bed linen changed during their stay.,Housekeeping,Housekeeping_49
+The guest has not received their booking reference.,Reservations,Reservations_35
+The employee cannot access the hotel intranet.,IT Support,IT_Support_30
+The hotel website is not loading on the office computer.,IT Support,IT_Support_17
+Please assist with this request: The waste bin has not been emptied.,Housekeeping,Housekeeping_08
+The guest has requested fresh drinking glasses.,Housekeeping,Housekeeping_11
+A payment reversal has not been reflected in the account.,Billing,Billing_45
+The guest has requested a porter for their departure.,Guest Services,Guest_Services_39
+A guest needs assistance with a special accessibility request.,Guest Services,Guest_Services_43
+The reservation database is showing an error.,IT Support,IT_Support_13
+Please assist with this request: The customer wants to enquire about room availability.,Reservations,Reservations_34
+The customer cannot understand the charges on the invoice.,Billing,Billing_29
+Please assist with this request: A guest has requested help arranging a birthday surprise.,Guest Services,Guest_Services_24
+Please assist with this request: The guest has requested an additional blanket.,Housekeeping,Housekeeping_14
+The customer needs help completing a reservation.,Reservations,Reservations_46
+Please assist with this request: The room television cannot connect to the hotel streaming service.,IT Support,IT_Support_43
+Please assist with this request: A customer wants to check whether their cancellation was recorded.,Reservations,Reservations_27
+Please assist with this request: The bedside power outlet is damaged.,Maintenance,Maintenance_22
+Please assist with this request: The bathroom floor has not been mopped.,Housekeeping,Housekeeping_04
+A booking appears twice in the reservation system.,Reservations,Reservations_33
+The hotel account shows an unpaid balance despite payment.,Billing,Billing_23
+Please assist with this request: The guest would like the minibar area cleaned.,Housekeeping,Housekeeping_17
+Please assist with this request: A refund request has been submitted for an overpayment.,Billing,Billing_48
+The wardrobe door has come off its hinges.,Maintenance,Maintenance_23
+Please assist with this request: The restaurant tables need cleaning after service.,Housekeeping,Housekeeping_35
+Please assist with this request: The water heater is making unusual sounds.,Maintenance,Maintenance_33
+Please assist with this request: The network connection in the restaurant has failed.,IT Support,IT_Support_42
+Please assist with this request: The kitchen ventilation system has stopped.,Maintenance,Maintenance_43
+The computer at reception is running extremely slowly.,IT Support,IT_Support_22
+The guest needs an additional mattress.,Housekeeping,Housekeeping_44
+The guest needs assistance arranging a special celebration.,Guest Services,Guest_Services_14
+Please assist with this request: The guest needs additional hangers in the wardrobe.,Housekeeping,Housekeeping_30
+The room heater is not producing any heat.,Maintenance,Maintenance_07
+Please assist with this request: A pipe has burst near the laundry area.,Maintenance,Maintenance_18
+The balcony door handle has come loose.,Maintenance,Maintenance_15
+The guest has requested a replacement duvet.,Housekeeping,Housekeeping_36
+The guest needs a replacement bath mat.,Housekeeping,Housekeeping_22
+The internet connection keeps disconnecting.,IT Support,IT_Support_19
+Please assist with this request: The customer has questioned a late checkout fee.,Billing,Billing_32
+The guest has been charged the wrong accommodation rate.,Billing,Billing_49
+Please assist with this request: The employee account has been locked.,IT Support,IT_Support_11
+The guest wants to request an early arrival as part of their booking.,Reservations,Reservations_23
+Please assist with this request: The restaurant air conditioning is not working.,Maintenance,Maintenance_48
+Please assist with this request: The restaurant refrigerator is not maintaining temperature.,Maintenance,Maintenance_26
+The card payment system cannot communicate with the server.,IT Support,IT_Support_21
+Please assist with this request: A guest wants to cancel an existing booking.,Reservations,Reservations_04
+Please assist with this request: A visitor wants assistance finding a nearby shopping centre.,Guest Services,Guest_Services_26
+The guest is asking whether a room is available next weekend.,Reservations,Reservations_09
+The guest wants the room cleaned before the afternoon.,Housekeeping,Housekeeping_40
+The restaurant bill was added to the wrong room account.,Billing,Billing_31
+The customer wants to shorten their planned stay.,Reservations,Reservations_14
+Please assist with this request: The bathroom exhaust fan is not operating.,Maintenance,Maintenance_21
+The reservation system has not updated a booking change.,Reservations,Reservations_28
+The guest needs a copy of their booking confirmation.,Reservations,Reservations_12
+The front desk printer is not responding.,IT Support,IT_Support_04
+The visitor has asked for assistance with a travel enquiry.,Guest Services,Guest_Services_47
+The network connection in the restaurant has failed.,IT Support,IT_Support_42
+The guest has requested assistance with a mobility requirement.,Guest Services,Guest_Services_30
+Please assist with this request: A guest has requested information about local events.,Guest Services,Guest_Services_49
+The barcode scanner is not recognised by the computer.,IT Support,IT_Support_28
+Please assist with this request: The guest cannot connect to the wireless network.,IT Support,IT_Support_09
+The bedroom light switch is broken.,Maintenance,Maintenance_03
+The CCTV monitoring workstation has stopped responding.,IT Support,IT_Support_29
+Please assist with this request: The guest wants to transfer a reservation to another person.,Reservations,Reservations_32
+Please assist with this request: The customer wants to add another person to the reservation.,Reservations,Reservations_17
+The room rate on the invoice differs from the confirmed rate.,Billing,Billing_16
+The guest has requested two additional bath towels.,Housekeeping,Housekeeping_01
+The office computer cannot access shared files.,IT Support,IT_Support_14
+The customer wants clarification about a deposit deduction.,Billing,Billing_25
+Please assist with this request: The booking confirmation contains an incorrect guest name.,Reservations,Reservations_24
+Please assist with this request: The reservation shows the wrong check-in date.,Reservations,Reservations_36
+Please assist with this request: The staff email application is not loading.,IT Support,IT_Support_07
+Please assist with this request: The guest has requested assistance with a mobility requirement.,Guest Services,Guest_Services_30
+Please assist with this request: The guest has requested a replacement duvet.,Housekeeping,Housekeeping_36
+A maintenance technician is needed to inspect a damaged ceiling.,Maintenance,Maintenance_50
+The reception computer cannot connect to the network.,IT Support,IT_Support_47
+Please assist with this request: The hotel booking software keeps crashing.,IT Support,IT_Support_08
+Please assist with this request: The room safe is not opening with its code.,Maintenance,Maintenance_31
+The guest has requested a copy of their invoice.,Billing,Billing_04
+Please assist with this request: The swimming pool pump is not functioning.,Maintenance,Maintenance_24
+The elevator is not responding to floor buttons.,Maintenance,Maintenance_17
+Please assist with this request: A customer wants an explanation of the service charge.,Billing,Billing_09
+Please assist with this request: The guest cannot access the internet using their laptop.,IT Support,IT_Support_34
+Please assist with this request: The guest needs assistance arranging a special celebration.,Guest Services,Guest_Services_14
+The hotel Wi-Fi network is unavailable.,IT Support,IT_Support_01
+The bathroom needs a complete cleaning.,Housekeeping,Housekeeping_18
+Please assist with this request: The water pressure in the shower is extremely low.,Maintenance,Maintenance_14
+A reservation is missing from the hotel booking system.,Reservations,Reservations_13
+Please assist with this request: The customer wants to change their arrival date.,Reservations,Reservations_03
+The network printer is showing an offline status.,IT Support,IT_Support_16
+Please assist with this request: A payment reversal has not been reflected in the account.,Billing,Billing_45
+The backup server is reporting a storage error.,IT Support,IT_Support_31
+A guest needs assistance with a general hotel service request.,Guest Services,Guest_Services_40
+The IT team needs to configure a new staff workstation.,IT Support,IT_Support_45
+The guest has been charged for an extra night incorrectly.,Billing,Billing_10
+Please assist with this request: A guest needs information about available hotel services.,Guest Services,Guest_Services_46
+The finance team needs to review a disputed hotel bill.,Billing,Billing_50
+The guest has reported dirty bedsheets.,Housekeeping,Housekeeping_20
+The fire alarm panel displays a technical fault.,Maintenance,Maintenance_32
+Please assist with this request: The customer says the deposit has not been returned.,Billing,Billing_36
+The bathroom toiletries need replenishment.,Housekeeping,Housekeeping_15
+Please assist with this request: The guest wants to add a child to an existing reservation.,Reservations,Reservations_42
+A customer wants to change their room category.,Reservations,Reservations_11
+The water heater is making unusual sounds.,Maintenance,Maintenance_33
+The bathroom drainage is blocked.,Maintenance,Maintenance_08
+The bathroom mirror needs cleaning.,Housekeeping,Housekeeping_29
+The bathroom exhaust fan is not operating.,Maintenance,Maintenance_21
+The customer wants to challenge an incorrect invoice entry.,Billing,Billing_47
+Please assist with this request: A guest needs assistance with a general hotel service request.,Guest Services,Guest_Services_40
+Please assist with this request: The guest needs an additional mattress.,Housekeeping,Housekeeping_44
+The guest cannot connect to the wireless network.,IT Support,IT_Support_09
+The boiler is showing a maintenance warning.,Maintenance,Maintenance_27
+Please assist with this request: A guest wants information about hotel check-out procedures.,Guest Services,Guest_Services_19
+Please assist with this request: The employee is receiving an authentication error.,IT Support,IT_Support_48
+Please assist with this request: The email server is rejecting outgoing messages.,IT Support,IT_Support_26
+Please assist with this request: The restaurant bill was added to the wrong room account.,Billing,Billing_31
+Please assist with this request: A billing adjustment is required for an incorrect room rate.,Billing,Billing_28
+Please assist with this request: The customer wants to check the availability of a family room.,Reservations,Reservations_49
+Please assist with this request: The front desk software is not saving changes.,IT Support,IT_Support_35
+Please assist with this request: The hotel Wi-Fi network is unavailable.,IT Support,IT_Support_01
+Please assist with this request: The room service cleaning checklist has not been completed.,Housekeeping,Housekeeping_31
+Please assist with this request: The guest says the room charge appears twice on the invoice.,Billing,Billing_01
+The customer is asking about a payment confirmation.,Billing,Billing_39
+Please assist with this request: The bedsheets need to be replaced.,Housekeeping,Housekeeping_03
+Please assist with this request: The guest has requested help arranging a local excursion.,Guest Services,Guest_Services_45
+Please assist with this request: The air conditioner is not cooling the guest room.,Maintenance,Maintenance_01
+A reservation request has not received a confirmation.,Reservations,Reservations_30
+The generator is showing a warning indicator.,Maintenance,Maintenance_41
+Please assist with this request: The property management system cannot be opened.,IT Support,IT_Support_03
+A pipe has burst near the laundry area.,Maintenance,Maintenance_18
+The reservation system shows the wrong departure date.,Reservations,Reservations_05
+Please assist with this request: The customer says their card was charged after cancellation.,Billing,Billing_14
+A billing adjustment is required for an incorrect room rate.,Billing,Billing_28
+The guest needs assistance with their travel arrangements.,Guest Services,Guest_Services_34
+Please assist with this request: The water supply valve is leaking.,Maintenance,Maintenance_46
+Please assist with this request: The visitor needs help contacting a local transport provider.,Guest Services,Guest_Services_20
+Please assist with this request: The visitor needs directions to the hotel restaurant.,Guest Services,Guest_Services_23
+Please assist with this request: The card payment system cannot communicate with the server.,IT Support,IT_Support_21
+Please assist with this request: The room heater is not producing any heat.,Maintenance,Maintenance_07
+Please assist with this request: A guest wants recommendations for local restaurants.,Guest Services,Guest_Services_08
+Please assist with this request: The visitor wants to know how to contact the hotel concierge.,Guest Services,Guest_Services_44
+Please assist with this request: The hotel Wi-Fi password is not being accepted.,IT Support,IT_Support_37
+The conference room needs to be cleaned after an event.,Housekeeping,Housekeeping_34
+A guest wants to cancel one room from a multiple-room booking.,Reservations,Reservations_48
+The room account contains a duplicate restaurant transaction.,Billing,Billing_43
+Please assist with this request: A customer wants to change the lead guest on a booking.,Reservations,Reservations_43
+The customer wants to change their arrival date.,Reservations,Reservations_03
+Please assist with this request: The computer at reception is running extremely slowly.,IT Support,IT_Support_22
+The guest wants to transfer a reservation to another person.,Reservations,Reservations_32
+Please assist with this request: The room curtains need cleaning.,Housekeeping,Housekeeping_45
+Please assist with this request: The invoice includes an incorrect minibar transaction.,Billing,Billing_38
+The guest wants to extend their current reservation.,Reservations,Reservations_06
+The bathroom tap continues dripping when closed.,Maintenance,Maintenance_30
+The invoice includes an incorrect minibar transaction.,Billing,Billing_38
+The customer wants to change the number of guests on a booking.,Reservations,Reservations_31
+The reservation application is not synchronising.,IT Support,IT_Support_27
+Please assist with this request: The air conditioning unit is leaking water.,Maintenance,Maintenance_11
+Please assist with this request: The guest has requested a wake-up call.,Guest Services,Guest_Services_07
+Please assist with this request: The guest says their refund amount is incorrect.,Billing,Billing_30
+The room service cleaning checklist has not been completed.,Housekeeping,Housekeeping_31
+The database server is not responding to requests.,IT Support,IT_Support_39
+Please assist with this request: The housekeeping team needs to prepare a vacant room.,Housekeeping,Housekeeping_46
+Please assist with this request: A guest needs assistance with a special accessibility request.,Guest Services,Guest_Services_43
+Please assist with this request: The guest says the deposit was not deducted from the final bill.,Billing,Billing_07
+Please assist with this request: The guest says they paid but the bill remains outstanding.,Billing,Billing_46
+Please assist with this request: A guest wants to know where the hotel fitness centre is located.,Guest Services,Guest_Services_22
+The guest wants information about the hotel's facilities.,Guest Services,Guest_Services_05
+The room has dust on the furniture.,Housekeeping,Housekeeping_16
+Please assist with this request: A maintenance technician is needed to inspect a damaged ceiling.,Maintenance,Maintenance_50
+A guest wants information about public transport routes.,Guest Services,Guest_Services_37
+Please assist with this request: The guest room carpet has been damaged by a water leak.,Maintenance,Maintenance_44
+The guest says their refund amount is incorrect.,Billing,Billing_30
+The guest wants help booking a local tour.,Guest Services,Guest_Services_16
+The hotel booking software keeps crashing.,IT Support,IT_Support_08
+The guest wants a corrected invoice.,Billing,Billing_34
+Please assist with this request: The guest has requested fresh drinking glasses.,Housekeeping,Housekeeping_11
+The air conditioning unit is leaking water.,Maintenance,Maintenance_11
+Please assist with this request: The laundry washing machine is not starting.,Maintenance,Maintenance_36
+The bathroom floor has not been mopped.,Housekeeping,Housekeeping_04
+The staff computer keeps restarting unexpectedly.,IT Support,IT_Support_36
+Please assist with this request: A payment was received but is missing from the hotel account.,Billing,Billing_18
+The room has not been cleaned after checkout.,Housekeeping,Housekeeping_02

@@ -1,0 +1,1201 @@
+ticket_description,category,template_id
+The booking dates are incorrect in room 101.,Reservations,Reservations_18
+A payment was not recorded in room 412.,Billing,Billing_07
+The air conditioning in the reception area is making a loud noise.,Maintenance,Maintenance_11
+The hotel booking system in the conference area is unavailable.,IT Support,IT_Support_04
+The television in the second floor will not turn on.,Maintenance,Maintenance_06
+A reservation is missing from the system in room 412.,Reservations,Reservations_13
+A housekeeping inspection is needed in the hotel.,Housekeeping,Housekeeping_13
+A customer needs help understanding a bill in the reception area.,Billing,Billing_18
+The guest cannot connect to the network in the reception area.,IT Support,IT_Support_02
+An unexpected charge appears on a bill in the lobby.,Billing,Billing_06
+A customer is disputing a payment in room 412.,Billing,Billing_03
+The door lock in room 101 is not functioning.,Maintenance,Maintenance_05
+The door lock in the restaurant is not functioning.,Maintenance,Maintenance_05
+A refund request was received in the reception area.,Billing,Billing_05
+Please arrange room cleaning in the conference area.,Housekeeping,Housekeeping_05
+A furniture item in the conference area is broken.,Maintenance,Maintenance_18
+The wireless network in the lobby is very slow.,IT Support,IT_Support_13
+A guest has a lost property enquiry at room 305.,Guest Services,Guest_Services_17
+A guest requested an invoice in the restaurant.,Billing,Billing_04
+The computer in the conference area is not responding.,IT Support,IT_Support_03
+The room in the restaurant needs a fresh setup.,Housekeeping,Housekeeping_19
+The guest needs luggage assistance in the lobby.,Guest Services,Guest_Services_01
+Sightseeing information is requested in the hotel.,Guest Services,Guest_Services_08
+The bathroom in the conference area needs attention.,Housekeeping,Housekeeping_15
+The air conditioning in the second floor is making a loud noise.,Maintenance,Maintenance_11
+Used towels need replacing in room 305.,Housekeeping,Housekeeping_08
+Sightseeing information is requested in room 204.,Guest Services,Guest_Services_08
+The hotel application in room 101 keeps crashing.,IT Support,IT_Support_18
+The scheduled cleaning in room 412 was missed.,Housekeeping,Housekeeping_16
+The computer system in the conference area needs technical support.,IT Support,IT_Support_20
+A housekeeping refresh is requested in room 101.,Housekeeping,Housekeeping_20
+An incorrect room charge appears on a bill in room 305.,Billing,Billing_10
+A guest needs help carrying bags in the lobby.,Guest Services,Guest_Services_10
+A guest has a general enquiry at the restaurant.,Guest Services,Guest_Services_13
+More soap and shampoo are needed in room 204.,Housekeeping,Housekeeping_17
+The computer system in room 204 needs technical support.,IT Support,IT_Support_20
+The computer in room 412 is not responding.,IT Support,IT_Support_03
+A plumbing problem has been reported in the conference area.,Maintenance,Maintenance_08
+A housekeeping inspection is needed in the conference area.,Housekeeping,Housekeeping_13
+Please assist with a special guest request in room 101.,Guest Services,Guest_Services_06
+A reservation appears under the wrong name in room 101.,Reservations,Reservations_07
+The air conditioning in room 101 is making a loud noise.,Maintenance,Maintenance_11
+A booking modification is requested in the conference area.,Reservations,Reservations_11
+The scheduled cleaning in room 305 was missed.,Housekeeping,Housekeeping_16
+A refund has not appeared in room 412.,Billing,Billing_16
+The bathroom in the lobby needs attention.,Housekeeping,Housekeeping_15
+The scheduled cleaning in room 204 was missed.,Housekeeping,Housekeeping_16
+The light in the reception area is broken.,Maintenance,Maintenance_03
+The door lock in room 412 is not functioning.,Maintenance,Maintenance_05
+Please arrange room cleaning in the reception area.,Housekeeping,Housekeeping_05
+A guest needs directions to the restaurant from the second floor.,Guest Services,Guest_Services_14
+A customer wants to change the room type in the hotel.,Reservations,Reservations_14
+More soap and shampoo are needed in the lobby.,Housekeeping,Housekeeping_17
+The lighting system in the conference area has stopped working.,Maintenance,Maintenance_17
+A guest wants to confirm a room booking in the conference area.,Reservations,Reservations_12
+An additional blanket is requested in room 204.,Housekeeping,Housekeeping_14
+A room charge appears twice in room 204.,Billing,Billing_19
+The booking dates are incorrect in room 305.,Reservations,Reservations_18
+The guest cannot find a reservation in the second floor.,Reservations,Reservations_01
+Dirty towels need replacing in the second floor.,Housekeeping,Housekeeping_18
+Fresh bed linen is required in room 204.,Housekeeping,Housekeeping_11
+The window handle in the conference area is damaged.,Maintenance,Maintenance_16
+The room in room 412 needs cleaning.,Housekeeping,Housekeeping_02
+The refrigerator in room 204 is not cooling.,Maintenance,Maintenance_09
+The lighting system in the hotel has stopped working.,Maintenance,Maintenance_17
+A hotel payment needs to be reviewed in room 204.,Billing,Billing_20
+The television in room 101 will not turn on.,Maintenance,Maintenance_06
+The hotel booking system in the hotel is unavailable.,IT Support,IT_Support_04
+The email system in room 101 is unavailable.,IT Support,IT_Support_15
+The hotel software in room 412 displays an error.,IT Support,IT_Support_10
+The computer in room 305 is not responding.,IT Support,IT_Support_03
+The ceiling fan in the hotel is not rotating.,Maintenance,Maintenance_14
+A guest wants to check booking status in room 204.,Reservations,Reservations_20
+The television in room 305 will not turn on.,Maintenance,Maintenance_06
+A plumbing problem has been reported in the restaurant.,Maintenance,Maintenance_08
+The hotel booking system in the restaurant is unavailable.,IT Support,IT_Support_04
+The hot water supply in room 101 is unavailable.,Maintenance,Maintenance_19
+The television in the hotel will not turn on.,Maintenance,Maintenance_06
+A guest requested a billing breakdown in room 305.,Billing,Billing_15
+An unexpected charge appears on a bill in room 305.,Billing,Billing_06
+A guest wants to shorten a stay in room 101.,Reservations,Reservations_17
+The room in the lobby needs cleaning.,Housekeeping,Housekeeping_02
+A refund request was received in room 101.,Billing,Billing_05
+The toilet in the lobby is blocked.,Maintenance,Maintenance_12
+The email system in room 305 is unavailable.,IT Support,IT_Support_15
+A booking confirmation has not arrived in the hotel.,Reservations,Reservations_02
+A customer wants to extend a stay in the lobby.,Reservations,Reservations_08
+A furniture item in the restaurant is broken.,Maintenance,Maintenance_18
+A customer wants to change booking dates in room 412.,Reservations,Reservations_03
+Please arrange a taxi for a guest in the conference area.,Guest Services,Guest_Services_02
+A staff password needs resetting in the restaurant.,IT Support,IT_Support_12
+The payment terminal in the reception area has lost connection.,IT Support,IT_Support_07
+The floor in the conference area is dirty.,Housekeeping,Housekeeping_09
+The room in the conference area needs a fresh setup.,Housekeeping,Housekeeping_19
+The guest cannot find a reservation in the hotel.,Reservations,Reservations_01
+Sightseeing information is requested in the conference area.,Guest Services,Guest_Services_08
+The card reader in the lobby is not connecting.,IT Support,IT_Support_14
+A guest has a question about a deposit in the conference area.,Billing,Billing_11
+Toiletries need to be provided in the restaurant.,Housekeeping,Housekeeping_10
+A maintenance inspection is required in the restaurant.,Maintenance,Maintenance_13
+The internet connection in the conference area is down.,IT Support,IT_Support_19
+The water pressure in the conference area is very low.,Maintenance,Maintenance_15
+A guest needs directions to the restaurant from room 305.,Guest Services,Guest_Services_14
+The refrigerator in room 101 is not cooling.,Maintenance,Maintenance_09
+A guest needs clarification about a service charge in the second floor.,Billing,Billing_09
+A guest needs directions to the restaurant from room 101.,Guest Services,Guest_Services_14
+A booking modification is requested in the hotel.,Reservations,Reservations_11
+A guest has a question about a deposit in the restaurant.,Billing,Billing_11
+A guest wants to shorten a stay in the conference area.,Reservations,Reservations_17
+The invoice total is incorrect in the conference area.,Billing,Billing_14
+Dirty towels need replacing in room 101.,Housekeeping,Housekeeping_18
+A guest needs clarification about a service charge in room 101.,Billing,Billing_09
+The window handle in the hotel is damaged.,Maintenance,Maintenance_16
+A hotel payment needs to be reviewed in room 305.,Billing,Billing_20
+A guest needs directions from the second floor.,Guest Services,Guest_Services_03
+A room reservation is requested in room 412.,Reservations,Reservations_04
+Please arrange room cleaning in the second floor.,Housekeeping,Housekeeping_05
+The window handle in the second floor is damaged.,Maintenance,Maintenance_16
+Accessibility assistance is requested in room 305.,Guest Services,Guest_Services_15
+The drainage system in room 412 is not working.,Maintenance,Maintenance_20
+The card reader in the hotel is not connecting.,IT Support,IT_Support_14
+A guest has a question about a deposit in room 412.,Billing,Billing_11
+The guest cannot find a reservation in the restaurant.,Reservations,Reservations_01
+A reservation appears under the wrong name in the reception area.,Reservations,Reservations_07
+The guest cannot connect to the network in room 305.,IT Support,IT_Support_02
+A group reservation needs assistance in the hotel.,Reservations,Reservations_19
+A housekeeping inspection is needed in room 305.,Housekeeping,Housekeeping_13
+A maintenance inspection is required in the second floor.,Maintenance,Maintenance_13
+A guest needs help carrying bags in room 204.,Guest Services,Guest_Services_10
+Airport transport is requested from room 101.,Guest Services,Guest_Services_04
+Used towels need replacing in the reception area.,Housekeeping,Housekeeping_08
+A guest has questions about a booking in the hotel.,Reservations,Reservations_15
+Fresh bed linen is required in the hotel.,Housekeeping,Housekeeping_11
+The bathroom in the second floor has not been cleaned.,Housekeeping,Housekeeping_04
+The booking system shows an incorrect check-in date in room 305.,Reservations,Reservations_05
+A guest needs directions from room 101.,Guest Services,Guest_Services_03
+A guest needs information about hotel facilities in the restaurant.,Guest Services,Guest_Services_05
+The network in the conference area keeps disconnecting.,IT Support,IT_Support_08
+The network in room 412 keeps disconnecting.,IT Support,IT_Support_08
+A guest disputes a minibar charge in room 305.,Billing,Billing_13
+The reservation details are incorrect in room 204.,Reservations,Reservations_10
+A guest needs directions from room 305.,Guest Services,Guest_Services_03
+A housekeeping refresh is requested in room 412.,Housekeeping,Housekeeping_20
+Airport transport is requested from room 204.,Guest Services,Guest_Services_04
+A guest has a lost property enquiry at room 412.,Guest Services,Guest_Services_17
+The card reader in the reception area is not connecting.,IT Support,IT_Support_14
+Transportation assistance is requested in the reception area.,Guest Services,Guest_Services_12
+A guest needs help contacting the concierge in room 101.,Guest Services,Guest_Services_07
+The computer system in the lobby needs technical support.,IT Support,IT_Support_20
+Internet access is unavailable in the conference area.,IT Support,IT_Support_09
+A booking modification is requested in the lobby.,Reservations,Reservations_11
+The waste bin in room 305 needs emptying.,Housekeeping,Housekeeping_12
+A guest has a general enquiry at room 101.,Guest Services,Guest_Services_13
+The guest needs extra towels in the hotel.,Housekeeping,Housekeeping_01
+The invoice total is incorrect in the second floor.,Billing,Billing_14
+The hotel booking system in room 412 is unavailable.,IT Support,IT_Support_04
+A housekeeping inspection is needed in room 204.,Housekeeping,Housekeeping_13
+Clean blankets are required in the conference area.,Housekeeping,Housekeeping_07
+A guest wants to confirm a room booking in room 305.,Reservations,Reservations_12
+Fresh bed linen is required in room 412.,Housekeeping,Housekeeping_11
+A reservation appears under the wrong name in room 412.,Reservations,Reservations_07
+A guest disputes a minibar charge in the reception area.,Billing,Billing_13
+A customer wants to change booking dates in the reception area.,Reservations,Reservations_03
+Used towels need replacing in room 101.,Housekeeping,Housekeeping_08
+Toiletries need to be provided in the reception area.,Housekeeping,Housekeeping_10
+An incorrect amount appears on a bill in the reception area.,Billing,Billing_02
+The electrical socket in the lobby is damaged.,Maintenance,Maintenance_10
+A guest needs clarification about a service charge in the reception area.,Billing,Billing_09
+An incorrect amount appears on a bill in room 412.,Billing,Billing_02
+The shower in the restaurant has no hot water.,Maintenance,Maintenance_04
+A guest has a lost property enquiry at the lobby.,Guest Services,Guest_Services_17
+A refund has not appeared in the hotel.,Billing,Billing_16
+The waste bin in the second floor needs emptying.,Housekeeping,Housekeeping_12
+Toiletries need to be provided in the lobby.,Housekeeping,Housekeeping_10
+The drainage system in the hotel is not working.,Maintenance,Maintenance_20
+The network printer in the reception area is offline.,IT Support,IT_Support_17
+A furniture item in room 204 is broken.,Maintenance,Maintenance_18
+A customer wants to change the room type in room 204.,Reservations,Reservations_14
+The refrigerator in the reception area is not cooling.,Maintenance,Maintenance_09
+A guest needs general assistance in the conference area.,Guest Services,Guest_Services_19
+A guest has a general enquiry at room 204.,Guest Services,Guest_Services_13
+A customer is disputing a payment in room 101.,Billing,Billing_03
+The guest needs extra towels in room 204.,Housekeeping,Housekeeping_01
+A room reservation is requested in the lobby.,Reservations,Reservations_04
+Toiletries need to be provided in the second floor.,Housekeeping,Housekeeping_10
+A hotel payment needs to be reviewed in the hotel.,Billing,Billing_20
+The hotel software in the second floor displays an error.,IT Support,IT_Support_10
+A guest requested an invoice in room 204.,Billing,Billing_04
+The computer in the restaurant is not responding.,IT Support,IT_Support_03
+The front desk computer in the conference area has frozen.,IT Support,IT_Support_11
+A guest requested an invoice in the second floor.,Billing,Billing_04
+A guest needs help carrying bags in room 305.,Guest Services,Guest_Services_10
+There is a water leak in room 101.,Maintenance,Maintenance_02
+A refund request was received in room 305.,Billing,Billing_05
+The payment terminal in the conference area has lost connection.,IT Support,IT_Support_07
+The drainage system in the second floor is not working.,Maintenance,Maintenance_20
+The television in the restaurant will not turn on.,Maintenance,Maintenance_06
+A guest has a question about a deposit in the hotel.,Billing,Billing_11
+A hotel payment needs to be reviewed in the conference area.,Billing,Billing_20
+Used towels need replacing in room 204.,Housekeeping,Housekeeping_08
+The guest says they were charged twice in the restaurant.,Billing,Billing_01
+A guest has a question about a deposit in room 204.,Billing,Billing_11
+Please assist with a special guest request in the reception area.,Guest Services,Guest_Services_06
+A refund has not appeared in the restaurant.,Billing,Billing_16
+A guest needs clarification about a service charge in the lobby.,Billing,Billing_09
+Fresh bedsheets are required in room 204.,Housekeeping,Housekeeping_03
+A guest needs general assistance in the second floor.,Guest Services,Guest_Services_19
+Transportation assistance is requested in the restaurant.,Guest Services,Guest_Services_12
+Transportation assistance is requested in the second floor.,Guest Services,Guest_Services_12
+A guest wants to confirm a room booking in the restaurant.,Reservations,Reservations_12
+A guest wants to check booking status in the restaurant.,Reservations,Reservations_20
+A guest needs general assistance in the hotel.,Guest Services,Guest_Services_19
+The guest cannot connect to the network in the conference area.,IT Support,IT_Support_02
+An incorrect room charge appears on a bill in the conference area.,Billing,Billing_10
+The invoice total is incorrect in the lobby.,Billing,Billing_14
+Clean blankets are required in the reception area.,Housekeeping,Housekeeping_07
+Airport transport is requested from room 412.,Guest Services,Guest_Services_04
+Please arrange room cleaning in the lobby.,Housekeeping,Housekeeping_05
+A wake-up call is requested for a guest in the second floor.,Guest Services,Guest_Services_09
+A staff account used in the restaurant is locked.,IT Support,IT_Support_16
+A customer wants to change the room type in room 412.,Reservations,Reservations_14
+A payment transaction has an error in room 412.,Billing,Billing_17
+The guest cannot find a reservation in room 204.,Reservations,Reservations_01
+A room charge appears twice in the second floor.,Billing,Billing_19
+Toiletries need to be provided in room 204.,Housekeeping,Housekeeping_10
+A staff password needs resetting in the second floor.,IT Support,IT_Support_12
+A tour arrangement is requested from room 101.,Guest Services,Guest_Services_18
+The refrigerator in the hotel is not cooling.,Maintenance,Maintenance_09
+The bathroom in the reception area has not been cleaned.,Housekeeping,Housekeeping_04
+A guest needs directions from room 204.,Guest Services,Guest_Services_03
+An additional blanket is requested in room 101.,Housekeeping,Housekeeping_14
+A maintenance inspection is required in room 412.,Maintenance,Maintenance_13
+A booking confirmation has not arrived in the reception area.,Reservations,Reservations_02
+A guest needs information about hotel facilities in room 305.,Guest Services,Guest_Services_05
+A customer needs help understanding a bill in room 305.,Billing,Billing_18
+The room in the reception area needs a fresh setup.,Housekeeping,Housekeeping_19
+A payment was not recorded in room 101.,Billing,Billing_07
+The email system in the hotel is unavailable.,IT Support,IT_Support_15
+A guest wants to check booking status in the lobby.,Reservations,Reservations_20
+A card payment failed in room 204.,Billing,Billing_08
+An additional blanket is requested in the lobby.,Housekeeping,Housekeeping_14
+The Wi-Fi connection in the reception area is not working.,IT Support,IT_Support_01
+A plumbing problem has been reported in room 204.,Maintenance,Maintenance_08
+A payment was not recorded in room 305.,Billing,Billing_07
+The ceiling fan in the conference area is not rotating.,Maintenance,Maintenance_14
+The email system in the reception area is unavailable.,IT Support,IT_Support_15
+Sightseeing information is requested in room 101.,Guest Services,Guest_Services_08
+A guest disputes a minibar charge in room 101.,Billing,Billing_13
+The room heater in the hotel is not producing heat.,Maintenance,Maintenance_07
+The water pressure in room 412 is very low.,Maintenance,Maintenance_15
+Transportation assistance is requested in room 101.,Guest Services,Guest_Services_12
+Dirty towels need replacing in room 204.,Housekeeping,Housekeeping_18
+More soap and shampoo are needed in the hotel.,Housekeeping,Housekeeping_17
+The ceiling fan in room 412 is not rotating.,Maintenance,Maintenance_14
+A guest needs clarification about a service charge in room 204.,Billing,Billing_09
+The booking system shows an incorrect check-in date in the restaurant.,Reservations,Reservations_05
+Fresh bedsheets are required in room 305.,Housekeeping,Housekeeping_03
+A staff password needs resetting in the hotel.,IT Support,IT_Support_12
+Clean blankets are required in room 101.,Housekeeping,Housekeeping_07
+A guest wants to shorten a stay in room 412.,Reservations,Reservations_17
+Internet access is unavailable in room 101.,IT Support,IT_Support_09
+The scheduled cleaning in the restaurant was missed.,Housekeeping,Housekeeping_16
+The guest cannot find a reservation in room 412.,Reservations,Reservations_01
+Please arrange a taxi for a guest in room 204.,Guest Services,Guest_Services_02
+A guest needs help contacting the concierge in the reception area.,Guest Services,Guest_Services_07
+A tour arrangement is requested from the hotel.,Guest Services,Guest_Services_18
+A staff account used in room 305 is locked.,IT Support,IT_Support_16
+The hotel application in the hotel keeps crashing.,IT Support,IT_Support_18
+A payment receipt is required in the hotel.,Billing,Billing_12
+The payment terminal in room 204 has lost connection.,IT Support,IT_Support_07
+The computer system in the reception area needs technical support.,IT Support,IT_Support_20
+A guest has a lost property enquiry at room 204.,Guest Services,Guest_Services_17
+Airport transport is requested from the hotel.,Guest Services,Guest_Services_04
+A guest requested an invoice in room 412.,Billing,Billing_04
+The floor in the reception area is dirty.,Housekeeping,Housekeeping_09
+The shower in the lobby has no hot water.,Maintenance,Maintenance_04
+The shower in room 412 has no hot water.,Maintenance,Maintenance_04
+Please arrange room cleaning in room 204.,Housekeeping,Housekeeping_05
+The computer in the reception area is not responding.,IT Support,IT_Support_03
+The ceiling fan in room 204 is not rotating.,Maintenance,Maintenance_14
+A booking modification is requested in room 412.,Reservations,Reservations_11
+A payment was not recorded in the conference area.,Billing,Billing_07
+The air conditioner in the hotel is not working.,Maintenance,Maintenance_01
+A guest requested an invoice in the lobby.,Billing,Billing_04
+The guest needs luggage assistance in room 204.,Guest Services,Guest_Services_01
+A room reservation is requested in the conference area.,Reservations,Reservations_04
+Please assist with a special guest request in the hotel.,Guest Services,Guest_Services_06
+A refund request was received in the second floor.,Billing,Billing_05
+A guest needs general assistance in room 412.,Guest Services,Guest_Services_19
+A customer wants to extend a stay in the conference area.,Reservations,Reservations_08
+The printer in room 412 is not printing.,IT Support,IT_Support_05
+The booking dates are incorrect in the lobby.,Reservations,Reservations_18
+The hotel booking system in the second floor is unavailable.,IT Support,IT_Support_04
+A guest wants to shorten a stay in room 305.,Reservations,Reservations_17
+The air conditioning in the hotel is making a loud noise.,Maintenance,Maintenance_11
+A tour arrangement is requested from room 305.,Guest Services,Guest_Services_18
+The hotel software in room 204 displays an error.,IT Support,IT_Support_10
+A customer wants to change booking dates in the lobby.,Reservations,Reservations_03
+The guest says they were charged twice in the second floor.,Billing,Billing_01
+A guest has questions about a booking in room 101.,Reservations,Reservations_15
+A refund request was received in the conference area.,Billing,Billing_05
+A room charge appears twice in room 305.,Billing,Billing_19
+Fresh bedsheets are required in the lobby.,Housekeeping,Housekeeping_03
+A guest wants to check booking status in the hotel.,Reservations,Reservations_20
+Sightseeing information is requested in the reception area.,Guest Services,Guest_Services_08
+An unexpected charge appears on a bill in the second floor.,Billing,Billing_06
+A guest disputes a minibar charge in room 204.,Billing,Billing_13
+The room heater in the conference area is not producing heat.,Maintenance,Maintenance_07
+The room heater in room 412 is not producing heat.,Maintenance,Maintenance_07
+An incorrect amount appears on a bill in room 101.,Billing,Billing_02
+The room in room 204 needs cleaning.,Housekeeping,Housekeeping_02
+There is a water leak in room 204.,Maintenance,Maintenance_02
+The hotel software in the reception area displays an error.,IT Support,IT_Support_10
+A guest wants to shorten a stay in room 204.,Reservations,Reservations_17
+Toiletries need to be provided in room 101.,Housekeeping,Housekeeping_10
+The guest cannot connect to the network in room 412.,IT Support,IT_Support_02
+A guest needs information about nearby services in the reception area.,Guest Services,Guest_Services_16
+A customer wants to extend a stay in room 412.,Reservations,Reservations_08
+A guest needs help carrying bags in room 101.,Guest Services,Guest_Services_10
+A reservation confirmation needs resending in the restaurant.,Reservations,Reservations_16
+A guest has a general enquiry at the lobby.,Guest Services,Guest_Services_13
+A booking confirmation has not arrived in the lobby.,Reservations,Reservations_02
+The wireless network in the reception area is very slow.,IT Support,IT_Support_13
+The computer system in the restaurant needs technical support.,IT Support,IT_Support_20
+A guest wants to confirm a room booking in the lobby.,Reservations,Reservations_12
+The network printer in the conference area is offline.,IT Support,IT_Support_17
+A guest needs directions to the restaurant from the lobby.,Guest Services,Guest_Services_14
+Used towels need replacing in the lobby.,Housekeeping,Housekeeping_08
+A payment transaction has an error in the second floor.,Billing,Billing_17
+The bathroom in the lobby has not been cleaned.,Housekeeping,Housekeeping_04
+The Wi-Fi connection in room 305 is not working.,IT Support,IT_Support_01
+The air conditioner in the lobby is not working.,Maintenance,Maintenance_01
+The air conditioner in the conference area is not working.,Maintenance,Maintenance_01
+The waste bin in room 412 needs emptying.,Housekeeping,Housekeeping_12
+The reservation details are incorrect in the reception area.,Reservations,Reservations_10
+A staff member cannot log in from the conference area.,IT Support,IT_Support_06
+A guest has a general enquiry at the reception area.,Guest Services,Guest_Services_13
+The room in room 305 needs cleaning.,Housekeeping,Housekeeping_02
+A guest is asking about room availability in room 305.,Reservations,Reservations_09
+The light in the conference area is broken.,Maintenance,Maintenance_03
+A reservation confirmation needs resending in the reception area.,Reservations,Reservations_16
+More soap and shampoo are needed in room 101.,Housekeeping,Housekeeping_17
+A customer is disputing a payment in room 204.,Billing,Billing_03
+A guest needs general assistance in room 204.,Guest Services,Guest_Services_19
+A guest needs directions from room 412.,Guest Services,Guest_Services_03
+A staff member cannot log in from the restaurant.,IT Support,IT_Support_06
+A guest needs directions to the restaurant from the conference area.,Guest Services,Guest_Services_14
+The card reader in room 412 is not connecting.,IT Support,IT_Support_14
+The booking system shows an incorrect check-in date in the hotel.,Reservations,Reservations_05
+A housekeeping refresh is requested in the second floor.,Housekeeping,Housekeeping_20
+Additional pillows are needed in the second floor.,Housekeeping,Housekeeping_06
+Toiletries need to be provided in the conference area.,Housekeeping,Housekeeping_10
+The light in room 204 is broken.,Maintenance,Maintenance_03
+An additional blanket is requested in the second floor.,Housekeeping,Housekeeping_14
+The internet connection in the restaurant is down.,IT Support,IT_Support_19
+The door lock in the reception area is not functioning.,Maintenance,Maintenance_05
+The waste bin in the restaurant needs emptying.,Housekeeping,Housekeeping_12
+The air conditioning in room 412 is making a loud noise.,Maintenance,Maintenance_11
+Porter assistance is requested in room 305.,Guest Services,Guest_Services_20
+The television in the conference area will not turn on.,Maintenance,Maintenance_06
+The wireless network in room 101 is very slow.,IT Support,IT_Support_13
+The room in the restaurant needs cleaning.,Housekeeping,Housekeeping_02
+A maintenance inspection is required in the conference area.,Maintenance,Maintenance_13
+A payment receipt is required in the reception area.,Billing,Billing_12
+A reservation appears under the wrong name in room 204.,Reservations,Reservations_07
+A guest wants to confirm a room booking in the reception area.,Reservations,Reservations_12
+A plumbing problem has been reported in room 305.,Maintenance,Maintenance_08
+A guest requested a billing breakdown in the conference area.,Billing,Billing_15
+Accessibility assistance is requested in the lobby.,Guest Services,Guest_Services_15
+Transportation assistance is requested in room 305.,Guest Services,Guest_Services_12
+A staff account used in the conference area is locked.,IT Support,IT_Support_16
+A guest is asking about room availability in room 204.,Reservations,Reservations_09
+The booking system shows an incorrect check-in date in the second floor.,Reservations,Reservations_05
+A staff account used in the hotel is locked.,IT Support,IT_Support_16
+The network printer in room 305 is offline.,IT Support,IT_Support_17
+The computer in the second floor is not responding.,IT Support,IT_Support_03
+A booking confirmation has not arrived in the conference area.,Reservations,Reservations_02
+A housekeeping inspection is needed in the reception area.,Housekeeping,Housekeeping_13
+A guest disputes a minibar charge in the second floor.,Billing,Billing_13
+The waste bin in the reception area needs emptying.,Housekeeping,Housekeeping_12
+The guest says they were charged twice in the lobby.,Billing,Billing_01
+A guest wants to shorten a stay in the reception area.,Reservations,Reservations_17
+The wireless network in the restaurant is very slow.,IT Support,IT_Support_13
+A guest requested an invoice in the conference area.,Billing,Billing_04
+Transportation assistance is requested in the conference area.,Guest Services,Guest_Services_12
+A guest has a question about a deposit in the lobby.,Billing,Billing_11
+The room heater in the second floor is not producing heat.,Maintenance,Maintenance_07
+A guest has a general enquiry at the second floor.,Guest Services,Guest_Services_13
+The electrical socket in the hotel is damaged.,Maintenance,Maintenance_10
+An unexpected charge appears on a bill in the reception area.,Billing,Billing_06
+Please arrange a taxi for a guest in the lobby.,Guest Services,Guest_Services_02
+The scheduled cleaning in the hotel was missed.,Housekeeping,Housekeeping_16
+The invoice total is incorrect in room 305.,Billing,Billing_14
+The floor in room 204 is dirty.,Housekeeping,Housekeeping_09
+The computer in room 101 is not responding.,IT Support,IT_Support_03
+A guest wants to confirm a room booking in room 204.,Reservations,Reservations_12
+The scheduled cleaning in the conference area was missed.,Housekeeping,Housekeeping_16
+The computer in the lobby is not responding.,IT Support,IT_Support_03
+Sightseeing information is requested in the second floor.,Guest Services,Guest_Services_08
+The wireless network in room 412 is very slow.,IT Support,IT_Support_13
+The network in room 204 keeps disconnecting.,IT Support,IT_Support_08
+The reservation details are incorrect in the restaurant.,Reservations,Reservations_10
+The hot water supply in room 204 is unavailable.,Maintenance,Maintenance_19
+The reservation details are incorrect in the lobby.,Reservations,Reservations_10
+The hotel booking system in room 204 is unavailable.,IT Support,IT_Support_04
+The toilet in room 305 is blocked.,Maintenance,Maintenance_12
+Dirty towels need replacing in room 305.,Housekeeping,Housekeeping_18
+The bathroom in the conference area has not been cleaned.,Housekeeping,Housekeeping_04
+A visitor needs check-out information in the conference area.,Guest Services,Guest_Services_11
+A guest needs directions from the hotel.,Guest Services,Guest_Services_03
+The computer system in room 412 needs technical support.,IT Support,IT_Support_20
+Internet access is unavailable in room 204.,IT Support,IT_Support_09
+A visitor needs check-out information in the hotel.,Guest Services,Guest_Services_11
+Clean blankets are required in the second floor.,Housekeeping,Housekeeping_07
+The network in room 101 keeps disconnecting.,IT Support,IT_Support_08
+A guest needs information about hotel facilities in the conference area.,Guest Services,Guest_Services_05
+An additional blanket is requested in the reception area.,Housekeeping,Housekeeping_14
+A guest needs help contacting the concierge in the conference area.,Guest Services,Guest_Services_07
+A staff account used in room 412 is locked.,IT Support,IT_Support_16
+A staff member cannot log in from room 204.,IT Support,IT_Support_06
+The hot water supply in room 305 is unavailable.,Maintenance,Maintenance_19
+The ceiling fan in the lobby is not rotating.,Maintenance,Maintenance_14
+A guest wants to shorten a stay in the second floor.,Reservations,Reservations_17
+A visitor needs check-out information in room 204.,Guest Services,Guest_Services_11
+The internet connection in the reception area is down.,IT Support,IT_Support_19
+The refrigerator in room 412 is not cooling.,Maintenance,Maintenance_09
+A guest has a lost property enquiry at the reception area.,Guest Services,Guest_Services_17
+A payment was not recorded in room 204.,Billing,Billing_07
+A guest has a lost property enquiry at the conference area.,Guest Services,Guest_Services_17
+The light in the restaurant is broken.,Maintenance,Maintenance_03
+The email system in room 412 is unavailable.,IT Support,IT_Support_15
+The lighting system in room 412 has stopped working.,Maintenance,Maintenance_17
+Please arrange room cleaning in room 305.,Housekeeping,Housekeeping_05
+Fresh bed linen is required in room 305.,Housekeeping,Housekeeping_11
+The printer in the restaurant is not printing.,IT Support,IT_Support_05
+The bathroom in room 101 needs attention.,Housekeeping,Housekeeping_15
+An additional blanket is requested in the restaurant.,Housekeeping,Housekeeping_14
+The floor in the lobby is dirty.,Housekeeping,Housekeeping_09
+A guest requested a billing breakdown in room 101.,Billing,Billing_15
+The electrical socket in the restaurant is damaged.,Maintenance,Maintenance_10
+The payment terminal in the lobby has lost connection.,IT Support,IT_Support_07
+A room reservation is requested in room 101.,Reservations,Reservations_04
+A payment receipt is required in the second floor.,Billing,Billing_12
+A guest needs information about nearby services in the second floor.,Guest Services,Guest_Services_16
+A guest requested a billing breakdown in the restaurant.,Billing,Billing_15
+Please arrange a taxi for a guest in the second floor.,Guest Services,Guest_Services_02
+The guest says they were charged twice in room 412.,Billing,Billing_01
+A guest needs information about nearby services in room 101.,Guest Services,Guest_Services_16
+A wake-up call is requested for a guest in the lobby.,Guest Services,Guest_Services_09
+The room heater in room 204 is not producing heat.,Maintenance,Maintenance_07
+Porter assistance is requested in room 412.,Guest Services,Guest_Services_20
+Accessibility assistance is requested in the second floor.,Guest Services,Guest_Services_15
+The network printer in the lobby is offline.,IT Support,IT_Support_17
+A guest is asking about room availability in the hotel.,Reservations,Reservations_09
+The reservation details are incorrect in the hotel.,Reservations,Reservations_10
+Fresh bed linen is required in the restaurant.,Housekeeping,Housekeeping_11
+Additional pillows are needed in the conference area.,Housekeeping,Housekeeping_06
+A refund has not appeared in the reception area.,Billing,Billing_16
+A customer wants to change booking dates in the restaurant.,Reservations,Reservations_03
+The waste bin in the lobby needs emptying.,Housekeeping,Housekeeping_12
+The wireless network in room 305 is very slow.,IT Support,IT_Support_13
+Fresh bedsheets are required in room 101.,Housekeeping,Housekeeping_03
+The room in room 305 needs a fresh setup.,Housekeeping,Housekeeping_19
+The bathroom in room 204 has not been cleaned.,Housekeeping,Housekeeping_04
+The guest says they were charged twice in room 101.,Billing,Billing_01
+Internet access is unavailable in the second floor.,IT Support,IT_Support_09
+Transportation assistance is requested in the hotel.,Guest Services,Guest_Services_12
+Fresh bed linen is required in the conference area.,Housekeeping,Housekeeping_11
+A guest wants to confirm a room booking in the second floor.,Reservations,Reservations_12
+A guest is asking about room availability in room 101.,Reservations,Reservations_09
+A tour arrangement is requested from the conference area.,Guest Services,Guest_Services_18
+A payment receipt is required in room 305.,Billing,Billing_12
+A customer wants to change the room type in the lobby.,Reservations,Reservations_14
+Please arrange room cleaning in the hotel.,Housekeeping,Housekeeping_05
+A guest needs information about nearby services in room 305.,Guest Services,Guest_Services_16
+The computer system in room 305 needs technical support.,IT Support,IT_Support_20
+A plumbing problem has been reported in room 412.,Maintenance,Maintenance_08
+The electrical socket in room 305 is damaged.,Maintenance,Maintenance_10
+The email system in the conference area is unavailable.,IT Support,IT_Support_15
+The shower in room 101 has no hot water.,Maintenance,Maintenance_04
+A payment was not recorded in the reception area.,Billing,Billing_07
+The hotel application in the restaurant keeps crashing.,IT Support,IT_Support_18
+The printer in room 204 is not printing.,IT Support,IT_Support_05
+The printer in room 101 is not printing.,IT Support,IT_Support_05
+Additional pillows are needed in the restaurant.,Housekeeping,Housekeeping_06
+The guest needs extra towels in the lobby.,Housekeeping,Housekeeping_01
+The hotel application in the reception area keeps crashing.,IT Support,IT_Support_18
+A customer is disputing a payment in the second floor.,Billing,Billing_03
+The internet connection in the second floor is down.,IT Support,IT_Support_19
+More soap and shampoo are needed in the second floor.,Housekeeping,Housekeeping_17
+An incorrect amount appears on a bill in the lobby.,Billing,Billing_02
+A plumbing problem has been reported in the lobby.,Maintenance,Maintenance_08
+The refrigerator in room 305 is not cooling.,Maintenance,Maintenance_09
+The card reader in the restaurant is not connecting.,IT Support,IT_Support_14
+The refrigerator in the restaurant is not cooling.,Maintenance,Maintenance_09
+A staff member cannot log in from the second floor.,IT Support,IT_Support_06
+A customer wants to change the room type in room 305.,Reservations,Reservations_14
+Please arrange a taxi for a guest in room 305.,Guest Services,Guest_Services_02
+A group reservation needs assistance in the conference area.,Reservations,Reservations_19
+A customer wants to extend a stay in room 305.,Reservations,Reservations_08
+A guest needs directions to the restaurant from the hotel.,Guest Services,Guest_Services_14
+The hotel booking system in room 305 is unavailable.,IT Support,IT_Support_04
+A staff account used in the reception area is locked.,IT Support,IT_Support_16
+A customer wants to extend a stay in the hotel.,Reservations,Reservations_08
+A reservation appears under the wrong name in the lobby.,Reservations,Reservations_07
+The scheduled cleaning in room 101 was missed.,Housekeeping,Housekeeping_16
+The drainage system in the restaurant is not working.,Maintenance,Maintenance_20
+The payment terminal in the second floor has lost connection.,IT Support,IT_Support_07
+The internet connection in room 101 is down.,IT Support,IT_Support_19
+The air conditioner in the restaurant is not working.,Maintenance,Maintenance_01
+The waste bin in the conference area needs emptying.,Housekeeping,Housekeeping_12
+A guest needs help contacting the concierge in room 412.,Guest Services,Guest_Services_07
+The Wi-Fi connection in the conference area is not working.,IT Support,IT_Support_01
+A guest wants to check booking status in room 305.,Reservations,Reservations_20
+The booking system shows an incorrect check-in date in room 412.,Reservations,Reservations_05
+A guest wants to cancel a reservation in the hotel.,Reservations,Reservations_06
+The air conditioning in the conference area is making a loud noise.,Maintenance,Maintenance_11
+The card reader in room 204 is not connecting.,IT Support,IT_Support_14
+The guest needs luggage assistance in the second floor.,Guest Services,Guest_Services_01
+The room heater in room 305 is not producing heat.,Maintenance,Maintenance_07
+The floor in the hotel is dirty.,Housekeeping,Housekeeping_09
+A guest wants to cancel a reservation in the conference area.,Reservations,Reservations_06
+The bathroom in the restaurant has not been cleaned.,Housekeeping,Housekeeping_04
+Fresh bedsheets are required in the restaurant.,Housekeeping,Housekeeping_03
+The water pressure in the lobby is very low.,Maintenance,Maintenance_15
+A guest wants to confirm a room booking in room 412.,Reservations,Reservations_12
+Dirty towels need replacing in the hotel.,Housekeeping,Housekeeping_18
+The toilet in room 204 is blocked.,Maintenance,Maintenance_12
+The guest says they were charged twice in the hotel.,Billing,Billing_01
+Additional pillows are needed in the reception area.,Housekeeping,Housekeeping_06
+A reservation confirmation needs resending in room 305.,Reservations,Reservations_16
+The air conditioner in the second floor is not working.,Maintenance,Maintenance_01
+The printer in the lobby is not printing.,IT Support,IT_Support_05
+A card payment failed in the second floor.,Billing,Billing_08
+The room in room 412 needs a fresh setup.,Housekeeping,Housekeeping_19
+A payment transaction has an error in room 305.,Billing,Billing_17
+The payment terminal in room 412 has lost connection.,IT Support,IT_Support_07
+A guest has questions about a booking in room 305.,Reservations,Reservations_15
+The water pressure in room 204 is very low.,Maintenance,Maintenance_15
+The front desk computer in room 204 has frozen.,IT Support,IT_Support_11
+A booking modification is requested in room 305.,Reservations,Reservations_11
+The card reader in room 101 is not connecting.,IT Support,IT_Support_14
+A furniture item in the second floor is broken.,Maintenance,Maintenance_18
+A reservation confirmation needs resending in the hotel.,Reservations,Reservations_16
+A guest wants to cancel a reservation in room 305.,Reservations,Reservations_06
+The internet connection in the hotel is down.,IT Support,IT_Support_19
+A guest wants to check booking status in the second floor.,Reservations,Reservations_20
+The air conditioner in room 305 is not working.,Maintenance,Maintenance_01
+The hotel application in the conference area keeps crashing.,IT Support,IT_Support_18
+A refund request was received in the hotel.,Billing,Billing_05
+The scheduled cleaning in the lobby was missed.,Housekeeping,Housekeeping_16
+A housekeeping inspection is needed in room 412.,Housekeeping,Housekeeping_13
+A visitor needs check-out information in room 412.,Guest Services,Guest_Services_11
+A customer is disputing a payment in the conference area.,Billing,Billing_03
+Additional pillows are needed in the lobby.,Housekeeping,Housekeeping_06
+An incorrect room charge appears on a bill in the second floor.,Billing,Billing_10
+A guest requested an invoice in room 101.,Billing,Billing_04
+A group reservation needs assistance in room 412.,Reservations,Reservations_19
+A guest has a question about a deposit in the second floor.,Billing,Billing_11
+The wireless network in the hotel is very slow.,IT Support,IT_Support_13
+An incorrect amount appears on a bill in room 305.,Billing,Billing_02
+A guest needs directions to the restaurant from room 412.,Guest Services,Guest_Services_14
+A room reservation is requested in the hotel.,Reservations,Reservations_04
+A guest has questions about a booking in the reception area.,Reservations,Reservations_15
+The printer in the conference area is not printing.,IT Support,IT_Support_05
+The card reader in the conference area is not connecting.,IT Support,IT_Support_14
+A refund has not appeared in the conference area.,Billing,Billing_16
+Fresh bedsheets are required in the second floor.,Housekeeping,Housekeeping_03
+The booking system shows an incorrect check-in date in the lobby.,Reservations,Reservations_05
+The room in the conference area needs cleaning.,Housekeeping,Housekeeping_02
+A plumbing problem has been reported in room 101.,Maintenance,Maintenance_08
+The water pressure in the restaurant is very low.,Maintenance,Maintenance_15
+The computer system in the second floor needs technical support.,IT Support,IT_Support_20
+A visitor needs check-out information in the second floor.,Guest Services,Guest_Services_11
+The internet connection in room 305 is down.,IT Support,IT_Support_19
+The ceiling fan in the restaurant is not rotating.,Maintenance,Maintenance_14
+A guest needs general assistance in room 101.,Guest Services,Guest_Services_19
+The Wi-Fi connection in the restaurant is not working.,IT Support,IT_Support_01
+A payment transaction has an error in the hotel.,Billing,Billing_17
+The front desk computer in room 305 has frozen.,IT Support,IT_Support_11
+A card payment failed in the reception area.,Billing,Billing_08
+The front desk computer in the restaurant has frozen.,IT Support,IT_Support_11
+Transportation assistance is requested in room 412.,Guest Services,Guest_Services_12
+The bathroom in the hotel needs attention.,Housekeeping,Housekeeping_15
+The room in the second floor needs a fresh setup.,Housekeeping,Housekeeping_19
+The air conditioner in room 204 is not working.,Maintenance,Maintenance_01
+More soap and shampoo are needed in the conference area.,Housekeeping,Housekeeping_17
+A customer wants to change the room type in room 101.,Reservations,Reservations_14
+The network in the restaurant keeps disconnecting.,IT Support,IT_Support_08
+A tour arrangement is requested from room 412.,Guest Services,Guest_Services_18
+A guest needs information about nearby services in the conference area.,Guest Services,Guest_Services_16
+A furniture item in the lobby is broken.,Maintenance,Maintenance_18
+A staff member cannot log in from the lobby.,IT Support,IT_Support_06
+A maintenance inspection is required in room 305.,Maintenance,Maintenance_13
+The invoice total is incorrect in room 101.,Billing,Billing_14
+The card reader in the second floor is not connecting.,IT Support,IT_Support_14
+The electrical socket in the second floor is damaged.,Maintenance,Maintenance_10
+A guest wants to shorten a stay in the lobby.,Reservations,Reservations_17
+The hot water supply in the hotel is unavailable.,Maintenance,Maintenance_19
+A customer wants to change booking dates in the conference area.,Reservations,Reservations_03
+A hotel payment needs to be reviewed in room 412.,Billing,Billing_20
+Additional pillows are needed in room 101.,Housekeeping,Housekeeping_06
+The room heater in the lobby is not producing heat.,Maintenance,Maintenance_07
+The ceiling fan in the second floor is not rotating.,Maintenance,Maintenance_14
+Fresh bed linen is required in the lobby.,Housekeeping,Housekeeping_11
+A customer wants to change the room type in the second floor.,Reservations,Reservations_14
+A housekeeping inspection is needed in room 101.,Housekeeping,Housekeeping_13
+A booking confirmation has not arrived in room 101.,Reservations,Reservations_02
+The hotel software in the conference area displays an error.,IT Support,IT_Support_10
+A guest needs help contacting the concierge in the lobby.,Guest Services,Guest_Services_07
+A payment receipt is required in the lobby.,Billing,Billing_12
+The hotel software in the restaurant displays an error.,IT Support,IT_Support_10
+An additional blanket is requested in the hotel.,Housekeeping,Housekeeping_14
+A payment transaction has an error in the reception area.,Billing,Billing_17
+The lighting system in the restaurant has stopped working.,Maintenance,Maintenance_17
+The light in room 305 is broken.,Maintenance,Maintenance_03
+A staff password needs resetting in the lobby.,IT Support,IT_Support_12
+The drainage system in the conference area is not working.,Maintenance,Maintenance_20
+A booking modification is requested in the restaurant.,Reservations,Reservations_11
+The lighting system in room 101 has stopped working.,Maintenance,Maintenance_17
+A guest wants to cancel a reservation in room 101.,Reservations,Reservations_06
+A furniture item in the hotel is broken.,Maintenance,Maintenance_18
+A staff password needs resetting in the conference area.,IT Support,IT_Support_12
+A payment transaction has an error in room 204.,Billing,Billing_17
+A visitor needs check-out information in the reception area.,Guest Services,Guest_Services_11
+The hotel software in the lobby displays an error.,IT Support,IT_Support_10
+A plumbing problem has been reported in the hotel.,Maintenance,Maintenance_08
+A room charge appears twice in room 412.,Billing,Billing_19
+The internet connection in room 412 is down.,IT Support,IT_Support_19
+The bathroom in room 412 has not been cleaned.,Housekeeping,Housekeeping_04
+The room in the hotel needs cleaning.,Housekeeping,Housekeeping_02
+A guest requested a billing breakdown in the lobby.,Billing,Billing_15
+The ceiling fan in room 101 is not rotating.,Maintenance,Maintenance_14
+A reservation confirmation needs resending in the lobby.,Reservations,Reservations_16
+A guest needs directions to the restaurant from the reception area.,Guest Services,Guest_Services_14
+A guest requested a billing breakdown in the second floor.,Billing,Billing_15
+The hot water supply in the lobby is unavailable.,Maintenance,Maintenance_19
+The door lock in the conference area is not functioning.,Maintenance,Maintenance_05
+The air conditioning in room 305 is making a loud noise.,Maintenance,Maintenance_11
+A refund request was received in the restaurant.,Billing,Billing_05
+The network printer in room 204 is offline.,IT Support,IT_Support_17
+Please assist with a special guest request in the lobby.,Guest Services,Guest_Services_06
+The guest cannot find a reservation in the conference area.,Reservations,Reservations_01
+A guest wants to shorten a stay in the hotel.,Reservations,Reservations_17
+Internet access is unavailable in the reception area.,IT Support,IT_Support_09
+The payment terminal in room 101 has lost connection.,IT Support,IT_Support_07
+The light in room 101 is broken.,Maintenance,Maintenance_03
+A guest needs help contacting the concierge in the hotel.,Guest Services,Guest_Services_07
+Sightseeing information is requested in room 412.,Guest Services,Guest_Services_08
+A guest needs information about nearby services in room 204.,Guest Services,Guest_Services_16
+A hotel payment needs to be reviewed in room 101.,Billing,Billing_20
+More soap and shampoo are needed in the reception area.,Housekeeping,Housekeeping_17
+A guest requested an invoice in the reception area.,Billing,Billing_04
+A guest wants to cancel a reservation in the reception area.,Reservations,Reservations_06
+The room in the lobby needs a fresh setup.,Housekeeping,Housekeeping_19
+A staff member cannot log in from room 412.,IT Support,IT_Support_06
+Clean blankets are required in the hotel.,Housekeeping,Housekeeping_07
+A guest has a lost property enquiry at the hotel.,Guest Services,Guest_Services_17
+A customer needs help understanding a bill in room 101.,Billing,Billing_18
+The printer in the second floor is not printing.,IT Support,IT_Support_05
+A housekeeping refresh is requested in room 204.,Housekeeping,Housekeeping_20
+Accessibility assistance is requested in the restaurant.,Guest Services,Guest_Services_15
+A furniture item in the reception area is broken.,Maintenance,Maintenance_18
+There is a water leak in room 412.,Maintenance,Maintenance_02
+A guest requested a billing breakdown in the reception area.,Billing,Billing_15
+An incorrect amount appears on a bill in the conference area.,Billing,Billing_02
+The computer system in the hotel needs technical support.,IT Support,IT_Support_20
+The room heater in the restaurant is not producing heat.,Maintenance,Maintenance_07
+Used towels need replacing in the second floor.,Housekeeping,Housekeeping_08
+A reservation is missing from the system in the conference area.,Reservations,Reservations_13
+Used towels need replacing in room 412.,Housekeeping,Housekeeping_08
+A refund request was received in the lobby.,Billing,Billing_05
+More soap and shampoo are needed in room 412.,Housekeeping,Housekeeping_17
+A guest needs clarification about a service charge in room 412.,Billing,Billing_09
+A booking confirmation has not arrived in room 305.,Reservations,Reservations_02
+An unexpected charge appears on a bill in room 412.,Billing,Billing_06
+A guest has a general enquiry at room 412.,Guest Services,Guest_Services_13
+A customer is disputing a payment in the restaurant.,Billing,Billing_03
+The email system in the restaurant is unavailable.,IT Support,IT_Support_15
+A card payment failed in room 412.,Billing,Billing_08
+An incorrect room charge appears on a bill in the lobby.,Billing,Billing_10
+A staff member cannot log in from the reception area.,IT Support,IT_Support_06
+A housekeeping refresh is requested in the reception area.,Housekeeping,Housekeeping_20
+Sightseeing information is requested in room 305.,Guest Services,Guest_Services_08
+A payment receipt is required in room 101.,Billing,Billing_12
+A payment transaction has an error in room 101.,Billing,Billing_17
+Dirty towels need replacing in the reception area.,Housekeeping,Housekeeping_18
+The guest cannot connect to the network in the restaurant.,IT Support,IT_Support_02
+A plumbing problem has been reported in the reception area.,Maintenance,Maintenance_08
+A reservation is missing from the system in room 305.,Reservations,Reservations_13
+A payment was not recorded in the hotel.,Billing,Billing_07
+The front desk computer in the hotel has frozen.,IT Support,IT_Support_11
+A guest requested a billing breakdown in room 204.,Billing,Billing_15
+Please arrange a taxi for a guest in the hotel.,Guest Services,Guest_Services_02
+The toilet in room 101 is blocked.,Maintenance,Maintenance_12
+The guest cannot connect to the network in the hotel.,IT Support,IT_Support_02
+The guest needs luggage assistance in room 101.,Guest Services,Guest_Services_01
+The guest needs luggage assistance in room 412.,Guest Services,Guest_Services_01
+The refrigerator in the lobby is not cooling.,Maintenance,Maintenance_09
+A guest has questions about a booking in room 204.,Reservations,Reservations_15
+The hotel software in room 305 displays an error.,IT Support,IT_Support_10
+A card payment failed in the conference area.,Billing,Billing_08
+A guest disputes a minibar charge in the conference area.,Billing,Billing_13
+A hotel payment needs to be reviewed in the restaurant.,Billing,Billing_20
+There is a water leak in the hotel.,Maintenance,Maintenance_02
+A housekeeping refresh is requested in the conference area.,Housekeeping,Housekeeping_20
+A guest needs information about nearby services in the lobby.,Guest Services,Guest_Services_16
+A staff account used in the second floor is locked.,IT Support,IT_Support_16
+The door lock in room 204 is not functioning.,Maintenance,Maintenance_05
+The lighting system in the lobby has stopped working.,Maintenance,Maintenance_17
+The guest cannot connect to the network in the lobby.,IT Support,IT_Support_02
+The hotel application in the second floor keeps crashing.,IT Support,IT_Support_18
+Clean blankets are required in the restaurant.,Housekeeping,Housekeeping_07
+The guest says they were charged twice in room 305.,Billing,Billing_01
+The computer in the hotel is not responding.,IT Support,IT_Support_03
+A guest needs help carrying bags in the second floor.,Guest Services,Guest_Services_10
+The email system in the second floor is unavailable.,IT Support,IT_Support_15
+A reservation is missing from the system in the restaurant.,Reservations,Reservations_13
+Sightseeing information is requested in the lobby.,Guest Services,Guest_Services_08
+A wake-up call is requested for a guest in room 101.,Guest Services,Guest_Services_09
+A guest wants to cancel a reservation in the restaurant.,Reservations,Reservations_06
+The booking dates are incorrect in the restaurant.,Reservations,Reservations_18
+A room reservation is requested in the second floor.,Reservations,Reservations_04
+A room reservation is requested in the restaurant.,Reservations,Reservations_04
+Additional pillows are needed in room 204.,Housekeeping,Housekeeping_06
+An additional blanket is requested in the conference area.,Housekeeping,Housekeeping_14
+There is a water leak in the lobby.,Maintenance,Maintenance_02
+A guest has a question about a deposit in the reception area.,Billing,Billing_11
+A housekeeping inspection is needed in the restaurant.,Housekeeping,Housekeeping_13
+The guest needs luggage assistance in the conference area.,Guest Services,Guest_Services_01
+A guest wants to cancel a reservation in the lobby.,Reservations,Reservations_06
+Porter assistance is requested in the second floor.,Guest Services,Guest_Services_20
+Fresh bedsheets are required in the reception area.,Housekeeping,Housekeeping_03
+A furniture item in room 101 is broken.,Maintenance,Maintenance_18
+The electrical socket in room 101 is damaged.,Maintenance,Maintenance_10
+The wireless network in the second floor is very slow.,IT Support,IT_Support_13
+The light in the lobby is broken.,Maintenance,Maintenance_03
+The scheduled cleaning in the second floor was missed.,Housekeeping,Housekeeping_16
+A guest needs directions to the restaurant from the restaurant.,Guest Services,Guest_Services_14
+The reservation details are incorrect in the conference area.,Reservations,Reservations_10
+A guest wants to confirm a room booking in room 101.,Reservations,Reservations_12
+Please arrange a taxi for a guest in the restaurant.,Guest Services,Guest_Services_02
+The guest cannot find a reservation in room 305.,Reservations,Reservations_01
+The bathroom in the restaurant needs attention.,Housekeeping,Housekeeping_15
+The hotel booking system in the reception area is unavailable.,IT Support,IT_Support_04
+A payment transaction has an error in the conference area.,Billing,Billing_17
+The room in the second floor needs cleaning.,Housekeeping,Housekeeping_02
+The guest needs extra towels in the restaurant.,Housekeeping,Housekeeping_01
+A guest has a question about a deposit in room 305.,Billing,Billing_11
+A guest disputes a minibar charge in the lobby.,Billing,Billing_13
+The electrical socket in room 204 is damaged.,Maintenance,Maintenance_10
+A payment receipt is required in the conference area.,Billing,Billing_12
+The room heater in room 101 is not producing heat.,Maintenance,Maintenance_07
+An incorrect room charge appears on a bill in the hotel.,Billing,Billing_10
+The floor in room 101 is dirty.,Housekeeping,Housekeeping_09
+A guest needs help carrying bags in the conference area.,Guest Services,Guest_Services_10
+The refrigerator in the conference area is not cooling.,Maintenance,Maintenance_09
+The hotel booking system in the lobby is unavailable.,IT Support,IT_Support_04
+Porter assistance is requested in the lobby.,Guest Services,Guest_Services_20
+The window handle in the reception area is damaged.,Maintenance,Maintenance_16
+A plumbing problem has been reported in the second floor.,Maintenance,Maintenance_08
+The booking system shows an incorrect check-in date in the conference area.,Reservations,Reservations_05
+The internet connection in the lobby is down.,IT Support,IT_Support_19
+The printer in the reception area is not printing.,IT Support,IT_Support_05
+A visitor needs check-out information in room 101.,Guest Services,Guest_Services_11
+The hot water supply in the restaurant is unavailable.,Maintenance,Maintenance_19
+Used towels need replacing in the hotel.,Housekeeping,Housekeeping_08
+The bathroom in room 101 has not been cleaned.,Housekeeping,Housekeeping_04
+Internet access is unavailable in the lobby.,IT Support,IT_Support_09
+A reservation confirmation needs resending in the conference area.,Reservations,Reservations_16
+A staff account used in room 204 is locked.,IT Support,IT_Support_16
+The toilet in the conference area is blocked.,Maintenance,Maintenance_12
+Airport transport is requested from the restaurant.,Guest Services,Guest_Services_04
+A reservation is missing from the system in the hotel.,Reservations,Reservations_13
+A guest needs information about nearby services in room 412.,Guest Services,Guest_Services_16
+A staff password needs resetting in room 305.,IT Support,IT_Support_12
+Airport transport is requested from the reception area.,Guest Services,Guest_Services_04
+A guest needs general assistance in the restaurant.,Guest Services,Guest_Services_19
+The guest cannot find a reservation in the reception area.,Reservations,Reservations_01
+An unexpected charge appears on a bill in room 101.,Billing,Billing_06
+A maintenance inspection is required in the reception area.,Maintenance,Maintenance_13
+The toilet in the second floor is blocked.,Maintenance,Maintenance_12
+The network in the second floor keeps disconnecting.,IT Support,IT_Support_08
+Accessibility assistance is requested in the conference area.,Guest Services,Guest_Services_15
+A hotel payment needs to be reviewed in the second floor.,Billing,Billing_20
+The television in the lobby will not turn on.,Maintenance,Maintenance_06
+The guest needs luggage assistance in the restaurant.,Guest Services,Guest_Services_01
+A guest needs general assistance in room 305.,Guest Services,Guest_Services_19
+A customer needs help understanding a bill in the second floor.,Billing,Billing_18
+Please assist with a special guest request in the restaurant.,Guest Services,Guest_Services_06
+A guest has a question about a deposit in room 101.,Billing,Billing_11
+A guest disputes a minibar charge in room 412.,Billing,Billing_13
+The air conditioning in the lobby is making a loud noise.,Maintenance,Maintenance_11
+Airport transport is requested from the lobby.,Guest Services,Guest_Services_04
+More soap and shampoo are needed in room 305.,Housekeeping,Housekeeping_17
+Clean blankets are required in room 412.,Housekeeping,Housekeeping_07
+Please assist with a special guest request in room 412.,Guest Services,Guest_Services_06
+The door lock in room 305 is not functioning.,Maintenance,Maintenance_05
+The bathroom in the reception area needs attention.,Housekeeping,Housekeeping_15
+A tour arrangement is requested from the second floor.,Guest Services,Guest_Services_18
+The drainage system in room 305 is not working.,Maintenance,Maintenance_20
+The air conditioning in the restaurant is making a loud noise.,Maintenance,Maintenance_11
+The air conditioner in the reception area is not working.,Maintenance,Maintenance_01
+Please arrange a taxi for a guest in room 101.,Guest Services,Guest_Services_02
+A hotel payment needs to be reviewed in the reception area.,Billing,Billing_20
+The television in room 412 will not turn on.,Maintenance,Maintenance_06
+Clean blankets are required in room 204.,Housekeeping,Housekeeping_07
+The reservation details are incorrect in room 101.,Reservations,Reservations_10
+The printer in room 305 is not printing.,IT Support,IT_Support_05
+A customer needs help understanding a bill in the conference area.,Billing,Billing_18
+A guest needs general assistance in the lobby.,Guest Services,Guest_Services_19
+A refund request was received in room 204.,Billing,Billing_05
+A guest needs help carrying bags in the reception area.,Guest Services,Guest_Services_10
+Fresh bed linen is required in room 101.,Housekeeping,Housekeeping_11
+The bathroom in room 412 needs attention.,Housekeeping,Housekeeping_15
+A payment was not recorded in the restaurant.,Billing,Billing_07
+The waste bin in room 204 needs emptying.,Housekeeping,Housekeeping_12
+The water pressure in the hotel is very low.,Maintenance,Maintenance_15
+A maintenance inspection is required in the lobby.,Maintenance,Maintenance_13
+A reservation appears under the wrong name in the hotel.,Reservations,Reservations_07
+The hotel application in the lobby keeps crashing.,IT Support,IT_Support_18
+A guest needs help carrying bags in the restaurant.,Guest Services,Guest_Services_10
+A guest needs help contacting the concierge in room 305.,Guest Services,Guest_Services_07
+The television in room 204 will not turn on.,Maintenance,Maintenance_06
+A guest has a general enquiry at the conference area.,Guest Services,Guest_Services_13
+Porter assistance is requested in the hotel.,Guest Services,Guest_Services_20
+The scheduled cleaning in the reception area was missed.,Housekeeping,Housekeeping_16
+A reservation confirmation needs resending in room 412.,Reservations,Reservations_16
+The water pressure in room 305 is very low.,Maintenance,Maintenance_15
+The network in the lobby keeps disconnecting.,IT Support,IT_Support_08
+Please assist with a special guest request in room 305.,Guest Services,Guest_Services_06
+A housekeeping refresh is requested in the lobby.,Housekeeping,Housekeeping_20
+A reservation confirmation needs resending in the second floor.,Reservations,Reservations_16
+The invoice total is incorrect in the restaurant.,Billing,Billing_14
+A housekeeping inspection is needed in the second floor.,Housekeeping,Housekeeping_13
+There is a water leak in the restaurant.,Maintenance,Maintenance_02
+A wake-up call is requested for a guest in room 204.,Guest Services,Guest_Services_09
+The shower in the reception area has no hot water.,Maintenance,Maintenance_04
+A customer is disputing a payment in the reception area.,Billing,Billing_03
+The front desk computer in the lobby has frozen.,IT Support,IT_Support_11
+A customer is disputing a payment in the hotel.,Billing,Billing_03
+A customer wants to extend a stay in the second floor.,Reservations,Reservations_08
+The Wi-Fi connection in the hotel is not working.,IT Support,IT_Support_01
+An incorrect amount appears on a bill in the hotel.,Billing,Billing_02
+The card reader in room 305 is not connecting.,IT Support,IT_Support_14
+A guest needs information about nearby services in the hotel.,Guest Services,Guest_Services_16
+A reservation appears under the wrong name in the conference area.,Reservations,Reservations_07
+An incorrect room charge appears on a bill in the reception area.,Billing,Billing_10
+The shower in the conference area has no hot water.,Maintenance,Maintenance_04
+A furniture item in room 305 is broken.,Maintenance,Maintenance_18
+Please arrange room cleaning in the restaurant.,Housekeeping,Housekeeping_05
+An incorrect amount appears on a bill in the second floor.,Billing,Billing_02
+A guest is asking about room availability in the lobby.,Reservations,Reservations_09
+A customer wants to extend a stay in room 204.,Reservations,Reservations_08
+A guest needs general assistance in the reception area.,Guest Services,Guest_Services_19
+A group reservation needs assistance in room 101.,Reservations,Reservations_19
+Internet access is unavailable in the hotel.,IT Support,IT_Support_09
+The window handle in room 305 is damaged.,Maintenance,Maintenance_16
+Airport transport is requested from room 305.,Guest Services,Guest_Services_04
+A guest needs help contacting the concierge in room 204.,Guest Services,Guest_Services_07
+An unexpected charge appears on a bill in the conference area.,Billing,Billing_06
+The floor in room 305 is dirty.,Housekeeping,Housekeeping_09
+A guest needs directions from the conference area.,Guest Services,Guest_Services_03
+A guest wants to check booking status in room 412.,Reservations,Reservations_20
+A wake-up call is requested for a guest in room 412.,Guest Services,Guest_Services_09
+A card payment failed in room 101.,Billing,Billing_08
+The network printer in the hotel is offline.,IT Support,IT_Support_17
+A guest has questions about a booking in the second floor.,Reservations,Reservations_15
+A guest needs directions to the restaurant from room 204.,Guest Services,Guest_Services_14
+Porter assistance is requested in the conference area.,Guest Services,Guest_Services_20
+There is a water leak in room 305.,Maintenance,Maintenance_02
+A maintenance inspection is required in the hotel.,Maintenance,Maintenance_13
+A housekeeping inspection is needed in the lobby.,Housekeeping,Housekeeping_13
+Additional pillows are needed in the hotel.,Housekeeping,Housekeeping_06
+A guest requested a billing breakdown in room 412.,Billing,Billing_15
+The booking dates are incorrect in the hotel.,Reservations,Reservations_18
+The drainage system in room 204 is not working.,Maintenance,Maintenance_20
+The toilet in room 412 is blocked.,Maintenance,Maintenance_12
+The booking dates are incorrect in the conference area.,Reservations,Reservations_18
+A guest needs clarification about a service charge in the restaurant.,Billing,Billing_09
+The guest needs luggage assistance in the hotel.,Guest Services,Guest_Services_01
+The hot water supply in room 412 is unavailable.,Maintenance,Maintenance_19
+Fresh bed linen is required in the second floor.,Housekeeping,Housekeeping_11
+The hotel software in room 101 displays an error.,IT Support,IT_Support_10
+The bathroom in room 204 needs attention.,Housekeeping,Housekeeping_15
+A room reservation is requested in room 305.,Reservations,Reservations_04
+A room charge appears twice in the hotel.,Billing,Billing_19
+Accessibility assistance is requested in room 412.,Guest Services,Guest_Services_15
+A reservation confirmation needs resending in room 204.,Reservations,Reservations_16
+A staff password needs resetting in room 204.,IT Support,IT_Support_12
+Dirty towels need replacing in the lobby.,Housekeeping,Housekeeping_18
+The door lock in the lobby is not functioning.,Maintenance,Maintenance_05
+The network in room 305 keeps disconnecting.,IT Support,IT_Support_08
+The window handle in room 412 is damaged.,Maintenance,Maintenance_16
+The booking system shows an incorrect check-in date in the reception area.,Reservations,Reservations_05
+A furniture item in room 412 is broken.,Maintenance,Maintenance_18
+There is a water leak in the conference area.,Maintenance,Maintenance_02
+A staff password needs resetting in room 412.,IT Support,IT_Support_12
+The door lock in the hotel is not functioning.,Maintenance,Maintenance_05
+The drainage system in room 101 is not working.,Maintenance,Maintenance_20
+The email system in room 204 is unavailable.,IT Support,IT_Support_15
+A staff password needs resetting in room 101.,IT Support,IT_Support_12
+A customer needs help understanding a bill in room 204.,Billing,Billing_18
+The invoice total is incorrect in the reception area.,Billing,Billing_14
+A customer is disputing a payment in room 305.,Billing,Billing_03
+A room charge appears twice in the conference area.,Billing,Billing_19
+Internet access is unavailable in room 412.,IT Support,IT_Support_09
+A reservation is missing from the system in the second floor.,Reservations,Reservations_13
+The floor in the second floor is dirty.,Housekeeping,Housekeeping_09
+A customer wants to change booking dates in the second floor.,Reservations,Reservations_03
+Porter assistance is requested in the restaurant.,Guest Services,Guest_Services_20
+The invoice total is incorrect in room 204.,Billing,Billing_14
+Fresh bedsheets are required in the conference area.,Housekeeping,Housekeeping_03
+The light in the hotel is broken.,Maintenance,Maintenance_03
+The floor in room 412 is dirty.,Housekeeping,Housekeeping_09
+A guest has questions about a booking in the restaurant.,Reservations,Reservations_15
+The hotel booking system in room 101 is unavailable.,IT Support,IT_Support_04
+A guest wants to shorten a stay in the restaurant.,Reservations,Reservations_17
+More soap and shampoo are needed in the restaurant.,Housekeeping,Housekeeping_17
+Fresh bedsheets are required in room 412.,Housekeeping,Housekeeping_03
+The shower in the second floor has no hot water.,Maintenance,Maintenance_04
+A guest needs help contacting the concierge in the second floor.,Guest Services,Guest_Services_07
+Accessibility assistance is requested in the reception area.,Guest Services,Guest_Services_15
+A group reservation needs assistance in room 204.,Reservations,Reservations_19
+Dirty towels need replacing in the conference area.,Housekeeping,Housekeeping_18
+The payment terminal in the hotel has lost connection.,IT Support,IT_Support_07
+A guest needs clarification about a service charge in the conference area.,Billing,Billing_09
+A group reservation needs assistance in the second floor.,Reservations,Reservations_19
+A wake-up call is requested for a guest in room 305.,Guest Services,Guest_Services_09
+The shower in room 204 has no hot water.,Maintenance,Maintenance_04
+A booking confirmation has not arrived in the restaurant.,Reservations,Reservations_02
+The booking dates are incorrect in the second floor.,Reservations,Reservations_18
+The drainage system in the reception area is not working.,Maintenance,Maintenance_20
+A booking modification is requested in room 204.,Reservations,Reservations_11
+A guest wants to confirm a room booking in the hotel.,Reservations,Reservations_12
+A reservation appears under the wrong name in room 305.,Reservations,Reservations_07
+The front desk computer in room 412 has frozen.,IT Support,IT_Support_11
+A payment receipt is required in room 204.,Billing,Billing_12
+A customer needs help understanding a bill in room 412.,Billing,Billing_18
+A group reservation needs assistance in the reception area.,Reservations,Reservations_19
+A guest is asking about room availability in the reception area.,Reservations,Reservations_09
+The guest says they were charged twice in room 204.,Billing,Billing_01
+The hotel application in room 305 keeps crashing.,IT Support,IT_Support_18
+The lighting system in the second floor has stopped working.,Maintenance,Maintenance_17
+A wake-up call is requested for a guest in the reception area.,Guest Services,Guest_Services_09
+A guest wants to check booking status in the conference area.,Reservations,Reservations_20
+The lighting system in room 305 has stopped working.,Maintenance,Maintenance_17
+A customer is disputing a payment in the lobby.,Billing,Billing_03
+A visitor needs check-out information in room 305.,Guest Services,Guest_Services_11
+The guest cannot find a reservation in the lobby.,Reservations,Reservations_01
+A card payment failed in room 305.,Billing,Billing_08
+An incorrect room charge appears on a bill in room 101.,Billing,Billing_10
+A payment receipt is required in room 412.,Billing,Billing_12
+A guest wants to check booking status in the reception area.,Reservations,Reservations_20
+The window handle in the restaurant is damaged.,Maintenance,Maintenance_16
+A customer needs help understanding a bill in the restaurant.,Billing,Billing_18
+The guest cannot find a reservation in room 101.,Reservations,Reservations_01
+The front desk computer in room 101 has frozen.,IT Support,IT_Support_11
+The toilet in the hotel is blocked.,Maintenance,Maintenance_12
+Fresh bedsheets are required in the hotel.,Housekeeping,Housekeeping_03
+A room charge appears twice in room 101.,Billing,Billing_19
+An unexpected charge appears on a bill in room 204.,Billing,Billing_06
+The air conditioning in room 204 is making a loud noise.,Maintenance,Maintenance_11
+The computer in room 204 is not responding.,IT Support,IT_Support_03
+The guest cannot connect to the network in the second floor.,IT Support,IT_Support_02
+A guest needs directions from the lobby.,Guest Services,Guest_Services_03
+The internet connection in room 204 is down.,IT Support,IT_Support_19
+A reservation appears under the wrong name in the second floor.,Reservations,Reservations_07
+A payment receipt is required in the restaurant.,Billing,Billing_12
+Sightseeing information is requested in the restaurant.,Guest Services,Guest_Services_08
+The toilet in the restaurant is blocked.,Maintenance,Maintenance_12
+The television in the reception area will not turn on.,Maintenance,Maintenance_06
+The window handle in room 204 is damaged.,Maintenance,Maintenance_16
+The Wi-Fi connection in room 204 is not working.,IT Support,IT_Support_01
+A group reservation needs assistance in the lobby.,Reservations,Reservations_19
+The guest needs extra towels in room 101.,Housekeeping,Housekeeping_01
+A customer wants to change the room type in the conference area.,Reservations,Reservations_14
+Please assist with a special guest request in the second floor.,Guest Services,Guest_Services_06
+The reservation details are incorrect in room 412.,Reservations,Reservations_10
+The bathroom in the hotel has not been cleaned.,Housekeeping,Housekeeping_04
+The air conditioner in room 412 is not working.,Maintenance,Maintenance_01
+The window handle in the lobby is damaged.,Maintenance,Maintenance_16
+The shower in room 305 has no hot water.,Maintenance,Maintenance_04
+A staff member cannot log in from the hotel.,IT Support,IT_Support_06
+Please assist with a special guest request in room 204.,Guest Services,Guest_Services_06
+Additional pillows are needed in room 412.,Housekeeping,Housekeeping_06
+Fresh bed linen is required in the reception area.,Housekeeping,Housekeeping_11
+An incorrect room charge appears on a bill in room 204.,Billing,Billing_10
+The booking system shows an incorrect check-in date in room 101.,Reservations,Reservations_05
+A guest needs clarification about a service charge in room 305.,Billing,Billing_09
+The hotel application in room 412 keeps crashing.,IT Support,IT_Support_18
+A guest needs directions from the restaurant.,Guest Services,Guest_Services_03
+A guest has questions about a booking in the conference area.,Reservations,Reservations_15
+A room reservation is requested in room 204.,Reservations,Reservations_04
+A guest has questions about a booking in room 412.,Reservations,Reservations_15
+Clean blankets are required in room 305.,Housekeeping,Housekeeping_07
+Please arrange a taxi for a guest in the reception area.,Guest Services,Guest_Services_02
+Toiletries need to be provided in room 412.,Housekeeping,Housekeeping_10
+A room charge appears twice in the lobby.,Billing,Billing_19
+The guest cannot connect to the network in room 101.,IT Support,IT_Support_02
+The window handle in room 101 is damaged.,Maintenance,Maintenance_16
+A guest requested a billing breakdown in the hotel.,Billing,Billing_15
+The network in the reception area keeps disconnecting.,IT Support,IT_Support_08
+A refund has not appeared in room 305.,Billing,Billing_16
+A room charge appears twice in the restaurant.,Billing,Billing_19
+A tour arrangement is requested from the lobby.,Guest Services,Guest_Services_18
+A guest needs information about hotel facilities in room 204.,Guest Services,Guest_Services_05
+A group reservation needs assistance in the restaurant.,Reservations,Reservations_19
+A guest has questions about a booking in the lobby.,Reservations,Reservations_15
+A staff account used in the lobby is locked.,IT Support,IT_Support_16
+Airport transport is requested from the second floor.,Guest Services,Guest_Services_04
+The invoice total is incorrect in the hotel.,Billing,Billing_14
+A guest disputes a minibar charge in the restaurant.,Billing,Billing_13
+Internet access is unavailable in room 305.,IT Support,IT_Support_09
+An incorrect amount appears on a bill in room 204.,Billing,Billing_02
+Transportation assistance is requested in the lobby.,Guest Services,Guest_Services_12
+A guest is asking about room availability in the second floor.,Reservations,Reservations_09
+The water pressure in the reception area is very low.,Maintenance,Maintenance_15
+The water pressure in room 101 is very low.,Maintenance,Maintenance_15
+The booking dates are incorrect in the reception area.,Reservations,Reservations_18
+A payment transaction has an error in the lobby.,Billing,Billing_17
+The bathroom in room 305 needs attention.,Housekeeping,Housekeeping_15
+The Wi-Fi connection in room 412 is not working.,IT Support,IT_Support_01
+The invoice total is incorrect in room 412.,Billing,Billing_14
+A refund has not appeared in room 204.,Billing,Billing_16
+A reservation is missing from the system in the reception area.,Reservations,Reservations_13
+Please assist with a special guest request in the conference area.,Guest Services,Guest_Services_06
+The payment terminal in the restaurant has lost connection.,IT Support,IT_Support_07
+The hot water supply in the second floor is unavailable.,Maintenance,Maintenance_19
+The guest needs luggage assistance in room 305.,Guest Services,Guest_Services_01
+The water pressure in the second floor is very low.,Maintenance,Maintenance_15
+A guest needs information about nearby services in the restaurant.,Guest Services,Guest_Services_16
+A room charge appears twice in the reception area.,Billing,Billing_19
+The drainage system in the lobby is not working.,Maintenance,Maintenance_20
+A guest needs clarification about a service charge in the hotel.,Billing,Billing_09
+Used towels need replacing in the restaurant.,Housekeeping,Housekeeping_08
+Toiletries need to be provided in room 305.,Housekeeping,Housekeeping_10
+A guest is asking about room availability in the conference area.,Reservations,Reservations_09
+The Wi-Fi connection in room 101 is not working.,IT Support,IT_Support_01
+A maintenance inspection is required in room 204.,Maintenance,Maintenance_13
+The guest needs extra towels in room 305.,Housekeeping,Housekeeping_01
+A guest requested an invoice in room 305.,Billing,Billing_04
+Please arrange room cleaning in room 412.,Housekeeping,Housekeeping_05
+A customer wants to change the room type in the reception area.,Reservations,Reservations_14
+The room in the hotel needs a fresh setup.,Housekeeping,Housekeeping_19
+An unexpected charge appears on a bill in the hotel.,Billing,Billing_06
+The room in room 101 needs cleaning.,Housekeeping,Housekeeping_02
+A guest needs information about hotel facilities in room 412.,Guest Services,Guest_Services_05
+The air conditioner in room 101 is not working.,Maintenance,Maintenance_01
+The toilet in the reception area is blocked.,Maintenance,Maintenance_12
+A guest needs help carrying bags in the hotel.,Guest Services,Guest_Services_10
+A refund has not appeared in the second floor.,Billing,Billing_16
+A customer wants to extend a stay in room 101.,Reservations,Reservations_08
+The printer in the hotel is not printing.,IT Support,IT_Support_05
+A guest needs help contacting the concierge in the restaurant.,Guest Services,Guest_Services_07
+A guest wants to check booking status in room 101.,Reservations,Reservations_20
+The waste bin in the hotel needs emptying.,Housekeeping,Housekeeping_12
+A guest needs information about hotel facilities in room 101.,Guest Services,Guest_Services_05
+A visitor needs check-out information in the lobby.,Guest Services,Guest_Services_11
+A customer needs help understanding a bill in the hotel.,Billing,Billing_18
+A guest needs directions from the reception area.,Guest Services,Guest_Services_03
+Airport transport is requested from the conference area.,Guest Services,Guest_Services_04
+The booking dates are incorrect in room 412.,Reservations,Reservations_18
+A booking modification is requested in room 101.,Reservations,Reservations_11
+Porter assistance is requested in room 101.,Guest Services,Guest_Services_20
+A guest needs information about hotel facilities in the reception area.,Guest Services,Guest_Services_05
+A booking confirmation has not arrived in room 204.,Reservations,Reservations_02
+A staff account used in room 101 is locked.,IT Support,IT_Support_16
+A wake-up call is requested for a guest in the restaurant.,Guest Services,Guest_Services_09
+The hotel application in room 204 keeps crashing.,IT Support,IT_Support_18
+The wireless network in room 204 is very slow.,IT Support,IT_Support_13
+A guest wants to cancel a reservation in the second floor.,Reservations,Reservations_06
+The email system in the lobby is unavailable.,IT Support,IT_Support_15
+Accessibility assistance is requested in room 101.,Guest Services,Guest_Services_15
+A booking modification is requested in the second floor.,Reservations,Reservations_11
+Internet access is unavailable in the restaurant.,IT Support,IT_Support_09
+The electrical socket in the conference area is damaged.,Maintenance,Maintenance_10
+A customer wants to change booking dates in the hotel.,Reservations,Reservations_03
+The network printer in room 101 is offline.,IT Support,IT_Support_17
+Accessibility assistance is requested in the hotel.,Guest Services,Guest_Services_15
+A payment was not recorded in the second floor.,Billing,Billing_07
+An incorrect room charge appears on a bill in the restaurant.,Billing,Billing_10
+A room reservation is requested in the reception area.,Reservations,Reservations_04
+The guest needs extra towels in the conference area.,Housekeeping,Housekeeping_01
+A housekeeping refresh is requested in the restaurant.,Housekeeping,Housekeeping_20
+Porter assistance is requested in the reception area.,Guest Services,Guest_Services_20
+A card payment failed in the restaurant.,Billing,Billing_08
+A housekeeping refresh is requested in the hotel.,Housekeeping,Housekeeping_20
+A guest has a lost property enquiry at the restaurant.,Guest Services,Guest_Services_17
+The reservation details are incorrect in room 305.,Reservations,Reservations_10
+A customer wants to change booking dates in room 101.,Reservations,Reservations_03
+A guest needs information about hotel facilities in the second floor.,Guest Services,Guest_Services_05
+Please arrange a taxi for a guest in room 412.,Guest Services,Guest_Services_02
+A payment transaction has an error in the restaurant.,Billing,Billing_17
+A guest has a general enquiry at the hotel.,Guest Services,Guest_Services_13
+A wake-up call is requested for a guest in the conference area.,Guest Services,Guest_Services_09
+The electrical socket in room 412 is damaged.,Maintenance,Maintenance_10
+The guest says they were charged twice in the conference area.,Billing,Billing_01
+The Wi-Fi connection in the lobby is not working.,IT Support,IT_Support_01
+The front desk computer in the second floor has frozen.,IT Support,IT_Support_11
+A customer wants to extend a stay in the restaurant.,Reservations,Reservations_08
+A guest wants to cancel a reservation in room 412.,Reservations,Reservations_06
+A guest disputes a minibar charge in the hotel.,Billing,Billing_13
+A tour arrangement is requested from room 204.,Guest Services,Guest_Services_18
+The guest needs extra towels in the second floor.,Housekeeping,Housekeeping_01
+The ceiling fan in the reception area is not rotating.,Maintenance,Maintenance_14
+A guest wants to cancel a reservation in room 204.,Reservations,Reservations_06
+The door lock in the second floor is not functioning.,Maintenance,Maintenance_05
+A booking confirmation has not arrived in the second floor.,Reservations,Reservations_02
+The bathroom in room 305 has not been cleaned.,Housekeeping,Housekeeping_04
+Dirty towels need replacing in the restaurant.,Housekeeping,Housekeeping_18
+The floor in the restaurant is dirty.,Housekeeping,Housekeeping_09
+The guest cannot connect to the network in room 204.,IT Support,IT_Support_02
+A housekeeping refresh is requested in room 305.,Housekeeping,Housekeeping_20
+The computer system in room 101 needs technical support.,IT Support,IT_Support_20
+A guest is asking about room availability in the restaurant.,Reservations,Reservations_09
+A guest needs information about hotel facilities in the lobby.,Guest Services,Guest_Services_05
+The wireless network in the conference area is very slow.,IT Support,IT_Support_13
+The room heater in the reception area is not producing heat.,Maintenance,Maintenance_07
+There is a water leak in the reception area.,Maintenance,Maintenance_02
+A reservation appears under the wrong name in the restaurant.,Reservations,Reservations_07
+The hotel software in the hotel displays an error.,IT Support,IT_Support_10
+Dirty towels need replacing in room 412.,Housekeeping,Housekeeping_18
+The hot water supply in the reception area is unavailable.,Maintenance,Maintenance_19
+A guest has a lost property enquiry at room 101.,Guest Services,Guest_Services_17
+The room in the reception area needs cleaning.,Housekeeping,Housekeeping_02
+Porter assistance is requested in room 204.,Guest Services,Guest_Services_20
+A customer wants to extend a stay in the reception area.,Reservations,Reservations_08
+A card payment failed in the hotel.,Billing,Billing_08
+An additional blanket is requested in room 412.,Housekeeping,Housekeeping_14
+Transportation assistance is requested in room 204.,Guest Services,Guest_Services_12
+Toiletries need to be provided in the hotel.,Housekeeping,Housekeeping_10
+A booking confirmation has not arrived in room 412.,Reservations,Reservations_02
+A staff member cannot log in from room 305.,IT Support,IT_Support_06
+An incorrect amount appears on a bill in the restaurant.,Billing,Billing_02
+Clean blankets are required in the lobby.,Housekeeping,Housekeeping_07
+A hotel payment needs to be reviewed in the lobby.,Billing,Billing_20
+The guest needs extra towels in room 412.,Housekeeping,Housekeeping_01
+The lighting system in room 204 has stopped working.,Maintenance,Maintenance_17
+A guest has a general enquiry at room 305.,Guest Services,Guest_Services_13
+The Wi-Fi connection in the second floor is not working.,IT Support,IT_Support_01
+A visitor needs check-out information in the restaurant.,Guest Services,Guest_Services_11
+A reservation is missing from the system in room 101.,Reservations,Reservations_13
+The network printer in the restaurant is offline.,IT Support,IT_Support_17
+A customer wants to change booking dates in room 204.,Reservations,Reservations_03
+A customer wants to change booking dates in room 305.,Reservations,Reservations_03
+A booking modification is requested in the reception area.,Reservations,Reservations_11
+The guest needs extra towels in the reception area.,Housekeeping,Housekeeping_01
+The shower in the hotel has no hot water.,Maintenance,Maintenance_04
+A tour arrangement is requested from the restaurant.,Guest Services,Guest_Services_18
+The front desk computer in the reception area has frozen.,IT Support,IT_Support_11
+A group reservation needs assistance in room 305.,Reservations,Reservations_19
+The electrical socket in the reception area is damaged.,Maintenance,Maintenance_10
+An incorrect room charge appears on a bill in room 412.,Billing,Billing_10
+The network printer in the second floor is offline.,IT Support,IT_Support_17
+A tour arrangement is requested from the reception area.,Guest Services,Guest_Services_18
+Please arrange room cleaning in room 101.,Housekeeping,Housekeeping_05
+There is a water leak in the second floor.,Maintenance,Maintenance_02
+The waste bin in room 101 needs emptying.,Housekeeping,Housekeeping_12
+The guest needs luggage assistance in the reception area.,Guest Services,Guest_Services_01
+The room in room 101 needs a fresh setup.,Housekeeping,Housekeeping_19
+The lighting system in the reception area has stopped working.,Maintenance,Maintenance_17
+A refund request was received in room 412.,Billing,Billing_05
+The light in room 412 is broken.,Maintenance,Maintenance_03
+A guest needs information about hotel facilities in the hotel.,Guest Services,Guest_Services_05
+A reservation confirmation needs resending in room 101.,Reservations,Reservations_16
+A guest requested an invoice in the hotel.,Billing,Billing_04
+The network printer in room 412 is offline.,IT Support,IT_Support_17
+The booking dates are incorrect in room 204.,Reservations,Reservations_18
+A wake-up call is requested for a guest in the hotel.,Guest Services,Guest_Services_09
+A refund has not appeared in room 101.,Billing,Billing_16
+The hot water supply in the conference area is unavailable.,Maintenance,Maintenance_19
+A customer needs help understanding a bill in the lobby.,Billing,Billing_18
+A guest needs help carrying bags in room 412.,Guest Services,Guest_Services_10
+A staff password needs resetting in the reception area.,IT Support,IT_Support_12
+A guest is asking about room availability in room 412.,Reservations,Reservations_09
+The network in the hotel keeps disconnecting.,IT Support,IT_Support_08
+An unexpected charge appears on a bill in the restaurant.,Billing,Billing_06
+Accessibility assistance is requested in room 204.,Guest Services,Guest_Services_15
+Additional pillows are needed in room 305.,Housekeeping,Housekeeping_06
+The light in the second floor is broken.,Maintenance,Maintenance_03
+A staff member cannot log in from room 101.,IT Support,IT_Support_06
+Used towels need replacing in the conference area.,Housekeeping,Housekeeping_08
+A refund has not appeared in the lobby.,Billing,Billing_16
+The room in room 204 needs a fresh setup.,Housekeeping,Housekeeping_19
+The guest says they were charged twice in the reception area.,Billing,Billing_01
+The bathroom in the second floor needs attention.,Housekeeping,Housekeeping_15
+A guest has a lost property enquiry at the second floor.,Guest Services,Guest_Services_17
+The ceiling fan in room 305 is not rotating.,Maintenance,Maintenance_14
+A card payment failed in the lobby.,Billing,Billing_08
+A reservation is missing from the system in the lobby.,Reservations,Reservations_13
+The refrigerator in the second floor is not cooling.,Maintenance,Maintenance_09
+An additional blanket is requested in room 305.,Housekeeping,Housekeeping_14
+The payment terminal in room 305 has lost connection.,IT Support,IT_Support_07
+A maintenance inspection is required in room 101.,Maintenance,Maintenance_13
+The booking system shows an incorrect check-in date in room 204.,Reservations,Reservations_05
+The reservation details are incorrect in the second floor.,Reservations,Reservations_10
+A customer wants to change the room type in the restaurant.,Reservations,Reservations_14
+A payment was not recorded in the lobby.,Billing,Billing_07
+A reservation is missing from the system in room 204.,Reservations,Reservations_13

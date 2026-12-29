@@ -1,0 +1,32 @@
+{
+    "model_version": "hotelops-v4-candidate-001",
+    "model_type": "TF-IDF + Logistic Regression",
+    "experiment": "HotelOps_V4_nested_stratified_group_split",
+    "dataset": "data\\synthetic_tickets_v4.csv",
+    "evaluation_metrics": {
+        "accuracy": 0.925,
+        "macro_precision": 0.929392389366814,
+        "macro_recall": 0.9249999999999999,
+        "macro_f1": 0.9247225280885011
+    },
+    "quality_gate": "passed",
+    "approval_status": "PendingManualApproval",
+    "artifacts": {
+        "evaluation_report.json": {
+            "sha256": "226d401625977cfae5de5bd98a122e3adc31ea76041307a630c3131c029a4a9e",
+            "size_bytes": 2661
+        },
+        "hotelops_model.joblib": {
+            "sha256": "5c834883d35cea262aafaccf578ef9c0b5d8b8572d81d1254335fd7007603cde",
+            "size_bytes": 94236
+        },
+        "split_indices.json": {
+            "sha256": "779b211af4000a6ecb84e3f0492b42d0d36d8b82986e2e20f63b3e701178462c",
+            "size_bytes": 8366
+        },
+        "training_metadata.json": {
+            "sha256": "10419061328b7aa8f5a293ecec92c2e3043fdc1b100a7bfe19582c16263cc500",
+            "size_bytes": 787
+        }
+    }
+}

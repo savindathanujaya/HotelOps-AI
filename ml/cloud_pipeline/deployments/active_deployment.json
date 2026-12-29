@@ -1,0 +1,8 @@
+{
+    "model_version": "hotelops-v4-candidate-001",
+    "model_path": "ml\\cloud_pipeline\\deployments\\models\\hotelops-v4-candidate-001.joblib",
+    "deployment_status": "Deployed",
+    "deployed_at": "2026-12-27T20:52:01.167159+00:00",
+    "rollback": true,
+    "rolled_back_from": "hotelops-v4-candidate-002"
+}

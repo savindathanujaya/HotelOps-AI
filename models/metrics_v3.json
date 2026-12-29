@@ -1,0 +1,29 @@
+{
+    "experiment": "V3_template_independent",
+    "dataset": "data\\synthetic_tickets_v3.csv",
+    "dataset_size": 1200,
+    "train_size": 720,
+    "validation_size": 240,
+    "test_size": 240,
+    "train_template_groups": 72,
+    "validation_template_groups": 24,
+    "test_template_groups": 24,
+    "template_leakage_check": "passed",
+    "random_state": 42,
+    "validation_accuracy": 0.6708333333333333,
+    "validation_macro_f1": 0.6699854994920944,
+    "test_accuracy": 0.6333333333333333,
+    "test_macro_precision": 0.6799242424242425,
+    "test_macro_recall": 0.6333333333333333,
+    "test_macro_f1": 0.6301151678510168,
+    "categories": [
+        "Billing",
+        "Guest Services",
+        "Housekeeping",
+        "IT Support",
+        "Maintenance",
+        "Reservations"
+    ],
+    "evaluation_timestamp": "2026-12-25T21:00:38.569698+00:00",
+    "note": "Synthetic dataset evaluated using group-based template split. Results are preliminary and do not establish real-world performance."
+}

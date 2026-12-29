@@ -1,0 +1,89 @@
+{
+    "experiment": "V4_5_fold_stratified_group_cv",
+    "dataset": "data\\synthetic_tickets_v4.csv",
+    "dataset_size": 600,
+    "unique_template_groups": 300,
+    "n_splits": 5,
+    "random_state": 42,
+    "fold_results": [
+        {
+            "fold": 1,
+            "accuracy": 0.95,
+            "macro_precision": 0.9530303030303031,
+            "macro_recall": 0.9500000000000001,
+            "macro_f1": 0.9499164578111947,
+            "train_samples": 480,
+            "test_samples": 120,
+            "train_template_groups": 240,
+            "test_template_groups": 60,
+            "leakage_check": "passed"
+        },
+        {
+            "fold": 2,
+            "accuracy": 0.8166666666666667,
+            "macro_precision": 0.8229156645823313,
+            "macro_recall": 0.8166666666666668,
+            "macro_f1": 0.812096212615154,
+            "train_samples": 480,
+            "test_samples": 120,
+            "train_template_groups": 240,
+            "test_template_groups": 60,
+            "leakage_check": "passed"
+        },
+        {
+            "fold": 3,
+            "accuracy": 0.875,
+            "macro_precision": 0.8905022446689114,
+            "macro_recall": 0.875,
+            "macro_f1": 0.8727089672020836,
+            "train_samples": 480,
+            "test_samples": 120,
+            "train_template_groups": 240,
+            "test_template_groups": 60,
+            "leakage_check": "passed"
+        },
+        {
+            "fold": 4,
+            "accuracy": 0.8416666666666667,
+            "macro_precision": 0.8364185331576636,
+            "macro_recall": 0.8416666666666665,
+            "macro_f1": 0.832928957347562,
+            "train_samples": 480,
+            "test_samples": 120,
+            "train_template_groups": 240,
+            "test_template_groups": 60,
+            "leakage_check": "passed"
+        },
+        {
+            "fold": 5,
+            "accuracy": 0.875,
+            "macro_precision": 0.890909090909091,
+            "macro_recall": 0.875,
+            "macro_f1": 0.8727046374105196,
+            "train_samples": 480,
+            "test_samples": 120,
+            "train_template_groups": 240,
+            "test_template_groups": 60,
+            "leakage_check": "passed"
+        }
+    ],
+    "summary": {
+        "accuracy": {
+            "mean": 0.8716666666666667,
+            "std": 0.05020790110464021
+        },
+        "macro_precision": {
+            "mean": 0.8787551672696601,
+            "std": 0.051751686271609386
+        },
+        "macro_recall": {
+            "mean": 0.8716666666666665,
+            "std": 0.05020790110464026
+        },
+        "macro_f1": {
+            "mean": 0.8680710464773028,
+            "std": 0.05270151867901321
+        }
+    },
+    "note": "Synthetic dataset; group-separated cross-validation."
+}

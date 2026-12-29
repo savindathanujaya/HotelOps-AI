@@ -1,0 +1,29 @@
+{
+    "experiment": "V4_stratified_group_split",
+    "dataset": "data\\synthetic_tickets_v4.csv",
+    "dataset_size": 600,
+    "train_size": 360,
+    "validation_size": 120,
+    "test_size": 120,
+    "train_template_groups": 180,
+    "validation_template_groups": 60,
+    "test_template_groups": 60,
+    "template_leakage_check": "passed",
+    "random_state": 42,
+    "validation_accuracy": 0.825,
+    "validation_macro_f1": 0.823149804177956,
+    "test_accuracy": 0.925,
+    "test_macro_precision": 0.929392389366814,
+    "test_macro_recall": 0.9249999999999999,
+    "test_macro_f1": 0.9247225280885011,
+    "categories": [
+        "Billing",
+        "Guest Services",
+        "Housekeeping",
+        "IT Support",
+        "Maintenance",
+        "Reservations"
+    ],
+    "evaluation_timestamp": "2026-12-25T21:29:35.606698+00:00",
+    "note": "Synthetic dataset; template-independent evaluation."
+}

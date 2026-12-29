@@ -1,0 +1,30 @@
+{
+    "train_samples": 360,
+    "validation_samples": 120,
+    "test_samples": 120,
+    "train_template_groups": 180,
+    "validation_template_groups": 60,
+    "test_template_groups": 60,
+    "template_leakage_check": "passed",
+    "experiment": "HotelOps_V4_regularisation_experiment",
+    "model_version": "hotelops-v4-candidate-002",
+    "dataset_path": "data\\synthetic_tickets_v4.csv",
+    "dataset_size": 600,
+    "categories": [
+        "Billing",
+        "Guest Services",
+        "Housekeeping",
+        "IT Support",
+        "Maintenance",
+        "Reservations"
+    ],
+    "random_state": 42,
+    "model_type": "TF-IDF + Logistic Regression",
+    "logistic_regression_C": 0.5,
+    "tfidf_ngram_range": [
+        1,
+        2
+    ],
+    "training_timestamp": "2026-12-27T20:39:53.691984+00:00",
+    "model_file": "hotelops_model.joblib"
+}

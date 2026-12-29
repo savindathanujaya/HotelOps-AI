@@ -1,0 +1,22 @@
+{
+    "dataset": "data\\synthetic_tickets_v2_clean.csv",
+    "dataset_size": 1005,
+    "train_size": 703,
+    "validation_size": 151,
+    "test_size": 151,
+    "random_state": 42,
+    "accuracy": 0.9867549668874173,
+    "macro_precision": 0.9888888888888889,
+    "macro_recall": 0.986111111111111,
+    "macro_f1": 0.9870064967516242,
+    "categories": [
+        "Billing",
+        "Guest Services",
+        "Housekeeping",
+        "IT Support",
+        "Maintenance",
+        "Reservations"
+    ],
+    "evaluation_timestamp": "2026-12-25T16:02:57.390402+00:00",
+    "note": "Synthetic dataset; results are preliminary."
+}
