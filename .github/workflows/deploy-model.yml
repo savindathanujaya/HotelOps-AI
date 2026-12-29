@@ -1,0 +1,23 @@
+
+name: HotelOps AI - Model Deployment
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deployment-check:
+    name: Validate Deployment Request
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Confirm manual deployment request
+        run: |
+          echo "Manual deployment workflow started."
+          echo "AWS deployment is not enabled yet."
+          echo "Waiting for an approved SageMaker model."
