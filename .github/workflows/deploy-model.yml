@@ -6,18 +6,25 @@ on:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   deployment-check:
-    name: Validate Deployment Request
+    name: Validate AWS OIDC Authentication
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Confirm manual deployment request
+      - name: Configure AWS credentials using OIDC
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+
+      - name: Verify AWS identity
         run: |
-          echo "Manual deployment workflow started."
-          echo "AWS deployment is not enabled yet."
-          echo "Waiting for an approved SageMaker model."
+          aws sts get-caller-identity
+          echo "GitHub Actions successfully authenticated with AWS."
+          echo "No SageMaker resources have been created."
