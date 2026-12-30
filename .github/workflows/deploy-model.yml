@@ -185,6 +185,7 @@ jobs:
 
           echo "Deployment successfully verified."
 
+      
       - name: Automatic rollback and failure cleanup
         if: failure() && steps.capture.outcome == 'success'
         run: |
@@ -193,85 +194,104 @@ jobs:
           echo "Deployment failed. Starting recovery procedure."
 
           ROLLBACK_SUCCESS=true
+          CAN_RECREATE=false
 
           if [ "${ACTION:-}" = "update" ] && [ -n "${PREVIOUS_CONFIG:-}" ]; then
 
             echo "Restoring previous endpoint configuration: $PREVIOUS_CONFIG"
 
-            if ! STATUS=$(aws sagemaker describe-endpoint \
+            # Retrieve the current endpoint state.
+            if ! ENDPOINT_JSON=$(aws sagemaker describe-endpoint \
               --endpoint-name "$ENDPOINT_NAME" \
-              --query EndpointStatus \
-              --output text); then
-            
-              echo "ERROR: Could not determine the current endpoint status."
-              echo "Stopping rollback to avoid unsafe endpoint operations."
-              exit 1
-            fi
+              --output json); then
 
-            if [ "$STATUS" = "Updating" ]; then
-              aws sagemaker wait endpoint-in-service \
-                --endpoint-name "$ENDPOINT_NAME" || true
+              echo "ERROR: Cannot inspect the endpoint."
+              ROLLBACK_SUCCESS=false
+            else
+              STATUS=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointStatus')
+              CURRENT_CONFIG=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointConfigName')
+              CAN_RECREATE=true
 
-              if ! STATUS=$(aws sagemaker describe-endpoint \
-                --endpoint-name "$ENDPOINT_NAME" \
-                --query EndpointStatus \
-                --output text); then
-              
-                echo "ERROR: Could not retrieve endpoint status after waiting."
-                exit 1
-              fi
-            fi
-
-            if ! CURRENT_CONFIG=$(aws sagemaker describe-endpoint \
-              --endpoint-name "$ENDPOINT_NAME" \
-              --query EndpointConfigName \
-              --output text); then
-            
-              echo "ERROR: Could not retrieve the current endpoint configuration."
-              exit 1
-            fi
-
-            if [ "$STATUS" = "InService" ] && [ "$CURRENT_CONFIG" = "$PREVIOUS_CONFIG" ]; then
-              echo "Previous configuration is already active."
-
-            elif [ "$STATUS" = "InService" ]; then
-
-              if aws sagemaker update-endpoint \
-                --endpoint-name "$ENDPOINT_NAME" \
-                --endpoint-config-name "$PREVIOUS_CONFIG"; then
-
+              # Wait for an in-progress update to finish.
+              if [ "$STATUS" = "Updating" ]; then
                 if aws sagemaker wait endpoint-in-service \
                   --endpoint-name "$ENDPOINT_NAME"; then
 
-                  RESTORED_CONFIG=$(aws sagemaker describe-endpoint \
+                  if ENDPOINT_JSON=$(aws sagemaker describe-endpoint \
                     --endpoint-name "$ENDPOINT_NAME" \
-                    --query EndpointConfigName \
-                    --output text)
+                    --output json); then
 
-                  if [ "$RESTORED_CONFIG" = "$PREVIOUS_CONFIG" ]; then
-                    echo "Previous configuration restored and verified."
+                    STATUS=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointStatus')
+                    CURRENT_CONFIG=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointConfigName')
                   else
-                    echo "Rollback configuration mismatch."
+                    echo "ERROR: Cannot inspect endpoint after waiting."
                     ROLLBACK_SUCCESS=false
+                    CAN_RECREATE=false
                   fi
-
                 else
-                  echo "Update rollback did not complete."
+                  echo "Endpoint did not return to InService."
                   ROLLBACK_SUCCESS=false
-                fi
 
-              else
-                echo "Update rollback request failed."
-                ROLLBACK_SUCCESS=false
+                  if ENDPOINT_JSON=$(aws sagemaker describe-endpoint \
+                    --endpoint-name "$ENDPOINT_NAME" \
+                    --output json); then
+                    STATUS=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointStatus')
+                    CURRENT_CONFIG=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointConfigName')
+                    CAN_RECREATE=true
+                  else
+                    CAN_RECREATE=false
+                  fi
+                fi
               fi
 
-            else
-              echo "Endpoint is in state $STATUS."
-              ROLLBACK_SUCCESS=false
+              if [ "$ROLLBACK_SUCCESS" = "true" ]; then
+                if [ "$STATUS" = "InService" ] && [ "$CURRENT_CONFIG" = "$PREVIOUS_CONFIG" ]; then
+                  echo "Previous configuration is already active."
+
+                elif [ "$STATUS" = "InService" ]; then
+                  echo "Updating endpoint to its previous configuration."
+
+                  if aws sagemaker update-endpoint \
+                    --endpoint-name "$ENDPOINT_NAME" \
+                    --endpoint-config-name "$PREVIOUS_CONFIG"; then
+
+                    if aws sagemaker wait endpoint-in-service \
+                      --endpoint-name "$ENDPOINT_NAME"; then
+
+                      if ENDPOINT_JSON=$(aws sagemaker describe-endpoint \
+                        --endpoint-name "$ENDPOINT_NAME" \
+                        --output json); then
+
+                        RESTORED_CONFIG=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointConfigName')
+                        RESTORED_STATUS=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointStatus')
+
+                        if [ "$RESTORED_STATUS" = "InService" ] && [ "$RESTORED_CONFIG" = "$PREVIOUS_CONFIG" ]; then
+                          echo "Previous configuration restored and verified."
+                        else
+                          echo "Rollback verification failed."
+                          ROLLBACK_SUCCESS=false
+                        fi
+                      else
+                        echo "Could not verify restored endpoint."
+                        ROLLBACK_SUCCESS=false
+                      fi
+                    else
+                      echo "Endpoint update rollback did not complete."
+                      ROLLBACK_SUCCESS=false
+                    fi
+                  else
+                    echo "Endpoint rollback update request failed."
+                    ROLLBACK_SUCCESS=false
+                  fi
+                else
+                  echo "Endpoint is in state $STATUS."
+                  ROLLBACK_SUCCESS=false
+                fi
+              fi
             fi
 
-            # Fallback: recreate endpoint using previous configuration.
-            if [ "$ROLLBACK_SUCCESS" = "false" ]; then
+            # Fallback recreation is permitted only when endpoint state was inspected.
+            if [ "$ROLLBACK_SUCCESS" = "false" ] && [ "$CAN_RECREATE" = "true" ]; then
               echo "Trying endpoint recreation using previous configuration."
 
               if aws sagemaker delete-endpoint \
@@ -293,23 +313,23 @@ jobs:
               fi
             fi
 
-            # Final rollback verification.
+            # Final verification of the previous configuration.
             if [ "$ROLLBACK_SUCCESS" = "true" ]; then
-
-              FINAL_CONFIG=$(aws sagemaker describe-endpoint \
+              if ENDPOINT_JSON=$(aws sagemaker describe-endpoint \
                 --endpoint-name "$ENDPOINT_NAME" \
-                --query EndpointConfigName \
-                --output text 2>/dev/null || echo "NotFound")
+                --output json); then
 
-              FINAL_STATUS=$(aws sagemaker describe-endpoint \
-                --endpoint-name "$ENDPOINT_NAME" \
-                --query EndpointStatus \
-                --output text 2>/dev/null || echo "NotFound")
+                FINAL_CONFIG=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointConfigName')
+                FINAL_STATUS=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointStatus')
 
-              if [ "$FINAL_STATUS" = "InService" ] && [ "$FINAL_CONFIG" = "$PREVIOUS_CONFIG" ]; then
-                echo "ROLLBACK VERIFIED: previous configuration is active."
+                if [ "$FINAL_STATUS" = "InService" ] && [ "$FINAL_CONFIG" = "$PREVIOUS_CONFIG" ]; then
+                  echo "ROLLBACK VERIFIED: previous configuration is active."
+                else
+                  echo "ROLLBACK VERIFICATION FAILED."
+                  ROLLBACK_SUCCESS=false
+                fi
               else
-                echo "ROLLBACK VERIFICATION FAILED."
+                echo "ROLLBACK VERIFICATION FAILED: endpoint inspection failed."
                 ROLLBACK_SUCCESS=false
               fi
             fi
@@ -318,34 +338,52 @@ jobs:
 
             echo "First deployment failed. Checking endpoint cleanup."
 
-            CURRENT_CONFIG=$(aws sagemaker describe-endpoint \
-              --endpoint-name "$ENDPOINT_NAME" \
-              --query EndpointConfigName \
-              --output text 2>/dev/null || echo "NotFound")
+            if COUNT=$(aws sagemaker list-endpoints \
+              --name-contains "$ENDPOINT_NAME" \
+              --query "Endpoints[?EndpointName=='${ENDPOINT_NAME}'] | length(@)" \
+              --output text); then
 
-            if [ "$CURRENT_CONFIG" = "${CONFIG_NAME:-}" ]; then
+              if [ "$COUNT" = "0" ]; then
+                echo "No endpoint remains. Cleanup is complete."
 
-              echo "Deleting failed endpoint."
+              elif [ "$COUNT" = "1" ]; then
 
-              if aws sagemaker delete-endpoint \
-                --endpoint-name "$ENDPOINT_NAME"; then
+                if ENDPOINT_JSON=$(aws sagemaker describe-endpoint \
+                  --endpoint-name "$ENDPOINT_NAME" \
+                  --output json); then
 
-                if aws sagemaker wait endpoint-deleted \
-                  --endpoint-name "$ENDPOINT_NAME"; then
-                  echo "Failed endpoint deletion verified."
+                  CURRENT_CONFIG=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointConfigName')
+
+                  if [ "$CURRENT_CONFIG" = "${CONFIG_NAME:-}" ]; then
+                    echo "Deleting failed endpoint."
+
+                    if aws sagemaker delete-endpoint \
+                      --endpoint-name "$ENDPOINT_NAME"; then
+
+                      if aws sagemaker wait endpoint-deleted \
+                        --endpoint-name "$ENDPOINT_NAME"; then
+                        echo "Failed endpoint deletion verified."
+                      else
+                        ROLLBACK_SUCCESS=false
+                      fi
+                    else
+                      ROLLBACK_SUCCESS=false
+                    fi
+                  else
+                    echo "Endpoint configuration differs from this deployment."
+                    echo "Manual inspection is required."
+                    ROLLBACK_SUCCESS=false
+                  fi
                 else
+                  echo "ERROR: Could not inspect endpoint for cleanup."
                   ROLLBACK_SUCCESS=false
                 fi
               else
+                echo "Unexpected endpoint count: $COUNT"
                 ROLLBACK_SUCCESS=false
               fi
-
-            elif [ "$CURRENT_CONFIG" = "NotFound" ]; then
-              echo "No endpoint remains. Cleanup is complete."
-
             else
-              echo "Endpoint configuration differs from this deployment."
-              echo "Manual inspection is required."
+              echo "ERROR: Could not list endpoints for cleanup."
               ROLLBACK_SUCCESS=false
             fi
 
@@ -353,18 +391,45 @@ jobs:
             echo "Deployment failed before endpoint creation or update."
           fi
 
-          # Remove new endpoint configuration only when not active.
-          CURRENT_CONFIG=$(aws sagemaker describe-endpoint \
-            --endpoint-name "$ENDPOINT_NAME" \
-            --query EndpointConfigName \
-            --output text 2>/dev/null || echo "NotFound")
+          # Remove the new endpoint configuration only if it is not active.
+          if [ -n "${CONFIG_NAME:-}" ]; then
+            if COUNT=$(aws sagemaker list-endpoints \
+              --name-contains "$ENDPOINT_NAME" \
+              --query "Endpoints[?EndpointName=='${ENDPOINT_NAME}'] | length(@)" \
+              --output text); then
 
-          if [ -n "${CONFIG_NAME:-}" ] && [ "$CURRENT_CONFIG" != "$CONFIG_NAME" ]; then
-            aws sagemaker delete-endpoint-config \
-              --endpoint-config-name "$CONFIG_NAME" || true
+              if [ "$COUNT" = "0" ]; then
+                aws sagemaker delete-endpoint-config \
+                  --endpoint-config-name "$CONFIG_NAME" || true
+
+              elif [ "$COUNT" = "1" ]; then
+                if ENDPOINT_JSON=$(aws sagemaker describe-endpoint \
+                  --endpoint-name "$ENDPOINT_NAME" \
+                  --output json); then
+
+                  CURRENT_CONFIG=$(echo "$ENDPOINT_JSON" | jq -r '.EndpointConfigName')
+
+                  if [ "$CURRENT_CONFIG" != "$CONFIG_NAME" ]; then
+                    aws sagemaker delete-endpoint-config \
+                      --endpoint-config-name "$CONFIG_NAME" || true
+                  else
+                    echo "Keeping endpoint configuration because it is active."
+                  fi
+                else
+                  echo "WARNING: Cannot inspect endpoint; keeping new configuration."
+                  ROLLBACK_SUCCESS=false
+                fi
+              else
+                echo "WARNING: Unexpected endpoint count; keeping new configuration."
+                ROLLBACK_SUCCESS=false
+              fi
+            else
+              echo "WARNING: Cannot list endpoints; keeping new configuration."
+              ROLLBACK_SUCCESS=false
+            fi
           fi
 
-          # Remove the newly created model.
+          # Remove the newly created SageMaker model.
           if [ -n "${MODEL_NAME:-}" ]; then
             aws sagemaker delete-model \
               --model-name "$MODEL_NAME" || true
