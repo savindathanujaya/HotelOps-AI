@@ -6,7 +6,7 @@ import boto3
 
 from sagemaker.model import Model
 
-from sagemaker.estimator import Estimator
+
 from sagemaker.processing import (
     ScriptProcessor,
     ProcessingInput,
@@ -17,10 +17,9 @@ from sagemaker.workflow.parameters import (
     ParameterString,
     ParameterInteger,
 )
-from sagemaker.workflow.steps import (
-    TrainingStep,
-    ProcessingStep,
-)
+
+from sagemaker.workflow.steps import ProcessingStep
+
 from sagemaker.workflow.properties import PropertyFile
 from sagemaker.workflow.conditions import (
     ConditionEquals,
@@ -92,14 +91,11 @@ model_version = ParameterString(
     default_value="hotelops-v4-candidate-001",
 )
 
-training_instance_type = ParameterString(
-    name="TrainingInstanceType",
-    default_value="ml.m5.large",
-)
+
 
 processing_instance_type = ParameterString(
     name="ProcessingInstanceType",
-    default_value="ml.m5.large",
+    default_value="ml.t3.large",
 )
 
 
@@ -107,34 +103,59 @@ processing_instance_type = ParameterString(
 # TRAINING STEP
 # ---------------------------------------------------------
 
-estimator = Estimator(
+
+
+
+
+
+# ---------------------------------------------------------
+# CUSTOM MODEL TRAINING PROCESSING STEP
+# ---------------------------------------------------------
+
+training_processor = ScriptProcessor(
     image_uri=IMAGE_URI,
-    role=ROLE_ARN,
+    command=["python3"],
     instance_count=1,
-    instance_type=training_instance_type,
-    output_path=f"s3://{BUCKET}/training-output/",
+    instance_type="ml.t3.large",
+    role=ROLE_ARN,
     sagemaker_session=sagemaker_session,
-    entry_point="train.py",
-    source_dir="ml/sagemaker_pipeline",
-    hyperparameters={
-        "model-version": model_version,
-    },
-    environment={
-        "PYTHONUNBUFFERED": "1",
-    },
-    max_run=3600,
-    tags=[
-        {"Key": "Project", "Value": "HotelOps-AI"},
-        {"Key": "Environment", "Value": "Development"},
+    max_runtime_in_seconds=3600,
+)
+
+training_step_args = training_processor.run(
+    code="ml/sagemaker_pipeline/train_processing.py",
+
+    inputs=[
+        ProcessingInput(
+            source=dataset_uri,
+            destination="/opt/ml/processing/input",
+            input_name="dataset",
+        ),
+        ProcessingInput(
+            source=(
+                f"s3://{BUCKET}/pipeline-code/train.py"
+            ),
+            destination="/opt/ml/processing/code",
+            input_name="training_code",
+        ),
+    ],
+
+    outputs=[
+        ProcessingOutput(
+            output_name="model",
+            source="/opt/ml/processing/output",
+        ),
+    ],
+
+    arguments=[
+        "--model-version",
+        model_version,
     ],
 )
 
-training_step = TrainingStep(
+training_step = ProcessingStep(
     name="TrainHotelOpsModel",
-    estimator=estimator,
-    inputs={
-        "training": dataset_uri,
-    },
+    step_args=training_step_args,
 )
 
 
@@ -162,7 +183,12 @@ evaluation_step_args = processor.run(
             input_name="test",
         ),
         ProcessingInput(
-            source=training_step.properties.ModelArtifacts.S3ModelArtifacts,
+            source=(
+                training_step.properties
+                .ProcessingOutputConfig
+                .Outputs["model"]
+                .S3Output.S3Uri
+            ),
             destination="/opt/ml/processing/model",
             input_name="model",
         ),
@@ -279,7 +305,16 @@ model_metrics = ModelMetrics(
 
 inference_model = Model(
     image_uri=IMAGE_URI,
-    model_data=training_step.properties.ModelArtifacts.S3ModelArtifacts,
+    model_data=Join(
+        on="/",
+        values=[
+            training_step.properties
+            .ProcessingOutputConfig
+            .Outputs["model"]
+            .S3Output.S3Uri,
+            "model.tar.gz",
+        ],
+    ),
     role=ROLE_ARN,
     env={
         "SAGEMAKER_PROGRAM": "inference.py",
@@ -338,7 +373,6 @@ pipeline = Pipeline(
     parameters=[
         dataset_uri,
         model_version,
-        training_instance_type,
         processing_instance_type,
     ],
 

@@ -1,0 +1,58 @@
+{
+    "Version":  "2012-10-17",
+    "Statement":  [
+                      {
+                          "Effect":  "Allow",
+                          "Sid":  "ReadHotelOpsModelPackage",
+                          "Resource":  "arn:aws:sagemaker:ap-south-1:027663356030:model-package/HotelOps-AI-Models/*",
+                          "Action":  [
+                                         "sagemaker:DescribeModelPackage"
+                                     ]
+                      },
+                      {
+                          "Effect":  "Allow",
+                          "Sid":  "ManageHotelOpsModels",
+                          "Resource":  "arn:aws:sagemaker:ap-south-1:027663356030:model/hotelops-ai-*",
+                          "Action":  [
+                                         "sagemaker:CreateModel",
+                                         "sagemaker:DescribeModel",
+                                         "sagemaker:DeleteModel"
+                                     ]
+                      },
+                      {
+                          "Effect":  "Allow",
+                          "Sid":  "ManageHotelOpsEndpointConfigurations",
+                          "Resource":  "arn:aws:sagemaker:ap-south-1:027663356030:endpoint-config/hotelops-ai-*",
+                          "Action":  [
+                                         "sagemaker:CreateEndpointConfig",
+                                         "sagemaker:DescribeEndpointConfig",
+                                         "sagemaker:DeleteEndpointConfig",
+                                         "sagemaker:CreateEndpoint"
+                                     ]
+                      },
+                      {
+                          "Effect":  "Allow",
+                          "Sid":  "ManageHotelOpsEndpoints",
+                          "Resource":  "arn:aws:sagemaker:ap-south-1:027663356030:endpoint/hotelops-ai-*",
+                          "Action":  [
+                                         "sagemaker:CreateEndpoint",
+                                         "sagemaker:DescribeEndpoint",
+                                         "sagemaker:UpdateEndpoint",
+                                         "sagemaker:DeleteEndpoint"
+                                     ]
+                      },
+                      {
+                          "Action":  [
+                                         "iam:PassRole"
+                                     ],
+                          "Effect":  "Allow",
+                          "Sid":  "PassOnlyHotelOpsSageMakerExecutionRole",
+                          "Condition":  {
+                                            "StringEquals":  {
+                                                                 "iam:PassedToService":  "sagemaker.amazonaws.com"
+                                                             }
+                                        },
+                          "Resource":  "arn:aws:iam::027663356030:role/HotelOpsSageMakerExecutionRole"
+                      }
+                  ]
+}
