@@ -3,14 +3,24 @@ name: HotelOps AI - Model Deployment
 
 on:
   workflow_dispatch:
+    inputs:
+      model_package_arn:
+        description: "Approved SageMaker model package ARN"
+        required: true
+        type: string
+        default: "arn:aws:sagemaker:ap-south-1:027663356030:model-package/HotelOps-AI-Models/1"
 
 permissions:
   contents: read
   id-token: write
 
+concurrency:
+  group: hotelops-production-deployment
+  cancel-in-progress: false
+
 env:
   AWS_REGION: ${{ vars.AWS_REGION }}
-  MODEL_PACKAGE_ARN: arn:aws:sagemaker:ap-south-1:027663356030:model-package/HotelOps-AI-Models/1
+  MODEL_PACKAGE_ARN: ${{ inputs.model_package_arn }}
   SAGEMAKER_EXECUTION_ROLE: arn:aws:iam::027663356030:role/HotelOpsSageMakerExecutionRole
   ENDPOINT_NAME: hotelops-ai-production
   INSTANCE_TYPE: ml.m5.large
@@ -19,6 +29,7 @@ jobs:
   deploy:
     name: Deploy Approved SageMaker Model
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -33,8 +44,17 @@ jobs:
       - name: Verify AWS identity
         run: aws sts get-caller-identity
 
-      - name: Verify model approval
+      - name: Verify model approval and ownership
         run: |
+          set -euo pipefail
+
+          EXPECTED_PREFIX="arn:aws:sagemaker:${AWS_REGION}:027663356030:model-package/HotelOps-AI-Models/"
+
+          if [[ "$MODEL_PACKAGE_ARN" != "$EXPECTED_PREFIX"* ]]; then
+            echo "Invalid model package ARN, account, region, or package group."
+            exit 1
+          fi
+
           STATUS=$(aws sagemaker describe-model-package \
             --model-package-name "$MODEL_PACKAGE_ARN" \
             --query ModelApprovalStatus \
@@ -43,13 +63,58 @@ jobs:
           echo "Model approval status: $STATUS"
 
           if [ "$STATUS" != "Approved" ]; then
-            echo "Model is not approved."
+            echo "Deployment stopped: model is not approved."
+            exit 1
+          fi
+
+          echo "Model package ownership and approval verified."
+
+      - name: Capture existing endpoint configuration
+        id: capture
+        run: |
+          set -euo pipefail
+
+          COUNT=$(aws sagemaker list-endpoints \
+            --name-contains "$ENDPOINT_NAME" \
+            --query "Endpoints[?EndpointName=='${ENDPOINT_NAME}'] | length(@)" \
+            --output text)
+
+          if [ "$COUNT" = "1" ]; then
+            aws sagemaker describe-endpoint \
+              --endpoint-name "$ENDPOINT_NAME" \
+              --output json > endpoint-before.json
+
+            STATUS=$(jq -r '.EndpointStatus' endpoint-before.json)
+            PREVIOUS_CONFIG=$(jq -r '.EndpointConfigName' endpoint-before.json)
+
+            if [ "$STATUS" != "InService" ]; then
+              echo "Existing endpoint is $STATUS."
+              echo "Stopping to avoid an unsafe deployment."
+              exit 1
+            fi
+
+            echo "Existing endpoint found."
+            echo "Previous configuration: $PREVIOUS_CONFIG"
+
+            echo "ENDPOINT_EXISTS=true" >> "$GITHUB_ENV"
+            echo "PREVIOUS_CONFIG=$PREVIOUS_CONFIG" >> "$GITHUB_ENV"
+
+          elif [ "$COUNT" = "0" ]; then
+            echo "No existing endpoint found. First deployment."
+
+            echo "ENDPOINT_EXISTS=false" >> "$GITHUB_ENV"
+            echo "PREVIOUS_CONFIG=" >> "$GITHUB_ENV"
+
+          else
+            echo "Unexpected endpoint count: $COUNT"
             exit 1
           fi
 
       - name: Create SageMaker model
         run: |
-          MODEL_NAME="hotelops-ai-model-${GITHUB_RUN_NUMBER}"
+          set -euo pipefail
+
+          MODEL_NAME="hotelops-ai-model-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           echo "MODEL_NAME=$MODEL_NAME" >> "$GITHUB_ENV"
 
           aws sagemaker create-model \
@@ -59,7 +124,9 @@ jobs:
 
       - name: Create endpoint configuration
         run: |
-          CONFIG_NAME="hotelops-ai-config-${GITHUB_RUN_NUMBER}"
+          set -euo pipefail
+
+          CONFIG_NAME="hotelops-ai-config-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           echo "CONFIG_NAME=$CONFIG_NAME" >> "$GITHUB_ENV"
 
           aws sagemaker create-endpoint-config \
@@ -67,51 +134,233 @@ jobs:
             --production-variants \
               VariantName=AllTraffic,ModelName="$MODEL_NAME",InitialInstanceCount=1,InstanceType="$INSTANCE_TYPE",InitialVariantWeight=1.0
 
-      - name: Create endpoint
+      - name: Deploy new model
+        id: deploy
         run: |
-          aws sagemaker create-endpoint \
-            --endpoint-name "$ENDPOINT_NAME" \
-            --endpoint-config-name "$CONFIG_NAME"
+          set -euo pipefail
+
+          if [ "$ENDPOINT_EXISTS" = "true" ]; then
+            echo "ACTION=update" >> "$GITHUB_ENV"
+            echo "Updating existing SageMaker endpoint..."
+
+            aws sagemaker update-endpoint \
+              --endpoint-name "$ENDPOINT_NAME" \
+              --endpoint-config-name "$CONFIG_NAME"
+          else
+            echo "ACTION=create" >> "$GITHUB_ENV"
+            echo "Creating first SageMaker endpoint..."
+
+            aws sagemaker create-endpoint \
+              --endpoint-name "$ENDPOINT_NAME" \
+              --endpoint-config-name "$CONFIG_NAME"
+          fi
 
       - name: Wait for endpoint
         run: |
+          set -euo pipefail
+
           aws sagemaker wait endpoint-in-service \
             --endpoint-name "$ENDPOINT_NAME"
 
-      - name: Verify endpoint
+      - name: Verify deployed endpoint
         run: |
+          set -euo pipefail
+
           aws sagemaker describe-endpoint \
             --endpoint-name "$ENDPOINT_NAME" \
-            --query '{EndpointName:EndpointName,Status:EndpointStatus,Config:EndpointConfigName}' \
-            --output json
+            --output json > endpoint-after.json
 
-      - name: Cleanup resources after deployment failure
-        if: failure()
-        continue-on-error: true
+          ACTUAL_CONFIG=$(jq -r '.EndpointConfigName' endpoint-after.json)
+          STATUS=$(jq -r '.EndpointStatus' endpoint-after.json)
+
+          echo "Endpoint: $ENDPOINT_NAME"
+          echo "Status: $STATUS"
+          echo "Expected configuration: $CONFIG_NAME"
+          echo "Actual configuration: $ACTUAL_CONFIG"
+
+          if [ "$STATUS" != "InService" ] || [ "$ACTUAL_CONFIG" != "$CONFIG_NAME" ]; then
+            echo "Deployment verification failed."
+            exit 1
+          fi
+
+          echo "Deployment successfully verified."
+
+      - name: Automatic rollback and failure cleanup
+        if: failure() && steps.capture.outcome == 'success'
         run: |
-          echo "Checking whether this run created the endpoint."
+          set -uo pipefail
 
-          if [ -n "${CONFIG_NAME:-}" ]; then
+          echo "Deployment failed. Starting recovery procedure."
+
+          ROLLBACK_SUCCESS=true
+
+          if [ "${ACTION:-}" = "update" ] && [ -n "${PREVIOUS_CONFIG:-}" ]; then
+
+            echo "Restoring previous endpoint configuration: $PREVIOUS_CONFIG"
+
+            STATUS=$(aws sagemaker describe-endpoint \
+              --endpoint-name "$ENDPOINT_NAME" \
+              --query EndpointStatus \
+              --output text 2>/dev/null || echo "NotFound")
+
+            if [ "$STATUS" = "Updating" ]; then
+              aws sagemaker wait endpoint-in-service \
+                --endpoint-name "$ENDPOINT_NAME" || true
+
+              STATUS=$(aws sagemaker describe-endpoint \
+                --endpoint-name "$ENDPOINT_NAME" \
+                --query EndpointStatus \
+                --output text 2>/dev/null || echo "NotFound")
+            fi
+
             CURRENT_CONFIG=$(aws sagemaker describe-endpoint \
               --endpoint-name "$ENDPOINT_NAME" \
               --query EndpointConfigName \
-              --output text 2>/dev/null || true)
+              --output text 2>/dev/null || echo "NotFound")
 
-            if [ "$CURRENT_CONFIG" = "$CONFIG_NAME" ]; then
-              aws sagemaker delete-endpoint \
-                --endpoint-name "$ENDPOINT_NAME" || true
+            if [ "$STATUS" = "InService" ] && [ "$CURRENT_CONFIG" = "$PREVIOUS_CONFIG" ]; then
+              echo "Previous configuration is already active."
 
-              aws sagemaker wait endpoint-deleted \
-                --endpoint-name "$ENDPOINT_NAME" || true
+            elif [ "$STATUS" = "InService" ]; then
+
+              if aws sagemaker update-endpoint \
+                --endpoint-name "$ENDPOINT_NAME" \
+                --endpoint-config-name "$PREVIOUS_CONFIG"; then
+
+                if aws sagemaker wait endpoint-in-service \
+                  --endpoint-name "$ENDPOINT_NAME"; then
+
+                  RESTORED_CONFIG=$(aws sagemaker describe-endpoint \
+                    --endpoint-name "$ENDPOINT_NAME" \
+                    --query EndpointConfigName \
+                    --output text)
+
+                  if [ "$RESTORED_CONFIG" = "$PREVIOUS_CONFIG" ]; then
+                    echo "Previous configuration restored and verified."
+                  else
+                    echo "Rollback configuration mismatch."
+                    ROLLBACK_SUCCESS=false
+                  fi
+
+                else
+                  echo "Update rollback did not complete."
+                  ROLLBACK_SUCCESS=false
+                fi
+
+              else
+                echo "Update rollback request failed."
+                ROLLBACK_SUCCESS=false
+              fi
+
+            else
+              echo "Endpoint is in state $STATUS."
+              ROLLBACK_SUCCESS=false
             fi
 
+            # Fallback: recreate endpoint using previous configuration.
+            if [ "$ROLLBACK_SUCCESS" = "false" ]; then
+              echo "Trying endpoint recreation using previous configuration."
+
+              if aws sagemaker delete-endpoint \
+                --endpoint-name "$ENDPOINT_NAME"; then
+
+                if aws sagemaker wait endpoint-deleted \
+                  --endpoint-name "$ENDPOINT_NAME"; then
+
+                  if aws sagemaker create-endpoint \
+                    --endpoint-name "$ENDPOINT_NAME" \
+                    --endpoint-config-name "$PREVIOUS_CONFIG"; then
+
+                    if aws sagemaker wait endpoint-in-service \
+                      --endpoint-name "$ENDPOINT_NAME"; then
+                      ROLLBACK_SUCCESS=true
+                    fi
+                  fi
+                fi
+              fi
+            fi
+
+            # Final rollback verification.
+            if [ "$ROLLBACK_SUCCESS" = "true" ]; then
+
+              FINAL_CONFIG=$(aws sagemaker describe-endpoint \
+                --endpoint-name "$ENDPOINT_NAME" \
+                --query EndpointConfigName \
+                --output text 2>/dev/null || echo "NotFound")
+
+              FINAL_STATUS=$(aws sagemaker describe-endpoint \
+                --endpoint-name "$ENDPOINT_NAME" \
+                --query EndpointStatus \
+                --output text 2>/dev/null || echo "NotFound")
+
+              if [ "$FINAL_STATUS" = "InService" ] && [ "$FINAL_CONFIG" = "$PREVIOUS_CONFIG" ]; then
+                echo "ROLLBACK VERIFIED: previous configuration is active."
+              else
+                echo "ROLLBACK VERIFICATION FAILED."
+                ROLLBACK_SUCCESS=false
+              fi
+            fi
+
+          elif [ "${ACTION:-}" = "create" ]; then
+
+            echo "First deployment failed. Checking endpoint cleanup."
+
+            CURRENT_CONFIG=$(aws sagemaker describe-endpoint \
+              --endpoint-name "$ENDPOINT_NAME" \
+              --query EndpointConfigName \
+              --output text 2>/dev/null || echo "NotFound")
+
+            if [ "$CURRENT_CONFIG" = "${CONFIG_NAME:-}" ]; then
+
+              echo "Deleting failed endpoint."
+
+              if aws sagemaker delete-endpoint \
+                --endpoint-name "$ENDPOINT_NAME"; then
+
+                if aws sagemaker wait endpoint-deleted \
+                  --endpoint-name "$ENDPOINT_NAME"; then
+                  echo "Failed endpoint deletion verified."
+                else
+                  ROLLBACK_SUCCESS=false
+                fi
+              else
+                ROLLBACK_SUCCESS=false
+              fi
+
+            elif [ "$CURRENT_CONFIG" = "NotFound" ]; then
+              echo "No endpoint remains. Cleanup is complete."
+
+            else
+              echo "Endpoint configuration differs from this deployment."
+              echo "Manual inspection is required."
+              ROLLBACK_SUCCESS=false
+            fi
+
+          else
+            echo "Deployment failed before endpoint creation or update."
+          fi
+
+          # Remove new endpoint configuration only when not active.
+          CURRENT_CONFIG=$(aws sagemaker describe-endpoint \
+            --endpoint-name "$ENDPOINT_NAME" \
+            --query EndpointConfigName \
+            --output text 2>/dev/null || echo "NotFound")
+
+          if [ -n "${CONFIG_NAME:-}" ] && [ "$CURRENT_CONFIG" != "$CONFIG_NAME" ]; then
             aws sagemaker delete-endpoint-config \
               --endpoint-config-name "$CONFIG_NAME" || true
           fi
 
+          # Remove the newly created model.
           if [ -n "${MODEL_NAME:-}" ]; then
             aws sagemaker delete-model \
               --model-name "$MODEL_NAME" || true
           fi
 
-          echo "Failure cleanup completed."
+          if [ "$ROLLBACK_SUCCESS" != "true" ]; then
+            echo "CRITICAL: Recovery could not be verified."
+            echo "Manual AWS inspection is required."
+            exit 1
+          fi
+
+          echo "Recovery procedure completed."
