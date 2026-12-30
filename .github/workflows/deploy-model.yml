@@ -198,25 +198,38 @@ jobs:
 
             echo "Restoring previous endpoint configuration: $PREVIOUS_CONFIG"
 
-            STATUS=$(aws sagemaker describe-endpoint \
+            if ! STATUS=$(aws sagemaker describe-endpoint \
               --endpoint-name "$ENDPOINT_NAME" \
               --query EndpointStatus \
-              --output text 2>/dev/null || echo "NotFound")
+              --output text); then
+            
+              echo "ERROR: Could not determine the current endpoint status."
+              echo "Stopping rollback to avoid unsafe endpoint operations."
+              exit 1
+            fi
 
             if [ "$STATUS" = "Updating" ]; then
               aws sagemaker wait endpoint-in-service \
                 --endpoint-name "$ENDPOINT_NAME" || true
 
-              STATUS=$(aws sagemaker describe-endpoint \
+              if ! STATUS=$(aws sagemaker describe-endpoint \
                 --endpoint-name "$ENDPOINT_NAME" \
                 --query EndpointStatus \
-                --output text 2>/dev/null || echo "NotFound")
+                --output text); then
+              
+                echo "ERROR: Could not retrieve endpoint status after waiting."
+                exit 1
+              fi
             fi
 
-            CURRENT_CONFIG=$(aws sagemaker describe-endpoint \
+            if ! CURRENT_CONFIG=$(aws sagemaker describe-endpoint \
               --endpoint-name "$ENDPOINT_NAME" \
               --query EndpointConfigName \
-              --output text 2>/dev/null || echo "NotFound")
+              --output text); then
+            
+              echo "ERROR: Could not retrieve the current endpoint configuration."
+              exit 1
+            fi
 
             if [ "$STATUS" = "InService" ] && [ "$CURRENT_CONFIG" = "$PREVIOUS_CONFIG" ]; then
               echo "Previous configuration is already active."
