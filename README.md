@@ -20,7 +20,28 @@ The main objectives of HotelOps AI are to:
 - Handle Foundation Model failures safely without interrupting custom ML classification.
 - Demonstrate a reproducible cloud-based ML lifecycle using AWS services.
 
-## 2. System Architecture
+## 2. Reused Components and Original Contributions
+
+This project was developed by adapting selected concepts and implementation patterns from the following AWS workshop repositories:
+
+- [AI Signal Insight Action Workshop](https://github.com/rav94/ai-signal-insight-action-workshop)
+- [SageMaker AI Signal to Action Workshop](https://github.com/rav94/sagemaker-ai-signal-to-action-workshop)
+
+The workshop materials were used as learning references for AWS-based machine learning workflows and AI service integration. The HotelOps AI application and its hotel operations use case were developed separately.
+
+**Original project contributions include:**
+
+- Designing the hotel ticket classification workflow and six hotel-related ticket categories.
+- Generating and auditing a synthetic hotel operations dataset.
+- Developing and evaluating the custom TF-IDF and Logistic Regression classification model.
+- Implementing the model evaluation quality gate and conditional model registration workflow.
+- Integrating authenticated SageMaker inference into the HotelOps AI API.
+- Developing the Bedrock-based ticket assistance workflow, including structured output validation, PII masking and safe failure handling.
+- Implementing the GitHub Actions deployment workflow with AWS OIDC authentication and rollback handling.
+
+The project-specific application logic, dataset, model evaluation, API integration and deployment configuration were adapted and implemented for the HotelOps AI use case.
+
+## 3. System Architecture
 
 HotelOps AI consists of three main workflows:
 
@@ -58,7 +79,6 @@ flowchart TB
         ROUTING --> REVIEW
         AUTH --> SAGEMAKER_API
         SAGEMAKER_API --> AWS_ENDPOINT
-        AWS_ENDPOINT --> SAGEMAKER_API
 
         CLASSIFIER --> PII
         PII --> BEDROCK
@@ -133,7 +153,7 @@ flowchart TB
 - Human staff remain responsible for reviewing AI-generated recommendations.
 - AWS model training and registration are separated from the GitHub Actions deployment workflow.
 
-## 3. Ticket Categories and Department Routing
+## 4. Ticket Categories and Department Routing
 
 The system supports six hotel ticket categories.
 
@@ -148,7 +168,7 @@ The system supports six hotel ticket categories.
 
 The department is assigned through a deterministic mapping based on the predicted ticket category.
 
-## 4. Custom Machine Learning Model
+## 5. Custom Machine Learning Model
 
 The custom ticket classification model uses:
 
@@ -194,7 +214,7 @@ The evaluation used 120 held-out test samples, with 20 samples per category.
 
 These results are based on synthetic data. They should not be interpreted as evidence of equivalent performance on real hotel tickets. Evaluation using representative real-world hotel data would be required to establish external generalisation.
 
-## 5. Managed Foundation Model Integration
+## 6. Managed Foundation Model Integration
 
 HotelOps AI integrates Amazon Bedrock with Anthropic Claude Haiku 4.5 using the Bedrock Converse API.
 
@@ -220,7 +240,7 @@ The FM does not independently:
 
 AI-generated recommendations must be reviewed by authorised hotel staff before operational action.
 
-## 6. Security, Privacy and Responsible AI
+## 7. Security, Privacy and Responsible AI
 
 The project implements the following safeguards:
 
@@ -253,7 +273,7 @@ When the FM provider is unavailable, the application preserves the custom ML cla
 
 Critical incidents must follow appropriate hotel emergency procedures. Staff should not perform electrical repairs, operate hazardous equipment or attempt firefighting unless appropriately qualified and authorised. Emergency incidents must be escalated to qualified personnel or emergency services.
 
-## 7. Technology Stack
+## 8. Technology Stack
 
 | Component | Technology |
 |---|---|
@@ -274,7 +294,7 @@ Critical incidents must follow appropriate hotel emergency procedures. Staff sho
 | Testing | Pytest |
 | Version Control | Git and GitHub |
 
-## 8. Project Structure
+## 9. Project Structure
 
 The main project components are organised as follows:
 
@@ -320,7 +340,7 @@ HotelOps-Development/
 
 The repository also contains supporting scripts and configuration files for dataset generation, model evaluation, SageMaker pipeline execution, local model lifecycle simulation and automated testing.
 
-## 9. Local Installation and Execution
+## 10. Local Installation and Execution
 
 ### Prerequisites
 
@@ -411,7 +431,7 @@ The main ticket processing endpoints are:
 
 All ticket-processing endpoints require the configured API key using the `X-API-Key` header. The SageMaker route also requires a reachable endpoint and AWS credentials with permission to invoke it.
 
-## 10. Running Automated Tests
+## 11. Running Automated Tests
 
 Run the automated test suite:
 
@@ -437,7 +457,7 @@ The repository includes a GitHub Actions CI workflow that installs the project d
 
 The CI workflow was successfully executed following the addition of the deployment rollback tests.
 
-## 11. AWS Cloud ML Pipeline and Model Lifecycle
+## 12. AWS Cloud ML Pipeline and Model Lifecycle
 
 HotelOps AI implements an AWS SageMaker pipeline for automated model training, evaluation, quality assessment and conditional model registration.
 
@@ -492,7 +512,7 @@ The project-defined quality gate required:
 
 These thresholds are project-specific acceptance criteria, not general industry standards.
 
-## 12. Model Deployment and Rollback
+## 13. Model Deployment and Rollback
 
 ### GitHub Actions Deployment
 
@@ -603,7 +623,7 @@ The live test verified configuration rollback using the same model in both confi
 
 The temporary rollback-test resources were deleted after verification to avoid ongoing endpoint instance charges.
 
-## 13. Local Model Lifecycle Simulation
+## 14. Local Model Lifecycle Simulation
 
 In addition to the AWS SageMaker implementation, the project contains a local model lifecycle simulation.
 
@@ -619,7 +639,7 @@ The local implementation demonstrates:
 
 These components are intended for local development and testing. They are separate from the actual AWS SageMaker pipeline, Model Registry and GitHub Actions deployment workflow.
 
-## 14. Current Project Limitations
+## 15. Current Project Limitations
 
 - The training dataset is synthetic and relatively small.
 - Real hotel operational data has not been used.
@@ -631,7 +651,7 @@ These components are intended for local development and testing. They are separa
 - AI-generated recommendations require human verification before operational action.
 - The current system uses synthetic data and does not integrate with a production hotel property management system.
 
-## 15. Responsible AI and Human Oversight
+## 16. Responsible AI and Human Oversight
 
 HotelOps AI is designed as a decision-support system rather than an autonomous hotel operations agent.
 
@@ -641,26 +661,39 @@ AI-generated recommendations are not automatically executed. Human staff must re
 
 Critical incidents must follow appropriate hotel emergency procedures and be escalated to qualified personnel or emergency services.
 
-## 16. Repository and Evidence
+## 17. Repository and Evidence
 
-GitHub Repository:
+**GitHub Repository:**
 
 https://github.com/savindathanujaya/HotelOps-AI
 
-The repository contains the application, ML implementation, pipeline code, deployment workflows, automated tests and supporting project documentation.
+The repository contains the application, ML implementation, SageMaker pipeline code, deployment workflows, automated tests and supporting project documentation.
 
-Supporting evidence should include:
+### 17.1 AWS SageMaker Pipeline and Model Registry
 
-- SageMaker pipeline execution and successful registration.
-- Model package approval status.
-- GitHub Actions CI results.
-- GitHub Actions model deployment results.
-- Successful authenticated inference.
-- Foundation Model integration.
-- PII masking demonstration.
-- Foundation Model failure-handling demonstration.
-- Live AWS endpoint configuration rollback and post-rollback inference verification.
-- Final automated test results.
+The following screenshots document the successful SageMaker pipeline execution and model registration.
+
+- [SageMaker pipeline execution and model registry](docs/evidence/01-sagemaker-pipeline-and-registry.png)
+- [SageMaker rollback test setup](docs/evidence/02-sagemaker-rollback-test-setup.png)
+- [SageMaker pipeline execution steps](docs/evidence/03-sagemaker-pipeline-steps-success.png)
+
+### 17.2 CI/CD and Deployment Evidence
+
+- [GitHub Actions CI results](docs/evidence/04-github-actions-ci.png)
+
+### 17.3 Live AWS Rollback Verification
+
+The following screenshots document the endpoint configuration update, restoration of the previous configuration and successful inference after rollback.
+
+- [Inference before rollback](docs/evidence/05-rollback-inference-before.png)
+- [Rollback endpoint configuration update](docs/evidence/06-rollback-endpoint-update.png)
+- [Endpoint update in progress](docs/evidence/07-rollback-endpoint-updating.png)
+- [Previous endpoint configuration restored and InService](docs/evidence/08-rollback-restored-inservice.png)
+- [Successful inference after rollback](docs/evidence/09-inference-after-rollback.png)
+- [Rollback resource cleanup](docs/evidence/10-rollback-cleanup.png)
+- [Final rollback verification](docs/evidence/11-rollback-final-verification.png)
+
+Additional API, Foundation Model integration, PII protection, failure-handling and automated testing details are documented in the relevant source files and project documentation.
 
 ---
 
