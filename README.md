@@ -693,6 +693,15 @@ The following screenshots document the endpoint configuration update, restoratio
 - [Rollback resource cleanup](docs/evidence/10-rollback-cleanup.png)
 - [Final rollback verification](docs/evidence/11-rollback-final-verification.png)
 
+### 17.4 Automated Testing Evidence
+
+The complete automated test suite was executed successfully.
+
+- [Automated test results – 22 passed](docs/evidence/12-automated-tests-passed.png)
+
+The test suite covers API endpoints, Foundation Model integration,
+PII protection, deployment rollback and SageMaker model quality gates.
+
 Additional API, Foundation Model integration, PII protection, failure-handling and automated testing details are documented in the relevant source files and project documentation.
 
 ---
