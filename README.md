@@ -403,9 +403,11 @@ $env:AWS_REGION = "ap-south-1"
 $env:SAGEMAKER_ENDPOINT_NAME = "your-sagemaker-endpoint-name"
 ```
 
-The AWS identity must have the necessary permissions to invoke the selected Bedrock model or inference profile and, when using the SageMaker route, the configured SageMaker endpoint. Do not commit AWS credentials, API keys, access tokens or `.env` files to GitHub.
+**AWS Permissions and Security**
 
-Do not commit AWS credentials, API keys, access tokens or `.env` files to GitHub.
+The AWS identity used to run the application must have the necessary IAM permissions to invoke the selected Amazon Bedrock model or inference profile and, when using the SageMaker inference route, the configured SageMaker endpoint.
+
+AWS credentials, API keys, access tokens and `.env` files must not be committed to the GitHub repository. Configure credentials securely using environment variables, AWS profiles or an appropriate IAM role.
 
 ### Start the API
 
@@ -443,7 +445,7 @@ python -m pytest -q
 
 | Test Result | Count |
 |---|---:|
-| Passed | 19 |
+| Passed | 22 |
 | Failed | 0 |
 | Warnings | 1 |
 
