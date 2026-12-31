@@ -42,6 +42,8 @@ flowchart TB
         CLASSIFIER["Custom ML Classification Service"]
         MODEL["TF-IDF + Logistic Regression"]
         ROUTING["Department Routing"]
+        SAGEMAKER_API["Authenticated SageMaker Inference Service"]
+        AWS_ENDPOINT["Amazon SageMaker Real-Time Endpoint"]
 
         PII["PII Detection and Masking"]
         BEDROCK["Amazon Bedrock<br/>Claude Haiku 4.5"]
@@ -54,6 +56,9 @@ flowchart TB
         CLASSIFIER --> MODEL
         MODEL --> ROUTING
         ROUTING --> REVIEW
+        AUTH --> SAGEMAKER_API
+        SAGEMAKER_API --> AWS_ENDPOINT
+        AWS_ENDPOINT --> SAGEMAKER_API
 
         CLASSIFIER --> PII
         PII --> BEDROCK
@@ -117,8 +122,10 @@ flowchart TB
 
 ### Architecture Notes
 
+- The application supports both local model classification and authenticated inference through an Amazon SageMaker real-time endpoint.
+- The SageMaker inference service invokes the deployed model using the AWS SageMaker Runtime API (Boto3).
 - The custom ML classifier predicts the ticket category.
-- Department assignment uses a deterministic category-to-department mapping.
+- Department assignment uses a deterministic category-to-department mapping, including after SageMaker inference.
 - Personal information is masked before the Foundation Model request.
 - Amazon Bedrock generates structured assistance information.
 - Pydantic validates the returned response.
@@ -263,6 +270,7 @@ Critical incidents must follow appropriate hotel emergency procedures. Staff sho
 | Model Registry | SageMaker Model Registry |
 | CI/CD | GitHub Actions |
 | Cloud Authentication | AWS IAM and GitHub OIDC |
+| AWS SDK | Boto3 |
 | Testing | Pytest |
 | Version Control | Git and GitHub |
 
@@ -282,6 +290,12 @@ HotelOps-Development/
 │   ├── routes/
 │   ├── schemas/
 │   ├── services/
+│   │   ├── auth.py
+│   │   ├── classifier.py
+│   │   ├── sagemaker_classifier.py
+│   │   ├── fm_provider.py
+│   │   ├── fm_service.py
+│   │   └── pii_protection.py
 │   └── main.py
 │
 ├── data/
@@ -361,7 +375,15 @@ $env:BEDROCK_MODEL_ID = "your-bedrock-model-or-inference-profile-id"
 $env:BEDROCK_REGION = "ap-south-1"
 ```
 
-The AWS identity must have the necessary permissions to invoke the selected Bedrock model or inference profile.
+For authenticated SageMaker inference, configure the endpoint separately:
+
+```powershell
+$env:AWS_PROFILE = "your-aws-profile"
+$env:AWS_REGION = "ap-south-1"
+$env:SAGEMAKER_ENDPOINT_NAME = "your-sagemaker-endpoint-name"
+```
+
+The AWS identity must have the necessary permissions to invoke the selected Bedrock model or inference profile and, when using the SageMaker route, the configured SageMaker endpoint. Do not commit AWS credentials, API keys, access tokens or `.env` files to GitHub.
 
 Do not commit AWS credentials, API keys, access tokens or `.env` files to GitHub.
 
@@ -383,10 +405,11 @@ Health endpoint:
 
 The main ticket processing endpoints are:
 
-- `POST /tickets/classify` — custom ML ticket classification.
+- `POST /tickets/classify` — classification using the locally deployed custom ML model.
+- `POST /tickets/classify-sagemaker` — authenticated classification using the AWS SageMaker real-time inference endpoint.
 - `POST /tickets/assist` — custom ML classification combined with Foundation Model assistance.
 
-Authenticated requests must include the configured API key using the `X-API-Key` header.
+All ticket-processing endpoints require the configured API key using the `X-API-Key` header. The SageMaker route also requires a reachable endpoint and AWS credentials with permission to invoke it.
 
 ## 10. Running Automated Tests
 
@@ -404,7 +427,7 @@ python -m pytest -q
 | Failed | 0 |
 | Warnings | 1 |
 
-The automated tests cover application API behaviour, ticket classification, Foundation Model integration, PII protection, failure handling and deployment rollback simulation.
+The automated tests cover application API behaviour, ticket classification, Foundation Model integration, PII protection, failure handling and deployment rollback simulation. The newly added SageMaker route was manually verified against a live temporary AWS endpoint, including successful authenticated inference and rejection of a request without an API key; a dedicated automated SageMaker-route test is not included in the 19-test suite.
 
 The latest test run reported a Starlette deprecation warning related to the use of `httpx` with `starlette.testclient`. It did not cause any test failures.
 
@@ -503,6 +526,47 @@ The returned prediction was:
 
 This verified that the deployed model artifact and inference script could serve a real-time prediction through SageMaker.
 
+### Authenticated FastAPI-to-SageMaker Inference Verification
+
+In addition to direct SageMaker Runtime invocation, the application was extended with an authenticated FastAPI route:
+
+`POST /tickets/classify-sagemaker`
+
+The integration performs the following steps:
+
+1. A hotel staff member submits a ticket through the FastAPI application.
+2. FastAPI validates the `X-API-Key` authentication header.
+3. The SageMaker classification service sends the ticket description to the configured SageMaker endpoint using Boto3.
+4. The deployed model returns the predicted category, confidence and human-review indicator.
+5. The application maps the predicted category to the corresponding hotel department.
+6. The API returns the prediction and model package reference.
+
+A room 305 air-conditioning ticket was submitted through Swagger UI while the temporary endpoint was running. The actual response was:
+
+```json
+{
+  "category": "Maintenance",
+  "department": "Engineering",
+  "confidence": 0.3214,
+  "requires_manual_review": true,
+  "model_version": "HotelOps-AI-Models/1"
+}
+```
+
+The model's confidence was approximately 32.14%, so the response correctly indicated that manual review was required. The category-to-department mapping assigned the ticket to Engineering.
+
+Authentication was also verified through Swagger UI:
+
+| Test | Observed result |
+|---|---|
+| Valid API key | HTTP 200 OK |
+| Missing API key | HTTP 401 Unauthorized |
+| Authenticated SageMaker inference | Successful |
+
+The integration was tested against an actual AWS SageMaker endpoint backed by approved Model Package Version 1. The temporary endpoint was subsequently deleted, along with its endpoint configuration and temporary SageMaker model, to avoid ongoing endpoint instance charges. The approved model package and training pipeline were retained.
+
+To use this route, a compatible SageMaker endpoint must be deployed and its name configured using `SAGEMAKER_ENDPOINT_NAME`. The API integration code remains in the repository, but the demonstration endpoint is not currently running.
+
 ### Rollback Testing
 
 Two forms of rollback testing were performed.
@@ -562,7 +626,7 @@ These components are intended for local development and testing. They are separa
 - Generalisation to real-world hotel tickets requires further evaluation.
 - The PII detection mechanism uses pattern-based detection and is not comprehensive.
 - The AWS pipeline uses a SageMaker ProcessingStep to execute the training script because of account-level SageMaker training-job quota restrictions.
-- The deployed inference endpoint was used for verification and subsequently deleted to avoid ongoing endpoint instance charges.
+- The SageMaker inference endpoint used for direct and authenticated FastAPI inference verification was subsequently deleted to avoid ongoing endpoint instance charges. The authenticated integration requires a compatible active endpoint to be configured when used.
 - The GitHub Actions automatic failure-recovery branches were tested with mocked AWS CLI commands; a real AWS deployment failure was not deliberately injected.
 - AI-generated recommendations require human verification before operational action.
 - The current system uses synthetic data and does not integrate with a production hotel property management system.
